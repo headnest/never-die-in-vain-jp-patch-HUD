@@ -3,12 +3,12 @@
 戦術機アクションファンゲーム **『Never Die in Vain (NDIV)』**（© 2026 Cigar-Frog Games）の**ゲーム本体向け非公式日本語翻訳ファイル（`ja.po`）**です。  
 公式 Modding Kit 同梱の翻訳テンプレート（`mods/MODDING_KIT/ndiv.pot`）に基づいて作成しており、ゲーム本体やスクリプトの改変・MOD導入は不要です。
 
-> Unofficial Japanese translation (`ja.po`) for **Never Die in Vain (NDIV)** (`0.7.12-alpha`), built from the official `ndiv.pot` template. No game files or code mods included.
+> Unofficial Japanese translation (`ja.po`) for **Never Die in Vain (NDIV)** (`0.7.11-alpha` – `0.7.13-alpha`), built from the official `ndiv.pot` template. No game files or code mods included.
 
-- **対応バージョン**：`Never Die in Vain (NDIV) 0.7.11-alpha` / `0.7.12-alpha (test)`
-  - `main` ブランチの `user-dropbox/ja.po` は最新の `0.7.12-alpha (test)` 向けです。
+- **対応バージョン**：`Never Die in Vain (NDIV) 0.7.11-alpha` / `0.7.12-alpha (test)` / `0.7.13-alpha (test)`
+  - `main` ブランチの `user-dropbox/ja.po` は最新の `0.7.13-alpha (test)` 向けです。
   - 各バージョン別の `ja.po` は **[Releases ページ](https://github.com/rakutuki/never-die-in-vain-jp-patch/releases)** から直接ダウンロードできます。
-- **翻訳状況**：`0.7.12-alpha` 全 16,308 エントリ / `0.7.11-alpha` 全 15,321 エントリ翻訳済み（マブラヴ原作準拠の用語・文体）
+- **翻訳状況**：`0.7.13-alpha` 全 16,310 エントリ / `0.7.12-alpha` 全 16,308 エントリ / `0.7.11-alpha` 全 15,321 エントリ翻訳済み（マブラヴ原作準拠の用語・文体）
 - **マルチプレイ対応**：`ja.po` はローカル表示専用のため、相手が未導入でもそのまま Co-op 可能です
 
 > ※ゲーム内表記の通り、これは「**和風**」であって正確な日本語化ではありません。節々に違和感があるかもしれませんが、大和魂で受け流してください。
@@ -17,7 +17,7 @@
 
 ## 導入手順
 
-1. **[Releases ページ](https://github.com/rakutuki/never-die-in-vain-jp-patch/releases)** から、お使いのゲームバージョン（`v0.7.11-alpha` または `v0.7.12-alpha`）の `ja.po` をダウンロードします。
+1. **[Releases ページ](https://github.com/rakutuki/never-die-in-vain-jp-patch/releases)** から、お使いのゲームバージョン（`v0.7.11-alpha` / `v0.7.12-alpha` / `v0.7.13-alpha`）の `ja.po` をダウンロードします。
 2. ゲームの実行ファイル（`NDIV.exe`）と同じ階層にある `user-dropbox` フォルダの中へ、`ja.po` を配置します。
    ```text
    neverdieinvain-windows/
