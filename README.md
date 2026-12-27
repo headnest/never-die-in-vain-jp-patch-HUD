@@ -5,8 +5,10 @@
 
 > Unofficial Japanese translation (`ja.po`) for **Never Die in Vain (NDIV)** (`0.7.12-alpha`), built from the official `ndiv.pot` template. No game files or code mods included.
 
-- **対応バージョン**：`Never Die in Vain (NDIV) 0.7.12-alpha`
-- **翻訳状況**：全 16,308 エントリ翻訳済み（マブラヴ原作準拠の用語・文体）
+- **対応バージョン**：`Never Die in Vain (NDIV) 0.7.11-alpha` / `0.7.12-alpha (test)`
+  - `main` ブランチの `user-dropbox/ja.po` は最新の `0.7.12-alpha (test)` 向けです。
+  - 各バージョン別の `ja.po` は **[Releases ページ](https://github.com/rakutuki/never-die-in-vain-jp-patch/releases)** から直接ダウンロードできます。
+- **翻訳状況**：`0.7.12-alpha` 全 16,308 エントリ / `0.7.11-alpha` 全 15,321 エントリ翻訳済み（マブラヴ原作準拠の用語・文体）
 - **マルチプレイ対応**：`ja.po` はローカル表示専用のため、相手が未導入でもそのまま Co-op 可能です
 
 > ※ゲーム内表記の通り、これは「**和風**」であって正確な日本語化ではありません。節々に違和感があるかもしれませんが、大和魂で受け流してください。
@@ -15,7 +17,7 @@
 
 ## 導入手順
 
-1. このリポジトリから `user-dropbox/ja.po` をダウンロードします（右上の `Code` → `Download ZIP`、または `user-dropbox/ja.po` を開いて `Download raw file`）。
+1. **[Releases ページ](https://github.com/rakutuki/never-die-in-vain-jp-patch/releases)** から、お使いのゲームバージョン（`v0.7.11-alpha` または `v0.7.12-alpha`）の `ja.po` をダウンロードします。
 2. ゲームの実行ファイル（`NDIV.exe`）と同じ階層にある `user-dropbox` フォルダの中へ、`ja.po` を配置します。
    ```text
    neverdieinvain-windows/
