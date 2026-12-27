@@ -5665,7 +5665,7 @@ msgstr "ダーツを投げる"
 #. interface
 #: scripts/chibi_lobby.gd
 msgid "Play STAR GUARDIAN"
-msgstr "『STAR GUARDIAN』を遊ぶ"
+msgstr "『スターガーディアン』を遊ぶ"
 
 #. interface
 #: scripts/chibi_lobby.gd
@@ -5947,7 +5947,7 @@ msgstr "紅大尉"
 #. interface
 #: scripts/chibi_lobby.gd
 msgid "Your locker comes with your own pilot."
-msgstr "ロッカーには専属の衛士が割り当てられている。"
+msgstr "自分の衛士を作成するとロッカーが使えるようになる。"
 
 #. interface
 #: scripts/chibi_lobby.gd
@@ -15370,7 +15370,7 @@ msgstr "モード"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "CO-OP"
-msgstr "CO-OP"
+msgstr "協力戦"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -24958,7 +24958,7 @@ msgstr "名前をクリック：銘板を表示     ホイール / A D：壁に�
 #. interface
 #: scripts/iso_intro.gd
 msgid "THE SITUATION RIGHT NOW: this is earlier than anything else you remember. You and the pilot are cadets in the same class at this base, in free time after Lt. Yashiro's morning class; Captain Kurenai has the class in the simulators later today. The pilot arrived last night and fell asleep in class this morning. Nobody here has flown a real sortie yet, and nothing about Hotaru Flight, Zero wing or later events has happened. Yashiro and Kurenai are their instructor and commanding officer."
-msgstr "現在の状況：これはあなたの記憶にあるどの出来事よりも前の時点です。あなたとこの衛士は同じ基地の同期の訓練生で、現在は矢代中尉の午前の座学が終わった自由時間です。本日後半には紅大尉によるシミュレーター訓練が予定されています。この衛士は昨夜到着したばかりで、今朝の授業中に居眠りをしていました。ここにはまだ実戦出撃を経験した者は誰もおらず、蛍小隊や零中隊、その他の後の出来事は何も起きていません。矢代は教官、紅は指揮官です。"
+msgstr "現在の状況：これはあなたの記憶にあるどの出来事よりも前の時点です。あなたとこの衛士は同じ基地の同期の訓練生で、現在は八代中尉の午前の座学が終わった自由時間です。本日後半には紅大尉によるシミュレーター訓練が予定されています。この衛士は昨夜到着したばかりで、今朝の授業中に居眠りをしていました。ここにはまだ実戦出撃を経験した者は誰もおらず、蛍小隊や零中隊、その他の後の出来事は何も起きていません。矢代は教官、紅は指揮官です。"
 
 #. interface, intro, mission, radio
 #: scripts/iso_intro.gd
@@ -25093,7 +25093,7 @@ msgstr "最後には起きましたから、それでよしとしましょう。
 #: scripts/iso_staff.gd
 #: data/intro/speakers.json:speakers.yashiro.name
 msgid "1ST LT. YASHIRO"
-msgstr "矢代中尉"
+msgstr "八代中尉"
 
 #. interface
 #: scripts/iso_intro.gd
@@ -30008,7 +30008,7 @@ msgstr "E  ダーツを投げる"
 #. interface
 #: scripts/lounge_fixtures.gd
 msgid "E  Arcade: STAR GUARDIAN '86"
-msgstr "E  アーケード: STAR GUARDIAN '86"
+msgstr "E  アーケード: スターガーディアン '86"
 
 #. interface
 #: scripts/lounge_fixtures.gd
@@ -37888,7 +37888,7 @@ msgstr "外側"
 #: scripts/quick_menu.gd
 #: scripts/settings_rows.gd
 msgid "FOREFRONT"
-msgstr "前面"
+msgstr "フォアフロント"
 
 #. interface
 #: scripts/quick_menu.gd
@@ -46842,7 +46842,7 @@ msgstr "距離"
 #. interface
 #: data/controls_card.json:caps.flashlight.0
 msgid "FLASH-"
-msgstr "FLASH-"
+msgstr "フラッシュ"
 
 #. interface
 #: data/controls_card.json:caps.controls.1
@@ -49638,7 +49638,7 @@ msgstr "戦術機近接格闘訓練（紅シミュレーター）"
 #. mission
 #: data/missions/training_cqb.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai on close combat: the loadouts the hangar fits and what each is for, holstering the rifles, the Type-79 sword off its pylon, quick and heavy cuts, the parry, the spin that throws off anything climbing on the hull, the blade braced out in NOE, and then a new fit, STORM VANGUARD, to learn the Type-92 shield. Every target is a static training dummy."
-msgstr "いつでも、単独でもロビーの仲間とでも挑戦できる任意訓練。紅大尉による近接格闘指導：格納庫で換装できる各兵装の用途、突撃砲の収納、兵装担架からの79式近接戦闘長刀の抜刀、速斬りと強斬り、パリィ、機体に取り付いた敵を振り落とすスピン、NOE飛行中に刀身を構える突撃斬り、そして新装備「STORM VANGUARD」に換装して92式多目的追加装甲の扱い方を学ぶ。標的はすべて静止訓練ダミーだ。"
+msgstr "いつでも、単独でもロビーの仲間とでも挑戦できる任意訓練。紅大尉による近接格闘指導：格納庫で換装できる各兵装の用途、突撃砲の収納、兵装担架からの79式近接戦闘長刀の抜刀、速斬りと強斬り、パリィ、機体に取り付いた敵を振り落とすスピン、NOE飛行中に刀身を構える突撃斬り、そして新装備「ストーム・バンガード」に換装して92式多目的追加装甲の扱い方を学ぶ。標的はすべて静止訓練ダミーだ。"
 
 #. mission
 #: data/missions/training_cqb.json:steps.3
@@ -49740,7 +49740,7 @@ msgstr "兵装  >  収納  >  抜刀  >  斬撃  >  パリィ  >  振り落と�
 #. mission
 #: data/missions/training_cqb.json:params.2.1
 msgid "AC Type 87 x2, 87-P left pylon, Type-79 right pylon; then STORM VANGUARD (Type-92 shield, left arm)"
-msgstr "87式突撃砲×2、左兵装担架に87-P、右兵装担架に79式長刀。後半はSTORM VANGUARD（左腕に92式装甲盾）"
+msgstr "87式突撃砲×2、左兵装担架に87-P、右兵装担架に79式長刀。後半はストーム・バンガード（左腕に92式装甲盾）"
 
 #. mission
 #. Japanese in the game: 戦術機高等機動訓練
@@ -49865,7 +49865,7 @@ msgstr "前面装甲板×3回、各25秒：背面のみ着弾有効"
 #. mission
 #: data/missions/training_moves.json:params.3.1
 msgid "AC Type 87 in each hand, an 87-P on each pylon (GUN SWEEPER)"
-msgstr "両手に87式突撃砲、両兵装担架に87-P（GUN SWEEPER）"
+msgstr "両手に87式突撃砲、両兵装担架に87-P（ガン・スイーパー）"
 
 #. mission
 #. Japanese in the game: 戦闘生存訓練
@@ -49938,7 +49938,7 @@ msgstr "36mm  >  120mm  >  チャフ  >  超低空飛行  >  無線ホイール 
 #. mission
 #: data/missions/training_survival.json:params.2.1
 msgid "GUN SWEEPER: AC Type 87 x2, 87-P pylon guns"
-msgstr "GUN SWEEPER：87式突撃砲×2、兵装担架に87-P"
+msgstr "ガン・スイーパー：87式突撃砲×2、兵装担架に87-P"
 
 #. mission
 #. Japanese in the game: 序章二「翼」
@@ -50425,7 +50425,7 @@ msgstr "緒方チーム"
 #. mission
 #: data/sorties/ashfall_city/sortie.json:grades.B.desc
 msgid "Open operation in ASHFALL."
-msgstr "「ASHFALL」での作戦を開始。"
+msgstr "灰燼都市（ASHFALL）における自由作戦。"
 
 #. mission
 #: data/sorties/ashfall_city/sortie.json:mission.steps.0
@@ -66329,7 +66329,7 @@ msgstr "少なくとも私の子は話を聞くもん！　誰かさんの僚機
 #. Japanese in the game: おはよう、みんな。私はコーヒーを持って丘の上にいる。訓練場の管制は屋代中尉。私を誇らしくさせて。せめて笑わせて。
 #: data/radio_lines_intro.json:lines.st_px_ku_morning.en
 msgid "Good morning, all of you. I'll be on the hill with my coffee. Lieutenant Yashiro has range control. Make me proud, or at least make me laugh."
-msgstr "おはよう、みんな。私はコーヒーを持って丘の上にいる。訓練場の管制は屋代中尉。私を誇らしくさせて。せめて笑わせて。"
+msgstr "おはよう、みんな。私はコーヒーを持って丘の上にいる。訓練場の管制は八代中尉。私を誇らしくさせて。せめて笑わせて。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 第二格納庫、扉開放。訓練小隊、パッドへの移動を許可する。
@@ -66623,7 +66623,7 @@ msgstr "引き分け？　ぶーっ！　数え直しを要求します！"
 #. Japanese in the game: よろしい。両小隊、かがりに続いて帰投。全員合格よ。どのくらい良かったかは、あとで屋代中尉が教えてくれる。正直にね。
 #: data/radio_lines_intro.json:lines.st_px_ku_well.en
 msgid "Good. Both flights, form on Kagari and come home. Everyone passes. Lieutenant Yashiro will tell you how well later, and she'll be honest about it."
-msgstr "よろしい。両小隊、かがりに続いて帰投。全員合格よ。どのくらい良かったかは、あとで屋代中尉が教えてくれる。正直にね。"
+msgstr "よろしい。両小隊、かがりに続いて帰投。全員合格よ。どのくらい良かったかは、あとで八代中尉が教えてくれる。正直にね。"
 
 #. radio. Speaker: 02
 #. Japanese in the game: はやぶさ少尉、ハッチにペンキついてるわよ。
@@ -77118,7 +77118,7 @@ msgstr "3人は思わず笑ってしまいそうなほどの速さで、ぴし�
 #. Japanese in the game: 築城からの転属よ。あなたたちと一緒に卒業する。基地を案内して、部屋に入れて、一四〇〇の屋代中尉の授業に連れてきなさい。
 #: data/intro/arrival_cadets.json:lines.4.en
 msgid "This is the transfer from Tsuiki. They'll be passing out with you. Show them round, get them into a room, and get them to Lieutenant Yashiro's class at fourteen hundred."
-msgstr "築城からの転属よ。あなたたちと一緒に卒業する。基地を案内して、部屋に入れて、一四〇〇の屋代中尉の授業に連れてきなさい。"
+msgstr "築城からの転属よ。あなたたちと一緒に卒業する。基地を案内して、部屋に入れて、一四〇〇の八代中尉の授業に連れてきなさい。"
 
 #. intro. Speaker: kagari
 #. Japanese in the game: はい、大尉。
@@ -77299,7 +77299,7 @@ msgstr "使うのはライフルの模擬弾だけ。肩の砲はロックされ
 #. Japanese in the game: 屋代中尉が訓練場の管制と採点を担当します。大尉は丘の上から見ています。
 #: data/intro/briefing_kagari.json:lines.5.en
 msgid "Lieutenant Yashiro runs range control and keeps the score. The captain will be watching from the hill."
-msgstr "屋代中尉が訓練場の管制と採点を担当します。大尉は丘の上から見ています。"
+msgstr "八代中尉が訓練場の管制と採点を担当します。大尉は丘の上から見ています。"
 
 #. intro. Speaker: kurenai
 #. Japanese in the game: 私も採点するわよ。勝っても負けても、一緒に戦う小隊が見たい。英雄が四人いても、それは的が四つあるだけ。
@@ -77701,7 +77701,7 @@ msgstr "ああ、転属の子ね。空いてる席にどうぞ。といっても
 #. Japanese in the game: 屋代です。戦術を教えて、情報を担当して、あなたたちの卒業演習の採点もします。始める前に、もう一つの小隊から自己紹介を。白鷺さん？
 #: data/intro/class_intro.json:lines.2.en
 msgid "I'm Lieutenant Yashiro. I teach tactics, I run intelligence, and I mark your passing-out exercise. Before we start, let's have the other flight say hello. Shirasagi?"
-msgstr "屋代中尉です。戦術を教えて、情報を担当して、あなたたちの卒業演習の採点もします。始める前に、もう一つの小隊から自己紹介を。白鷺さん？"
+msgstr "八代中尉です。戦術を教えて、情報を担当して、あなたたちの卒業演習の採点もします。始める前に、もう一つの小隊から自己紹介を。白鷺さん？"
 
 #. intro. Speaker: shirasagi
 #. Japanese in the game: 京都から参りました、白鷺と申します。第二小隊の隊長を務めております。築城の訓練のお噂はかねがね。きっと私たちにお手本を見せてくださるのでしょうね。
@@ -78553,13 +78553,13 @@ msgstr "着いたよ。訓練生の部屋はこの廊下に全部あるの。空
 #. Japanese in the game: 机で手続きすれば、そこがあなたの部屋。ゆっくり寝てね。屋代中尉の授業は朝早いし、あの人、居眠りは絶対に見逃さないから。
 #: data/intro/i2_ibuki.json:lines.1.en
 msgid "Just sign in at the desk and it's yours. Sleep well, because Lieutenant Yashiro's first class is early, and she always notices."
-msgstr "机で手続きすれば、そこがあなたの部屋。ゆっくり寝てね。屋代中尉の授業は朝早いし、あの人、居眠りは絶対に見逃さないから。"
+msgstr "机で手続きすれば、そこがあなたの部屋。ゆっくり寝てね。八代中尉の授業は朝早いし、あの人、居眠りは絶対に見逃さないから。"
 
 #. intro. Speaker: kurenai
 #. Japanese in the game: 君が転属してきた訓練生か。書類を見せてくれ。そう固くなるな、噛みつきはしない。
 #: data/intro/i2_kurenai.json:lines.0.en
 msgid "So you're the transfer. Let me see your papers. You can relax; I don't bite."
-msgstr "君が転属してきた訓練生か。書類を見せてくれ。そう固くなるな、噛みつきはしない。"
+msgstr "あなたが転属してきた訓練生ね。書類を見せなさい。そう固くならなくていいわ、噛みついたりはしないから。"
 
 #. intro
 #: data/intro/i2_kurenai.json:lines.1.stage
@@ -78570,7 +78570,7 @@ msgstr "彼女はまるで地図を読むように、素早く、端から端ま
 #. Japanese in the game: 訓練成績は悪くない。筆記は……前の教官がずいぶん甘くつけてくれたようだな。
 #: data/intro/i2_kurenai.json:lines.2.en
 msgid "Your training scores are decent. The written work... your last instructor marked that rather generously."
-msgstr "訓練成績は悪くない。筆記は……前の教官がずいぶん甘くつけてくれたようだな。"
+msgstr "訓練成績は悪くないわね。筆記は……前の教官がずいぶん甘くつけてくれたみたいだけど。"
 
 #. intro
 #. Japanese in the game: 努力します、大尉。
@@ -78582,7 +78582,7 @@ msgstr "努力します、大尉。"
 #. Japanese in the game: いい返事だ。本当かどうかは、これから見せてもらう。
 #: data/intro/i2_kurenai.json:lines.3.choice.0.then.0.en
 msgid "Good answer. We'll see whether it's a true one."
-msgstr "いい返事だ。本当かどうかは、これから見せてもらう。"
+msgstr "いい返事ね。本当かどうか、これから確かめさせてもらうわ。"
 
 #. intro
 #. Japanese in the game: 問題の出来が悪かったんです。
@@ -78594,7 +78594,7 @@ msgstr "問題の出来が悪かったんです。"
 #. Japanese in the game: ほう？ 朝になったら屋代中尉にそう言ってみるといい。ぜひ見物させてもらおう。
 #: data/intro/i2_kurenai.json:lines.3.choice.1.then.0.en
 msgid "Were they? Do tell Lieutenant Yashiro that in the morning. I'd like to be there to watch."
-msgstr "ほう？ 朝になったら屋代中尉にそう言ってみるといい。ぜひ見物させてもらおう。"
+msgstr "そう？ 朝になったら八代中尉にそう言ってみなさい。ぜひその場で見物させてもらうわ。"
 
 #. intro
 #: data/intro/i2_kurenai.json:lines.3.choice.2.en
@@ -78605,25 +78605,25 @@ msgstr "（何も言わない）"
 #. Japanese in the game: 黙るべき時を知っているな。それができない者のほうが多い。
 #: data/intro/i2_kurenai.json:lines.3.choice.2.then.0.en
 msgid "You know when to keep quiet. That's more than most of them ever learn."
-msgstr "黙るべき時を知っているな。それができない者のほうが多い。"
+msgstr "黙るべき時を心得ているのね。それだけでも大抵の連中よりは上出来よ。"
 
 #. intro. Speaker: kurenai
 #. Japanese in the game: 紅大尉だ。残りの課程は、ほかの七人と一緒にここで受けてもらう。全員が私の基準を満たせば、衛士として卒業だ。
 #: data/intro/i2_kurenai.json:lines.4.en
 msgid "I'm Captain Kurenai. You'll finish your training here with the other seven cadets. If you all meet my standards, you'll graduate as pilots."
-msgstr "紅大尉だ。残りの課程は、ほかの七人と一緒にここで受けてもらう。全員が私の基準を満たせば、衛士として卒業だ。"
+msgstr "紅大尉よ。残りの課程は、ほかの七人と一緒にここで受けてもらうわ。全員が私の基準を満たせば、衛士として卒業よ。"
 
 #. intro. Speaker: kurenai
 #. Japanese in the game: 時間がない理由は分かっているな。BETAは君たちの宿題が終わるのを待ってくれない。大陸では一機でも多くの機体に、一人でも多くの衛士が要るんだ。
 #: data/intro/i2_kurenai.json:lines.5.en
 msgid "You know why we're short of time. The BETA aren't waiting for anyone to finish their homework, and every machine on the continent needs someone in it."
-msgstr "時間がない理由は分かっているな。BETAは君たちの宿題が終わるのを待ってくれない。大陸では一機でも多くの機体に、一人でも多くの衛士が要るんだ。"
+msgstr "時間がない理由は分かっているわね。BETAは誰かの宿題が終わるのを待ってはくれない。大陸では一機でも多くの機体に、一人でも多くの衛士が必要なの。"
 
 #. intro. Speaker: kurenai
 #. Japanese in the game: もう遅いし、一日中移動してきたんだろう。授業は明日の朝からでいい。伊吹！ ここで寝られる前に、部屋へ案内してやってくれ。
 #: data/intro/i2_kurenai.json:lines.6.en
 msgid "It's late, and you've been travelling all day. Lessons can wait until morning. Ibuki! Find them a room before they fall asleep right here."
-msgstr "もう遅いし、一日中移動してきたんだろう。授業は明日の朝からでいい。伊吹！ ここで寝られる前に、部屋へ案内してやってくれ。"
+msgstr "もう遅いし、一日中移動してきたんでしょう。授業は明日の朝からでいいわ。伊吹！ ここで寝られる前に、部屋へ案内してあげて。"
 
 #. intro. Speaker: ibuki
 #. Japanese in the game: はい、大尉！ こんにちは、伊吹です。こっちこっち。ごはんは食べた？ 食べてない顔してるよ。
@@ -79180,7 +79180,7 @@ msgstr "ノックの音。つきかげが戸口にもたれかかっている。
 #. Japanese in the game: 一三五〇。授業まで十分。屋代中尉は遅刻を自分への侮辱だと思うタイプよ。私服の作業着に着替えて。講義にハードスーツで来る人はいないから。
 #: data/intro/tour_room_end.json:lines.1.en
 msgid "Thirteen fifty. Class is in ten minutes and Yashiro takes it personally if you're late. Put the casual kit on; nobody wears a hardsuit to a lecture."
-msgstr "一三五〇。授業まで十分。屋代中尉は遅刻を自分への侮辱だと思うタイプよ。私服の作業着に着替えて。講義にハードスーツで来る人はいないから。"
+msgstr "一三五〇。授業まで十分。八代中尉は遅刻を自分への侮辱だと思うタイプよ。私服の作業着に着替えて。講義にハードスーツで来る人はいないから。"
 
 #. intro. Speaker: tsukikage
 #. Japanese in the game: それと。はやぶさは言わないだろうから、私が言う。あなたが来てくれてよかった。八人なら二個小隊になる。七人って、半端な数だったの。
@@ -79846,7 +79846,7 @@ msgstr "俺たち……大丈夫かな？"
 #. chat
 #: data/chat_topics.json:topics.7.answers.ex.kagari.0.1
 msgid "We're wingmates, {you}. We're okay where it counts."
-msgstr "俺たちは僚機だろ、{you}。肝心なところはちゃんと大丈夫さ。"
+msgstr "私たちは僚機よ、{you}。肝心なところはちゃんと大丈夫。"
 
 #. chat
 #: data/chat_topics.json:topics.7.answers.ex.tsukikage.0.1
@@ -79856,7 +79856,7 @@ msgstr "問題ない。しっかり飛べば、これからも大丈夫だ。"
 #. chat
 #: data/chat_topics.json:topics.7.answers.ex.hayabusa.0.1
 msgid "We're... fine. Ask me in a month. No, ask me never."
-msgstr "……大丈夫だよ。1ヶ月後にまた聞いて。いや、やっぱり聞かないでくれ。"
+msgstr "……大丈夫よ。1ヶ月後にまた聞いて。ううん、やっぱり一生聞かないで。"
 
 #. chat
 #: data/chat_topics.json:topics.7.answers.ex.hothead.0.1
@@ -79945,7 +79945,7 @@ msgstr "[happy] 何度聞いても色褪せないな、それ。エースも誇�
 #. chat
 #: data/pilot_moods.json:no_ask.grieving.button
 msgid "Not now: {theyre} grieving (lost {who})"
-msgstr "今は話せない：{theyre} 悲しみに暮れている（{who}を喪失）"
+msgstr "今は話せない：{who}を失い、悲しみに暮れている"
 
 #. chat
 #. The [word] at the start picks the face: leave it in English.
@@ -81424,7 +81424,7 @@ msgstr "なあ。……お前は譲らないぞ。クサいことを言い出す
 #. chat
 #: data/romance_gen.json:choice_ask
 msgid "Ask {them} out"
-msgstr "{them}を誘う"
+msgstr "デートに誘う"
 
 #. chat
 #: data/romance_gen.json:narr.status_word
@@ -81449,7 +81449,7 @@ msgstr "{name}はもういない。"
 #. chat
 #: data/romance_gen.json:narr.cooldown
 msgid "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together, both of you home."
-msgstr "{name}からはすでに{their}の答えをもらっている。まずは{them}と共に飛ぶことだ。あと{n}回（sortie{s}）一緒に出撃し、二人とも生還しろ。"
+msgstr "{name}からはすでに返事をもらっている。まずは一緒に飛ぶことだ。あと{n}回一緒に出撃し、二人とも生還しろ。"
 
 #. chat
 #: data/romance_gen.json:narr.status_pending
@@ -81459,7 +81459,7 @@ msgstr "{NAME}は思案中（共に出撃して生還しよう）"
 #. chat
 #: data/romance_gen.json:narr.status_pending_short
 msgid "THINKING IT OVER: FLY A SORTIE WITH {THEM} IN YOUR WING, BOTH COME HOME"
-msgstr "思案中：{THEM}を同じ中隊に入れて出撃し、共に生還せよ"
+msgstr "思案中：相手を同じ中隊に入れて出撃し、共に生還せよ"
 
 #. chat
 #: data/romance_gen.json:narr.status_answer
@@ -81469,12 +81469,12 @@ msgstr "{NAME}から返事がある"
 #. chat
 #: data/romance_gen.json:narr.status_answer_short
 msgid "{THEY} {HAS} AN ANSWER"
-msgstr "{THEY}から返事がある（{HAS}）"
+msgstr "相手から返事がある"
 
 #. chat
 #: data/romance_gen.json:narr.kia
 msgid "{name} didn't come back. {Their} locker's been cleared. {Their} name is on the wall."
-msgstr "{name}は戻らなかった。{Their}のロッカーは片付けられ、{Their}の名は慰霊壁に刻まれた。"
+msgstr "{name}は戻らなかった。ロッカーは片付けられ、その名は慰霊壁に刻まれた。"
 
 #. chat
 #: data/romance_gen.json:traits.guarded.say
@@ -82925,17 +82925,17 @@ msgstr "陽気、大胆不敵、冗談好き"
 #. character
 #: data/characters.json:characters.s8.canned.0
 msgid "Asakura, Hotaru-8! The fun one."
-msgstr "朝倉、ホタル8だ！ 楽しい方のな！"
+msgstr "ホタル8の朝倉だよ！ 楽しい担当！"
 
 #. character
 #: data/characters.json:characters.s8.canned.1
 msgid "Shun counts his kills on his fingers. True story."
-msgstr "駿のやつ、撃破数を指折り数えてるんだぜ。マジの話。"
+msgstr "駿って、撃破数を指折り数えてるんだよ。ホントの話！"
 
 #. character
 #: data/characters.json:characters.s8.canned.2
 msgid "First live patrol! Let's GO!"
-msgstr "初の実戦哨戒だ！ 行くぞーっ！"
+msgstr "初の実戦哨戒だよ！ 行っくよーっ！"
 
 #. character
 #: data/characters.json:characters.yashiro.greet.0
@@ -93968,3 +93968,438 @@ msgstr "支給品"
 #, c-format
 msgid "%d objects"
 msgstr "%d件"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted."
+msgstr "W.E.E.V.スクーター搭乗時のスタイルメーター（トリックやドリフトで増加し、時間経過で減少し、得点倍率がかかる）、スコア、セッション最高記録を表示します。オフで非表示になりますが、得点は通常通り加算されます。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "The language your TSF's computer speaks. On JAPANESE, a modded TSF may bring its own."
+msgstr "自機の機体コンピュータが話す言語。「日本語」ではMOD戦術機が独自の音声を持つ場合があります。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "A trial (0.7.10). ON: in NOE each TSF's shape and what it carries set its drag: the chunky F-4 or a shield and pylon guns top out slower and coast down sooner, the slim Shiranui goes faster. A sideways slide you aren't pushing bleeds off harder, so a skid or a turn-round is shorter and easier to judge; A / D and the dodges keep their reach. OFF: as before."
+msgstr "試験機能（0.7.10）。オン：NOE飛行時、機体形状と装備によって空気抵抗が変化します。大柄なF-4や盾・兵装担架の銃器搭載時は最高速度が落ち減速も早くなり、細身の不知火は高速が出ます。入力していない横滑りの減衰も強まり、スリップや急反転の距離が短く見切りやすくなります（A / D移動と回避の伸びは維持）。オフ：従来通り。"
+
+#. workaround: settings footer strips trailing Applies at once.
+#, c-format
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [%s] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[%s]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "With the cut button held and the blade ready, the nearest BETA to your aim inside an Alt dash's reach is locked: the aim eases onto it and Alt + W dashes at it. OFF: no lock, the dash goes where the TSF faces."
+msgstr "斬撃ボタン長押しで刀を構えた際、Altダッシュの射程内で照準に最も近いBETAをロックします。照準が対象に吸い付き、Alt + Wで対象へダッシュします。オフ：ロックせず、機体の正面方向へダッシュします。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes into the blade's reach. MANUAL: the dash takes you there and you let the button go yourself."
+msgstr "自動：ロックしたBETAへAlt + Wで接近し、刀の射程に入ると自動で斬りつけます。手動：ダッシュで接近したあと、自分でボタンを離して斬撃します。"
+
+#. workaround: settings footer strips trailing Applies at once.
+#, c-format
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [%s] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[%s]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "ON: thrusting backwards, the jump units swing round and brake with their main nozzles. OFF: the original pose, with small jets out of their tops. F-4, F-15 and Type-94."
+msgstr "ON：後進噴射時、跳躍ユニットが前方へ回転してメインノズルで制動する。OFF：従来の姿勢（上部からの小型噴射）。対象：F-4、F-15、94式。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose."
+msgstr "ON：地表スレスレを高速滑走する際、戦術機が低く大きく構えた滑走姿勢をとる。OFF：従来の姿勢。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "Spent cases flying from the 36 mm guns. The rounds are caseless in the lore, so it's OFF to start with. The 57 mm always throws its cases."
+msgstr "36mm機関砲からの空薬莢排出演出。原作設定ではケースレス弾のため初期値はOFF。57mmは常に排莢する。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it."
+msgstr "原作準拠コックピット時：戦術機が被弾すると一瞬映像が乱れる。映像のみ：HUDは乱れず安定表示。OFF：ノイズなし。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "Third person only. HORIZON: the view keeps the horizon level. FOLLOW TSF: the view rolls with your TSF, so upside down it stays the right way up on screen and the world turns over instead. The cockpit is the same either way."
+msgstr "三人称視点のみ。水平維持：地平線を水平に保つ。機体追従：戦術機の傾きに合わせてカメラも回転し、背面飛行時は自機が正立したまま周囲の天地が反転する。コックピット視点はどちらでも同じ。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "ON: a small winged circle on the HUD shows where your TSF is actually going, apart from where it points and aims. A crossed circle: you're flying backwards. Only when flying or jumping at speed."
+msgstr "ON：機首や照準の向きとは別に、戦術機の実際の進行方向をHUD上に翼付きの小さな円で表示する。×印の円は後進飛行中を示す。高速飛行・跳躍中のみ表示。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone."
+msgstr "ON：約2秒以内に大型BETA・壁・建物・地面へ衝突する進路にいると、飛行経路マーカーが赤変して「COLLISION」と表示され、警報音が鳴る。画面外の場合は赤い矢印で方向を示す。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "A look only. OFF: a still picture beside the radio's words. CAMERA: a pilot talking on the radio moves and speaks in a small window low on the screen. VN LARGE: a bigger one where there is room. Not in VR; anyone without a moving face keeps the still picture."
+msgstr "表示形式のみの変更です。OFF：無線の台詞の横に静止画を表示。CAMERA：通話中のパイロットが画面下部の小窓で動きながら喋ります。VN LARGE：スペースがある場合に大きなウィンドウで表示。VRでは無効で、表情データがない人物は静止画になります。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge. The zoom key changes the range."
+msgstr "ノースアップ：N（北）を上に固定表示。ヘディングアップ：戦術機の正面が常に上になるようレーダーが回転し、Nが外周を移動する。ズームキーで探知範囲を切り替え可能。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too."
+msgstr "控えめ：小隊員の上部に淡く小さな三角を表示し、接近すると消える。強調：距離付きの大きな緑の三角を常時表示し、レーダー上も緑色になる。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's."
+msgstr "1行表示：別小隊を編成表に「紫電小隊 3/4」のように1行で表示。衛士ごと：自小隊の下に別小隊の全衛士を1行ずつ表示。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there."
+msgstr "原作準拠コックピットで外部映像投影ON時の設定。表示：座席・コンソール・搭乗衛士を半透過表示。非表示：それらを消し外界のみ表示。投影OFF時は常に表示される。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info."
+msgstr "ON：自機の戦死シーンが再生される。OFF：画面が砂嵐にフェードアウトし、そのまま作戦情報へ移る。"
+
+#. workaround: settings footer strips trailing Applies at once.
+msgid "The wear, panel lines and grime on every TSF. OFF: flat paint."
+msgstr "全戦術機の傷・パネルライン・汚れの表現。OFF：単色塗装のみ。"
+
+#. workaround: settings footer colon-in-title (full)
+msgid "POD: TURN THE SIDEARM ON YOURSELF: ON: when BETA are breaking into your pod, you can turn your sidearm on yourself. It counts as the death that was coming, and nothing is shown. OFF: it's never offered. You can still draw and fire at the hatch."
+msgstr "脱出ポッド：拳銃で自決: ON：BETAが脱出ポッドをこじ開けようとしている時、拳銃を自分に向けられる。避けられない死として処理され、直接的な描写はない。OFF：選択肢が出ない。拳銃を抜いてハッチに向けて撃つことは引き続き可能。"
+
+#. workaround: settings footer colon-in-title (after first colon)
+msgid "TURN THE SIDEARM ON YOURSELF: ON: when BETA are breaking into your pod, you can turn your sidearm on yourself. It counts as the death that was coming, and nothing is shown. OFF: it's never offered. You can still draw and fire at the hatch."
+msgstr "拳銃で自決: ON：BETAが脱出ポッドをこじ開けようとしている時、拳銃を自分に向けられる。避けられない死として処理され、直接的な描写はない。OFF：選択肢が出ない。拳銃を抜いてハッチに向けて撃つことは引き続き可能。"
+
+#. workaround: settings footer colon-in-title (full)
+msgid "FLIGHT 2: ASK ME FIRST: ON: you're asked before they go (SEND THEM / NOT THIS TIME on the FLIGHT 2 tab)."
+msgstr "第2小隊：出撃前に確認: ON：第2小隊の出撃前に確認が入る（「第2小隊」タブで「出撃させる／今回は見送る」を選択）。"
+
+#. workaround: settings footer colon-in-title (after first colon)
+msgid "ASK ME FIRST: ON: you're asked before they go (SEND THEM / NOT THIS TIME on the FLIGHT 2 tab)."
+msgstr "出撃前に確認: ON：第2小隊の出撃前に確認が入る（「第2小隊」タブで「出撃させる／今回は見送る」を選択）。"
+
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "Near your flight, the TSF can hold its place in the formation for you. [F] locks on and off in a sortie."
+msgstr "小隊の近くで、戦術機が編隊内の位置を自動で維持します。出撃中は[F]でオン・オフを切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "STANDARD: let go of the keys and the TSF brakes itself. FOREFRONT: it coasts on and leans into its thrust. [9] switches it in a sortie."
+msgstr "標準：キーを離すと機体が自動制動します。フォアフロント：慣性で滑空し、推力方向に機体を傾けます。出撃中は[9]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "Your TSF's own computer calling out flight modes, warnings and damage. [B] switches it in a sortie."
+msgstr "自機の機体コンピュータによる飛行モード、警告、損傷の音声通知。出撃中は[B]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. RADIO: the radio show, at the base only. Story scenes keep their own music. [,] changes it in the game."
+msgstr "マイミュージック：手持ちの楽曲を出撃中や基地で再生します（自分だけに聞こえます）。ラジオ：基地限定のラジオ番組。ストーリーシーンでは専用BGMが流れます。ゲーム内では[,]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. RADIO: the radio show, at the base only. Story scenes keep their own music. [COMMA] changes it in the game."
+msgstr "マイミュージック：手持ちの楽曲を出撃中や基地で再生します（自分だけに聞こえます）。ラジオ：基地限定のラジオ番組。ストーリーシーンでは専用BGMが流れます。ゲーム内では[COMMA]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. RADIO: the radio show, at the base only. Story scenes keep their own music. [Comma] changes it in the game."
+msgstr "マイミュージック：手持ちの楽曲を出撃中や基地で再生します（自分だけに聞こえます）。ラジオ：基地限定のラジオ番組。ストーリーシーンでは専用BGMが流れます。ゲーム内では[Comma]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. ラジオ: the radio show, at the base only. Story scenes keep their own music. [,] changes it in the game."
+msgstr "マイミュージック：手持ちの楽曲を出撃中や基地で再生します（自分だけに聞こえます）。ラジオ：基地限定のラジオ番組。ストーリーシーンでは専用BGMが流れます。ゲーム内では[,]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. ラジオ: the radio show, at the base only. Story scenes keep their own music. [COMMA] changes it in the game."
+msgstr "マイミュージック：手持ちの楽曲を出撃中や基地で再生します（自分だけに聞こえます）。ラジオ：基地限定のラジオ番組。ストーリーシーンでは専用BGMが流れます。ゲーム内では[COMMA]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. ラジオ: the radio show, at the base only. Story scenes keep their own music. [Comma] changes it in the game."
+msgstr "マイミュージック：手持ちの楽曲を出撃中や基地で再生します（自分だけに聞こえます）。ラジオ：基地限定のラジオ番組。ストーリーシーンでは専用BGMが流れます。ゲーム内では[Comma]で切り替えます。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "SHUFFLE: your songs in a random order. IN ORDER: by file name. [.] skips to the next song."
+msgstr "シャッフル：ランダム順で再生。順番通り：ファイル名順で再生。[.]で次の曲へスキップします。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "SHUFFLE: your songs in a random order. IN ORDER: by file name. [PERIOD] skips to the next song."
+msgstr "シャッフル：ランダム順で再生。順番通り：ファイル名順で再生。[PERIOD]で次の曲へスキップします。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "SHUFFLE: your songs in a random order. IN ORDER: by file name. [Period] skips to the next song."
+msgstr "シャッフル：ランダム順で再生。順番通り：ファイル名順で再生。[Period]で次の曲へスキップします。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "Plug one in and it works: Xbox, PlayStation, Switch and most others. Found: none plugged in."
+msgstr "接続するだけで使用可能（Xbox、PlayStation、Switchなど各種コントローラー対応）。検出：未接続"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "Plug one in and it works: Xbox, PlayStation, Switch and most others. Found: 未接続."
+msgstr "接続するだけで使用可能（Xbox、PlayStation、Switchなど各種コントローラー対応）。検出：未接続"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "Guests without a key talk to the characters through yours. The key itself never leaves this PC."
+msgstr "APIキーを持たないゲストもあなたのキー経由でキャラクターと会話できる。キー自体がこのPCから外部へ送信されることはない。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "Guests without a key talk to the characters through yours. The key itself never leaves this PC.  You have no key yet, so there's nothing to share."
+msgstr "APIキーを持たないゲストもあなたのキー経由でキャラクターと会話できる。キー自体がこのPCから外部へ送信されることはない。  キーが未設定のため共有できません。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "Guests without a key talk to the characters through yours. The key itself never leaves this PC.  キーが未設定のため共有できません。"
+msgstr "APIキーを持たないゲストもあなたのキー経由でキャラクターと会話できる。キー自体がこのPCから外部へ送信されることはない。  キーが未設定のため共有できません。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [`] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[`]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [`] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[`]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [~] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[~]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [~] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[~]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [QuoteLeft] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[QuoteLeft]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [QuoteLeft] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[QuoteLeft]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [QUOTELEFT] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[QUOTELEFT]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [QUOTELEFT] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[QUOTELEFT]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [BACKQUOTE] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[BACKQUOTE]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [BACKQUOTE] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[BACKQUOTE]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [GRAVE] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[GRAVE]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [GRAVE] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[GRAVE]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F8] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F8]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F8] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F8]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F9] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F9]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F9] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F9]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F10] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F10]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F10] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F10]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F7] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F7]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F7] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F7]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F11] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F11]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F11] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F11]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F1] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F1]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F1] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F1]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F2] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F2]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F2] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F2]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F3] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F3]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F3] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F3]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [F4] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[F4]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [F4] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[F4]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [;] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[;]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [;] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[;]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [SEMICOLON] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[SEMICOLON]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [SEMICOLON] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[SEMICOLON]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [\\] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[\\]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [\\] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[\\]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [BACKSLASH] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[BACKSLASH]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [BACKSLASH] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[BACKSLASH]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [/] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[/]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [/] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[/]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [SLASH] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[SLASH]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [SLASH] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[SLASH]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [O] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[O]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [O] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[O]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [T] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[T]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [T] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[T]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [K] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[K]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [K] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[K]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [P] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[P]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [P] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[P]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [TAB] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[TAB]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [TAB] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[TAB]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [Tab] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[Tab]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [Tab] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[Tab]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [INSERT] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[INSERT]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [INSERT] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[INSERT]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [Insert] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[Insert]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [Insert] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[Insert]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [END] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[END]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [END] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[END]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [End] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[End]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [End] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[End]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [HOME] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[HOME]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [HOME] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[HOME]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [Home] takes AIM ASSIST ON and AIM ASSIST OFF."
+msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[Home]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。"
+
+#. workaround: settings footer interpolated keybind fallback
+msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [Home] takes EXT CAMERA ON and EXT CAMERA OFF."
+msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[Home]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
