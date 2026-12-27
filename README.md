@@ -1,0 +1,42 @@
+# Never Die in Vain (NDIV) 日本語化ファイル（本体用 / MOD不要）
+
+戦術機アクションファンゲーム **『Never Die in Vain (NDIV)』**（© 2026 Cigar-Frog Games）の**ゲーム本体向け非公式日本語翻訳ファイル（`ja.po`）**です。  
+公式 Modding Kit 同梱の翻訳テンプレート（`mods/MODDING_KIT/ndiv.pot`）に基づいて作成しており、ゲーム本体やスクリプトの改変・MOD導入は不要です。
+
+> Unofficial Japanese translation (`ja.po`) for **Never Die in Vain (NDIV)** (`0.7.12-alpha`), built from the official `ndiv.pot` template. No game files or code mods included.
+
+- **対応バージョン**：`Never Die in Vain (NDIV) 0.7.12-alpha`
+- **翻訳状況**：全 16,308 エントリ翻訳済み（マブラヴ原作準拠の用語・文体）
+- **マルチプレイ対応**：`ja.po` はローカル表示専用のため、相手が未導入でもそのまま Co-op 可能です
+
+---
+
+## 導入手順
+
+1. このリポジトリから `user-dropbox/ja.po` をダウンロードします（右上の `Code` → `Download ZIP`、または `user-dropbox/ja.po` を開いて `Download raw file`）。
+2. ゲームの実行ファイル（`NDIV.exe`）と同じ階層にある `user-dropbox` フォルダの中へ、`ja.po` を配置します。
+   ```text
+   neverdieinvain-windows/
+   ├── NDIV.exe
+   └── user-dropbox/
+       └── ja.po   <-- ここに配置
+   ```
+3. ゲームを起動し、メインメニューの **`SETTINGS` → `GAMEPLAY` → `LANGUAGE`** から **`ja`** を選択します。
+4. （お好みで）**`SETTINGS` → `AUDIO`** からボイス字幕言語を日本語に設定してください。
+
+---
+
+## 既知の仕様・注意事項
+
+- ゲーム本体側の書式チェッカー仕様により、英文中に `% f` / `% s` の並びを含む 2 文（`"Try 20% fewer BETA"` および `"100% suits most monitors..."`）のみ英語表示へフォールバックされます。動作への影響はありません。
+- 誤訳・訳語の揺れ・UI枠からのはみ出しなどがあれば、Issue や Pull Request でお知らせいただけると助かります。
+
+---
+
+## クレジット・ライセンス・免責事項
+
+- 本プロジェクトは **『Never Die in Vain』**（© 2026 Cigar-Frog Games）の公式 Modding Kit の仕組みを利用した、**非公式・非商用の日本語翻訳ファイル**です。
+- 『マブラヴ』および関連する知的財産権は各権利者に帰属します。
+- ゲーム本体のプログラム・アセット・および第三者製MODファイルは一切含まれていません。
+- 公式の [MODDING_KIT/CREDITS.txt] および [LICENSE.txt] の方針に従い、**本翻訳ファイルの販売・有償配布・寄付の募集等の商用利用は一切禁止**します。
+- 権利者またはゲーム開発者様からの要請があった場合は、速やかに公開を停止・削除いたします。
