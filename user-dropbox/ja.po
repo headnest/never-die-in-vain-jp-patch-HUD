@@ -22782,7 +22782,7 @@ msgstr "地形アシスト OFF"
 #. interface
 #: scripts/hud.gd
 msgid "IN SIGHT - HOLD LOW LASER EXPOSURE 0123456789"
-msgstr "視認内 - 低空維持 レーザー注意報 0123456789"
+msgstr "射線圏内 - 低空維持 レーザー注意報 0123456789"
 
 #. interface
 #: scripts/hud.gd
@@ -24159,7 +24159,7 @@ msgstr "弾薬"
 #. interface
 #: scripts/hud.gd
 msgid "IN SIGHT - HOLD LOW"
-msgstr "視認圏内 - 低空維持"
+msgstr "射線圏内 - 低空維持"
 
 #. interface
 #: scripts/hud.gd
