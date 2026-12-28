@@ -3648,7 +3648,7 @@ msgstr ""
 #: scripts/weapons_order.gd
 #: data/missions/story_01.json:story.plan_labels.inc1_hold
 msgid "HOLD"
-msgstr "待機"
+msgstr "耐久時間"
 
 #. interface
 #: scripts/bug_note.gd
