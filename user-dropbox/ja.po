@@ -22782,7 +22782,7 @@ msgstr "地形アシスト OFF"
 #. interface
 #: scripts/hud.gd
 msgid "IN SIGHT - HOLD LOW LASER EXPOSURE 0123456789"
-msgstr "視認内 - 低空維持 レーザー被曝 0123456789"
+msgstr "視認内 - 低空維持 レーザー注意報 0123456789"
 
 #. interface
 #: scripts/hud.gd
@@ -23007,7 +23007,7 @@ msgstr "%d km/h"
 #. interface
 #: scripts/hud.gd
 msgid "LASER EXPOSURE"
-msgstr "レーザー被曝"
+msgstr "レーザー注意報"
 
 #. interface
 #: scripts/hud.gd
@@ -94403,3 +94403,15 @@ msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対�
 #. workaround: settings footer interpolated keybind fallback
 msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [Home] takes EXT CAMERA ON and EXT CAMERA OFF."
 msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[Home]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。"
+
+#. workaround: missing short confirmation button in ndiv.pot
+msgid "NO"
+msgstr "いいえ"
+
+#. workaround: missing short confirmation button in ndiv.pot
+msgid "No"
+msgstr "いいえ"
+
+#. workaround: missing short confirmation button in ndiv.pot
+msgid "Yes"
+msgstr "はい"
