@@ -17,8 +17,8 @@
 
 ## 導入手順
 
-1. **[Releases ページ](https://github.com/rakutuki/never-die-in-vain-jp-patch/releases)** から、お使いのゲームバージョン（`v0.7.11-alpha` / `v0.7.12-alpha` / `v0.7.13-alpha`）の `ja.po` をダウンロードします。
-2. ゲームの実行ファイル（`NDIV.exe`）と同じ階層にある `user-dropbox` フォルダの中へ、`ja.po` を配置します。
+1. **[Releases ページ](https://github.com/rakutuki/never-die-in-vain-jp-patch/releases)** から、お使いのゲームバージョン（`v0.7.11-alpha` / `v0.7.12-alpha` / `v0.7.13-alpha`）の `ja.po` または `NDIV_0.7.xx-alpha_JA_Patch.zip` をダウンロードします。
+2. `ja.po` をダウンロードした場合は `NDIV.exe` と同じ階層にある `user-dropbox` フォルダの中へ配置します（ZIP の場合は `NDIV.exe` と同じフォルダへそのまま展開してください）。
    ```text
    neverdieinvain-windows/
    ├── NDIV.exe
