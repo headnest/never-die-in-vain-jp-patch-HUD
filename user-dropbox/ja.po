@@ -1337,7 +1337,7 @@ msgstr "カスタム"
 #. interface
 #: scripts/aux_pylons.gd
 msgid "AS THE SHOULDER PYLON"
-msgstr "肩部パイロン準拠"
+msgstr "肩部兵装担架準拠"
 
 #. interface
 #: scripts/aux_pylons.gd
@@ -8516,7 +8516,7 @@ msgstr "司令部通信"
 #. interface
 #: scripts/custom_missions/builder_strip.gd
 msgid "A PILOT SPEAKS"
-msgstr "パイロットが発言"
+msgstr "衛士が通信"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -8692,7 +8692,7 @@ msgstr "ミッションキー %d"
 #. interface
 #: scripts/custom_missions/builder_strip.gd
 msgid "SUPERIOR DEAD"
-msgstr "上官戦死"
+msgstr "上位存在撃破"
 
 #. interface
 #: scripts/custom_missions/builder_strip.gd
@@ -9912,7 +9912,7 @@ msgstr "MODパスは既に使用されています。別のMOD IDを選択して
 #. interface
 #: scripts/custom_missions/mission_job.gd
 msgid "Enable the pack in Mods and restart. Select Custom Missions > My Missions."
-msgstr "「Mods」でパックを有効にして再起動し、「カスタムミッション > マイミッション」を選択してください。"
+msgstr "「MOD」でパックを有効にして再起動し、「カスタムミッション > マイミッション」を選択してください。"
 
 #. interface
 #: scripts/custom_missions/mission_job.gd
@@ -10339,7 +10339,7 @@ msgstr "+   イベントを追加"
 #. interface
 #: scripts/custom_missions/mission_tools.gd
 msgid "Events run once, in list order. Use After to link them into branches."
-msgstr "イベントはリスト順に1度だけ実行される。「After（後続）」で連結し分岐を作成可能。"
+msgstr "イベントはリスト順に1度だけ実行される。「前提イベント」で連結し分岐を作成可能。"
 
 #. interface
 #: scripts/custom_missions/mission_tools.gd
@@ -10950,7 +10950,7 @@ msgstr "話者がこの作戦に登場しないため、発言者が UNKNOWN に
 #: scripts/custom_missions/op_audit.gd
 #, c-format
 msgid "\"%s\" isn't a unit it can count, so it can't happen. Yours are group:op_<a herd>, ally:op_<a unit>, post:op_<a post>, fort:op_<a Fort-class>, heavy:op_<a Heavy Laser-class> or tsf:op_<enemy TSFs>"
-msgstr "「%s」はカウント対象のユニットではないため発生しません。使用可能な指定は group:op_<a herd>、ally:op_<a unit>、post:op_<a post>、fort:op_<a Fort-class>、heavy:op_<a Heavy Laser-class>、tsf:op_<enemy TSFs> です"
+msgstr "「%s」はカウント対象のユニットではないため発生しません。使用可能な指定は group:op_<BETA群>、ally:op_<ユニット>、post:op_<拠点>、fort:op_<要塞級>、heavy:op_<重光線級>、tsf:op_<敵戦術機> です"
 
 #. interface
 #: scripts/custom_missions/op_audit.gd
@@ -11134,7 +11134,7 @@ msgstr "ウェーブセット名は 1〜%d 文字の a-z、0-9、_ で指定し�
 #: scripts/custom_missions/op_director.gd
 #, c-format
 msgid "Your wave sets keep %d BETA ready off the map, more than %d: make their waves smaller, or MAX NEAR TARGET lower"
-msgstr "ウェーブセットのマップ外待機BETA数が %d 体となり、上限の %d 体を上回っています：ウェーブ規模を小さくするか MAX NEAR TARGET を下げてください"
+msgstr "ウェーブセットのマップ外待機BETA数が %d 体となり、上限の %d 体を上回っています：ウェーブ規模を小さくするか 「目標付近の上限」を下げてください"
 
 #. interface
 #: scripts/custom_missions/op_director.gd
@@ -12051,7 +12051,7 @@ msgstr "近接"
 #: scripts/resupply.gd
 #: scripts/sword_cqb.gd
 msgid "RIFLES"
-msgstr "ライフルズ"
+msgstr "突撃砲"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -12477,7 +12477,7 @@ msgstr "HUDおよびマップに表示される小隊名です。自小隊が既
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "How good its pilots are. MIXED: a VETERAN leading two PILOTs and a ROOKIE."
-msgstr "パイロットの練度です。「混成（MIXED）」ではベテラン1名が一般兵2名と新兵1名を率います。"
+msgstr "衛士の練度です。「混成」では古参1名が衛士2名と新兵1名を率います。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -12555,7 +12555,7 @@ msgstr "兵装"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "What each of them carries. YOUR OWN: the weapons on your own TSF now. Set them in the hangar, then pick it here. It stays as it was when you picked it."
-msgstr "各機の兵装です。「自機装備（YOUR OWN）」は現在の自機の兵装を使用します。ハンガーで設定してからここで選択してください。選択時点の装備で固定されます。"
+msgstr "各機の兵装です。「自機装備」は現在の自機の兵装を使用します。格納庫で設定してからここで選択してください。選択時点の装備で固定されます。"
 
 #. interface, radio, mission
 #: scripts/custom_missions/operation_editor.gd
@@ -12570,7 +12570,7 @@ msgstr "装甲"
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "How much damage they take before they go down. A Laser-class beam, a Destroyer-class running them over or being pulled down and eaten still kills them."
-msgstr "撃墜されるまでの耐久力です。光線級のレーザー、突撃級の轢殺、あるいは引きずり倒されて捕食された場合は依然として撃墜されます。"
+msgstr "撃墜されるまでの耐久力です。光線級のレーザーや突撃級に轢かれた場合、あるいは引きずり倒されて捕食された場合は通常通り撃墜されます。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -12674,7 +12674,7 @@ msgstr "「%s」%sはこれが輸送隊である必要があります。先に�
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "Another event waits for its arrival or its loss (AFTER). Change that one first."
-msgstr "別のイベントが到着または喪失を待機しています（AFTER）。先にそちらを変更してください。"
+msgstr "別のイベントが到着または喪失を待機しています（前提イベント）。先にそちらを変更してください。"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -12813,7 +12813,7 @@ msgstr "敵戦術機の離脱"
 #: scripts/custom_missions/operation_events.gd
 #: data/sorties/black_marrow/sortie.json:mission.tunnels.words.11.objective.0
 msgid "THE SUPERIOR IS DEAD"
-msgstr "スペリオール撃破"
+msgstr "上位存在撃破"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -12904,7 +12904,7 @@ msgstr "CP通信"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "PILOT SAYS"
-msgstr "パイロット音声"
+msgstr "衛士通信"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -13085,7 +13085,7 @@ msgstr "坑口からの深度"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "When the deepest of your flight is this far down. The Superior is about 2,000 m down."
-msgstr "小隊の中で最も深い位置にいる機体がこの深度に達した時。スペリオールは深度約2,000m付近にいる。"
+msgstr "小隊の中で最も深い位置にいる機体がこの深度に達した時。上位存在は深度約2,000m付近にいる。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -13096,7 +13096,7 @@ msgstr "それまでに必要な目標をすべて達成した時。勝利判定
 #: scripts/custom_missions/operation_events.gd
 #, c-format
 msgid "When any pilot presses it: %s for you now. Everyone can change theirs in CONTROLS, and ON THE HUD shows each pilot their own."
-msgstr "いずれかのパイロットがこのキーを押したとき（現在の設定：%s）。各プレイヤーは「操作設定」で変更でき、「HUD表示」では各自のキーが表示されます。"
+msgstr "いずれかの衛士がこのキーを押したとき（現在のあなたの設定：%s）。各自「操作設定」で変更でき、「HUD表示」では各衛士に自分のキーが表示されます。"
 
 #. interface, radio, mission
 #: scripts/custom_missions/operation_events.gd
@@ -13218,7 +13218,7 @@ msgstr "このイベントの待機中、全衛士のHUDに表示されます（
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "Every pilot sees it while the key does something, with their own key next to it."
-msgstr "キーが有効な間、すべてのパイロットに各自の割り当てキーと共に表示されます。"
+msgstr "キーが有効な間、すべての衛士に各自の割り当てキーと共に表示されます。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -13403,7 +13403,7 @@ msgstr "ウェイポイント番号"
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "One of the flight's AI pilots says it, in their own voice. With no AI pilot flying, nobody does."
-msgstr "小隊のAIパイロットの1人が自分の声で発言します。AIパイロットがいない場合は誰も発言しません。"
+msgstr "小隊のAI衛士の1人が自分の声で発言します。AI衛士がいない場合は誰も発言しません。"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -13662,12 +13662,12 @@ msgstr "すべての目標が達成された時"
 #: scripts/custom_missions/operation_events.gd
 #, c-format
 msgid "When a pilot presses MISSION KEY %d"
-msgstr "パイロットがミッションキー %d を押したとき"
+msgstr "衛士がミッションキー %d を押したとき"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
 msgid "When the Superior is dead"
-msgstr "スペリオールが撃破された時"
+msgstr "上位存在が撃破された時"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -14928,7 +14928,7 @@ msgstr ""
 "「増殖」を有効にすると、生存数が「上限」未満の間、衛士の視界外から一定間隔でBETAが補充されます。「反復」を有効にすると、数分おきに同じ地点から新たな群れが送り出されます。\n"
 "「出現方法」は「地上」、または指定高度（20〜2000 m）から地点へ「落下」を選べます。光線級グループも同様に設定可能です。落下中の個体は空中で攻撃が当たらず、落下ダメージも受けません。\n"
 "「味方戦術機小隊」は2〜4機の友好AI戦術機で構成されます。「命令」は「地点待機」「ルート哨戒」（ルートを周回し、遭遇した敵と交戦）、「自小隊を護衛」、または指定した「BETA群を攻撃」から選べます。最大2個小隊まで配置可能です。\n"
-"何もないマップ「ASHFALL」および「佐渡島」では、AI僚機はあなたに追従します。あなたが待機すれば僚機も待機します。\n"
+"何もないマップ「灰燼都市」および「佐渡島」では、AI僚機はあなたに追従します。あなたが待機すれば僚機も待機します。\n"
 "「光線級グループ」は開始時から射撃するか、イベントの「群れを覚醒」が発動するまで休眠します。1グループにつき最大32体、1ミッションにつき合計128体まで配置可能です。合計32体を超えると、距離を問わずすべてのプレイヤーのPC（特に低スペックなPC）でフレームレートが低下します。\n"
 "光線級は移動しません。最大12 km先まで、視線が通る高さにいる戦術機を射撃します。低空を飛行するか、丘などを遮蔽物にすれば射撃を回避できます。\n"
 "「重光線級」も移動しません。真上高くにいる戦術機には命中させられず、地表付近であれば3 km以遠は安全圏となります。\n"
@@ -14993,20 +14993,20 @@ msgid ""
 "PILOT SAYS has one of the flight's AI pilots say a short line in their own voice, such as “Moving to the next waypoint.” With no AI pilot flying, nobody says it.\n"
 "PLAY MUSIC picks one of the game's own tracks. It loops until another track takes over, or MUSIC FADES OUT brings the mission's own music back."
 msgstr ""
-"イベントとは「〜のとき（WHEN）、〜を実行する（DO）」という仕組みです。\n"
-"WHEN（条件）：一定時間経過、ステージ開始、撃破数達成、ユニット損失、BETAの地点到達（マップ上で地点を選択）、または即時開始。「BLACK MARROW」ではさらに、上位存在の撃破、ゲート開放、小隊の深部進入も選べます。避難任務では「市民救出」「市民損失」、護衛船団や敵戦術機がいるマップでは「護衛船団到着」「敵戦術機離脱」も使用できます。独自目標を設定している場合は「全目標達成」も選べます。\n"
-"「〜の後（AFTER）」は別のイベントの発生を先に待ちます。これによって連鎖を組み、経過時間もそのイベントからの計測になります。\n"
-"DO（実行）：増援投入、ユニットへの命令、群れの覚醒、群れの移動、ウェーブ切替、CP音声、新規目標、地点マーク、マーク消去、独自無線セリフ、BGM再生、BGMフェードアウト、補給投下、砲撃支援、爆撃機出動、任務成功、任務失敗。「BLACK MARROW」では「BETA急襲」が使用でき、屋外地形を必要とするものは除外されます。独自目標がある場合は「目標追加」「目標達成」「目標失敗」も使えます。「アクション追加」で複数同時に実行できます（例：CPが通信し、同時に戦車が到着する）。\n"
-"「新規目標」は独自目標を使わないミッションでHUD上の単一目標文言を変更します。「マーカー（THE MARKER）」を「地点へ移動（GOES TO A PLACE）」にするとマーカーもそこへ移動します。「地点マーク」は入力した名称でマーカーだけを移動させます。AI小隊長はその地点へ飛行し、別の指定をするか「マーク消去」まで留まります。\n"
-"「増援投入」では「THE SEAWALL」のA-10 3機など、ミッション本来の増援を前倒しで呼び出すこともでき、対応する無線通信も再生されます。\n"
-"「群れの移動」は自分の配置したBETA群または光線級グループの残存個体を即座に別地点へ（地上または上空からの落下で）移します。\n"
-"「繰り返し（REPEAT）」は設定した回数（TIMES）だけ一定間隔で再発動させます。\n"
-"「HUD表示（ON THE HUD）」はイベントが待っている条件（カウントダウンや「120 / 500」などの進捗）を任意の文言で全パイロットに表示します。同時表示は最大4件です。\n"
-"「確率（CHANCE）」はその瞬間が来たときにイベントが発動する確率です。「いずれか1つ（PICK ONE OF）」はイベントをグループ化し、1回の出撃につきグループ内の1つだけを発動させます。運に頼らない勝利手段は必ず残してください。\n"
-"時間はハンガーではなく戦闘開始時点から計測されます。「起点（FROM）」を使うと「THE SEAWALL」の「TOWN HOLD」など後のステージから計測を始められます。\n"
-"「CP音声（CP SAYS）」は収録済みのCPボイス（全マップ共通の130種＋各ミッション固有のもの）を使用します。\n"
-"「パイロット音声（PILOT SAYS）」は小隊のAIパイロットの1人が「次のウェイポイントへ移動する」などの短いセリフを自分の声で発話します。AIパイロットが搭乗していない場合は発話されません。\n"
-"「BGM再生（PLAY MUSIC）」はゲーム内の楽曲を再生します。別の曲が再生されるまでループし、「BGMフェードアウト」でミッション本来のBGMに戻ります。"
+"イベントとは「〜のとき（タイミング）、〜を実行する（実行）」という仕組みです。\n"
+"タイミング（条件）：指定時刻、ステージ開始時、撃破数達成、部隊喪失時、BETA地点到達（マップ上で地点を選択）、または即時。「ブラック・マロウ」ではさらに、スペリオール撃破、ゲート開放、小隊が深部到達も選べます。避難任務では「民間人救出」「民間人喪失」、マップ上に「補給車列」や「敵戦術機群」がある場合は「車列の到着」「敵戦術機の離脱」も使用できます。独自の「作戦目標」を設定している場合は「全目標達成」も選べます。\n"
+"「前提イベント」は別のイベントの発生を先に待ちます。これによって連鎖を組み、経過時間もそのイベントからの計測になります。\n"
+"実行：予備隊投入、部隊へ命令、BETA群を起動、群れを移動、ウェーブ切替、CP通信、新規作戦目標、地点をマーク、マーク解除、独自無線通信、BGM再生、BGMフェードアウト、補給物資投下、砲撃支援、爆撃要請、勝利、敗北。「ブラック・マロウ」では「BETA襲来」が使用でき、屋外地形を必要とするものは除外されます。独自の「作戦目標」がある場合は「目標を追加」「目標達成」「目標失敗」も使えます。「アクションを追加」で複数同時に実行できます（例：CPが通信し、同時に戦車部隊が到着する）。\n"
+"「新規作戦目標」は独自の「作戦目標」を使わないミッションでHUD上の単一目標文言を変更します。「マーカー」を「指定地点へ移動」にするとマーカーもそこへ移動します。「地点をマーク」は入力した名称でマーカーだけを移動させます。AI小隊長はその地点へ飛行し、別の指定をするか「マーク解除」まで留まります。\n"
+"「予備隊投入」では「防潮堤」のA-10 3機など、ミッション本来の増援を前倒しで呼び出すこともでき、対応する無線通信も再生されます。\n"
+"「群れを移動」は自分の配置した「BETA群」または「光線級」グループの残存個体を即座に別地点へ（地上または上空からの落下で）移します。\n"
+"「繰り返し」は設定した「回数」だけ一定間隔で再発動させます。\n"
+"「HUD表示」はイベントが待っている条件（カウントダウンや「120 / 500」などの進捗）を任意の文言で全衛士に表示します。同時表示は最大4件です。\n"
+"「発生確率」はその瞬間が来たときにイベントが発動する確率です。「グループ抽選」はイベントをグループ化し、1回の出撃につきグループ内の1つだけを発動させます。運に頼らない勝利手段は必ず残してください。\n"
+"時間は格納庫ではなく戦闘開始時点から計測されます。「起点」を使うと「防潮堤」の「市街地防衛」など後のステージから計測を始められます。\n"
+"「CP通信」は収録済みのCPボイス（全マップ共通の130種＋各ミッション固有のもの）を使用します。\n"
+"「衛士通信」は小隊のAI衛士の1人が「次のウェイポイントへ移動する」などの短いセリフを自分の声で発話します。AI衛士が搭乗していない場合は発話されません。\n"
+"「BGM再生」はゲーム内の楽曲を再生します。別の曲が再生されるまでループし、「BGMフェードアウト」でミッション本来のBGMに戻ります。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -15060,7 +15060,7 @@ msgid ""
 msgstr ""
 "「テスト」では、作戦の出撃を妨げる問題点と、意図通りに動作しない可能性のある箇所を一覧表示します。行をクリックすると該当箇所へ移動します。\n"
 "テスト画面の「観戦」では、自機（戦術機）が自動操縦になり、自由カメラで動作を確認できます。WASDで移動、マウスで視点操作、ホイールでズームが可能です。観戦中は自機がダメージを受けることはありません。TABで小隊内の各戦術機を順に追従し、F6で操作権を取得します（僚機で押した場合はその機体と入れ替わり、元の衛士があなたの機体を操縦します）。もう一度F6を押すと観戦に戻ります。この操作は「出撃」中でも有効です。\n"
-"Mでリアルタイムマップを開き、すべての部隊と群れの現在位置、発動済みイベント、および待機中イベントの条件を確認できます。マップをクリックするとカメラがその地点へ移動します。イベント横の「STOP」を有効にすると発動時に戦闘を一時停止し、Pで一時停止・再開、+と-で2倍速・4倍速に切り替えられます。\n"
+"Mでリアルタイムマップを開き、すべての部隊と群れの現在位置、発動済みイベント、および待機中イベントの条件を確認できます。マップをクリックするとカメラがその地点へ移動します。イベント横の「停止」を有効にすると発動時に戦闘を一時停止し、Pで一時停止・再開、+と-で2倍速・4倍速に切り替えられます。\n"
 "終了するとテスト画面に戻り、何がいつ発生したかの履歴を確認できます。"
 
 #. interface
@@ -15082,7 +15082,7 @@ msgstr ""
 "中隊と遊ぶ場合：ミッションボードの「カスタムミッション」タブから選択し、通常の出撃と同様に準備します。ファイルを持っていないメンバーも同じミッションに出撃できます。\n"
 "準備が整ったら、各自ミッションボードで「出撃」または「観戦」（CO-OPのみ）を選べます。「観戦」では自機が自動操縦となり、フリーカメラで観戦できます。F6で操縦を引き継ぎ、再度F6で自動操縦に戻せます。自機も通常通り損傷・撃墜されます。中隊出撃時はライブマップ、一時停止、2倍速・4倍速は使えません。\n"
 "戦術機を失った場合、観戦中にF6を押すとフリーカメラに切り替えられます。ホストは「ホスト設定」でフリーカメラを無効にできます。\n"
-"ホストが「ホスト設定」で許可していれば、開始済みミッションへの途中参加も可能です。条件はCO-OPであること、マップが空きマップ・ASHFALL・佐渡島・レーザーヤークト：ホード・ハイヴビーチ：ホードのいずれかであること、さらに小隊に空き枠があることです（AI僚機の枠は埋まったままになります）。小隊に最も近いリスポーン地点または司令部、なければ小隊の初期位置に降下します。\n"
+"ホストが「ホスト設定」で許可していれば、開始済みミッションへの途中参加も可能です。条件はCO-OPであること、マップが空きマップ・灰燼都市・佐渡島・レーザーヤークト：ホード・ハイヴビーチ：ホードのいずれかであること、さらに小隊に空き枠があることです（AI僚機の枠は埋まったままになります）。小隊に最も近いリスポーン地点または司令部、なければ小隊の初期位置に降下します。\n"
 "カスタムミッションは非公式記録扱いとなり、衛士ロストは発生せず、勲章や経験値も獲得できません。撃破によって購買部クレジットが得られ（勝利時は2倍）、中盤以降の途中参加でなければ勝利時にカードや外装アイテムもドロップします。「観戦」の場合は途中で操縦を引き継いでも報酬は得られません。"
 
 #. interface
@@ -15326,7 +15326,7 @@ msgstr "%s 時点で操縦を引き継ぎました。"
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "Your TSF was swamped %s: a player would have been lost."
-msgstr "自機が %s 包囲されました：通常プレイなら撃墜されていた状況です。"
+msgstr "自機が包囲されました（%s）：通常プレイなら撃墜されていた状況です。"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -15583,7 +15583,7 @@ msgstr "坑道内BETA"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "SUPERIOR KILLED"
-msgstr "上位種撃破"
+msgstr "上位存在撃破"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -15936,7 +15936,7 @@ msgstr "艦長"
 #. interface
 #: scripts/custom_missions/own_radio.gd
 msgid "SOLDIER"
-msgstr "兵士級"
+msgstr "歩兵"
 
 #. interface
 #: scripts/custom_missions/own_radio.gd
@@ -16350,7 +16350,7 @@ msgstr "\"route\" を持てるのは哨戒またはルート移動を行う敵�
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s%s (%d BETA) are close enough to wake together. Only %d BETA think at once, %d of them kept for BETA near the pilots; the rest wait in the mass. Spread them %d m or more apart, or hold some back (ATTACKS AT)."
-msgstr "%s%s（BETA %d体）は近接しているため同時に覚醒します。同時に思考処理を行うBETAは%d体までで、そのうち%d体は衛士付近のBETA用に確保され、残りは群れの中で待機します。%d m以上離して配置するか、一部を待機させてください（ATTACKS AT）。"
+msgstr "%s%s（BETA %d体）は近接しているため同時に覚醒します。同時に思考処理を行うBETAは%d体までで、そのうち%d体は衛士付近のBETA用に確保され、残りは群れの中で待機します。%d m以上離して配置するか、一部を待機させてください（「攻撃開始」時刻の設定）。"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -16490,7 +16490,7 @@ msgstr "%s：\"arrive\" には \"of\"（ally:op_<輸送部隊> または tsf:op_
 #. interface
 #: scripts/custom_missions/placements.gd
 msgid "is for a tunnel map: BLACK MARROW"
-msgstr "は坑道マップ専用です：BLACK MARROW"
+msgstr "は坑道マップ専用です：ブラック・マロウ"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -16502,7 +16502,7 @@ msgstr "%s：サージには坑道内のBETAが必要です（\"tunnel_beta\" �
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: surge is for a tunnel map: BLACK MARROW"
-msgstr "%s：サージは坑道マップ専用です：BLACK MARROW"
+msgstr "%s：サージは坑道マップ専用です：ブラック・マロウ"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -16526,13 +16526,13 @@ msgstr "%s：\"show\" は待機中の対象をHUDに表示します。\"when\" �
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: \"arrive\" is about a convoy of yours (ally:op_<its id>) or your enemy TSFs (tsf:op_<their id>), not %s"
-msgstr "%s: \"arrive\" は味方輸送部隊 (ally:op_<its id>) または敵戦術機 (tsf:op_<their id>) を指定します（%s は不可）"
+msgstr "%s: \"arrive\" は味方輸送部隊 (ally:op_<そのID>) または敵戦術機 (tsf:op_<そのID>) を指定します（%s は不可）"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: waves names one of your wave sets (%s), a BETA generator of yours (op_<its id>) or mission, not %s"
-msgstr "%s: waves にはウェーブセット (%s)、BETA発生源 (op_<its id>)、または mission のいずれかを指定します（%s は不可）"
+msgstr "%s: waves にはウェーブセット (%s)、BETA発生源 (op_<そのID>)、または mission のいずれかを指定します（%s は不可）"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -16544,13 +16544,13 @@ msgstr "%s: raise には後から出現する配置済みの重光線級また�
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: teleport names a herd or Laser-class group of yours (op_<its id>), not %s"
-msgstr "%s: teleport には群れまたは光線級グループ (op_<its id>) を指定します（%s は不可）"
+msgstr "%s: teleport には群れまたは光線級グループ (op_<そのID>) を指定します（%s は不可）"
 
 #. interface
 #: scripts/custom_missions/placements.gd
 #, c-format
 msgid "%s: tsf_spawn names enemy TSFs that arrive later (op_<their id>), not %s"
-msgstr "%s: tsf_spawn には後から増援として到着する敵戦術機 (op_<their id>) を指定します（%s は不可）"
+msgstr "%s: tsf_spawn には後から増援として到着する敵戦術機 (op_<そのID>) を指定します（%s は不可）"
 
 #. interface
 #: scripts/custom_missions/placements.gd
@@ -16991,7 +16991,7 @@ msgstr "シールド"
 #: data/controls_card.json:caps.sword.1
 #: data/missions/training_cqb.json:steps.1
 msgid "SWORD"
-msgstr "ソード"
+msgstr "長刀"
 
 #. interface
 #: scripts/custom_missions/sortie.gd
@@ -17175,7 +17175,7 @@ msgstr "テスト停止"
 #. interface
 #: scripts/custom_missions/test_log.gd
 msgid "the Superior is alive"
-msgstr "上位種が生存中"
+msgstr "上位存在が生存中"
 
 #. interface
 #: scripts/custom_missions/test_log.gd
@@ -17395,7 +17395,7 @@ msgstr "シードは \"fresh\" または整数である必要があります"
 #: scripts/custom_missions/variant.gd
 #, c-format
 msgid "\"%s\" is for a tunnel map: BLACK MARROW"
-msgstr "「%s」は坑道マップ（BLACK MARROW）専用です"
+msgstr "「%s」は坑道マップ（ブラック・マロウ）専用です"
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -18140,12 +18140,12 @@ msgstr "右跳躍ユニット"
 #. interface
 #: scripts/damage_holo.gd
 msgid "PYLON L"
-msgstr "左パイロン"
+msgstr "左兵装担架"
 
 #. interface
 #: scripts/damage_holo.gd
 msgid "PYLON R"
-msgstr "右パイロン"
+msgstr "右兵装担架"
 
 #. interface
 #: scripts/damage_holo.gd
@@ -18292,12 +18292,12 @@ msgstr "刺貫：要塞級"
 #. interface
 #: scripts/death_cause.gd
 msgid "BREACHED: BETA SUPERIOR"
-msgstr "コックピット貫通：BETA上位種"
+msgstr "コックピット貫通：BETA上位存在"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "STRUCK DOWN: BETA SUPERIOR"
-msgstr "撃墜：BETA上位種"
+msgstr "撃墜：BETA上位存在"
 
 #. interface
 #: scripts/death_cause.gd
@@ -18362,12 +18362,12 @@ msgstr "要塞級に刺し貫かれた"
 #. interface
 #: scripts/death_cause.gd
 msgid "Cockpit breached by the BETA Superior"
-msgstr "BETA上位種によりコックピットを貫通された"
+msgstr "BETA上位存在によりコックピットを貫通された"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "Struck down by the BETA Superior"
-msgstr "BETA上位種により撃墜された"
+msgstr "BETA上位存在により撃墜された"
 
 #. interface
 #: scripts/death_cause.gd
@@ -21958,7 +21958,7 @@ msgstr "スクリーンショット保存失敗"
 #: scripts/gear_ground.gd
 #: scripts/sword_cqb.gd
 msgid "RIFLE"
-msgstr "ライフル"
+msgstr "突撃砲"
 
 #. interface
 #: scripts/gear_ground.gd
@@ -22516,7 +22516,7 @@ msgstr " 死亡"
 #. interface
 #: scripts/hive_spire.gd
 msgid "BLACK MARROW    /    KILL THE SUPERIOR"
-msgstr "BLACK MARROW    /    上位種を撃破せよ"
+msgstr "BLACK MARROW    /    上位存在を撃破せよ"
 
 #. interface
 #: scripts/hive_spire.gd
@@ -22532,7 +22532,7 @@ msgstr "ハイヴ沈黙"
 #. interface
 #: scripts/hive_spire.gd
 msgid "DESTROY THE SUPERIOR"
-msgstr "上位種を撃破せよ"
+msgstr "上位存在を撃破せよ"
 
 #. interface
 #: scripts/hive_spire.gd
@@ -23844,7 +23844,7 @@ msgstr "カウンター！   %.1f"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 msgid "   (NO PYLON)"
-msgstr "   (パイロンなし)"
+msgstr "   (兵装担架なし)"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -23881,7 +23881,7 @@ msgstr "%s 斬撃(ドラッグ)   %s 盾防御   MMB バッシュ"
 #. interface
 #: scripts/hud.gd
 msgid "LMB CUT: DRAG UP BOTH, DOWN THRUST, LEFT / RIGHT THAT SWORD   RMB BLOCK   [5+LMB / RMB] ONE AWAY"
-msgstr "LMB 斬撃: 上ドラッグ両手斬り・下突き・左右各剣   RMB 防御   [5+LMB / RMB] 片方納刀"
+msgstr "LMB 斬撃: 上ドラッグ両手斬り・下突き・左右各刀   RMB 防御   [5+LMB / RMB] 片方納刀"
 
 #. interface
 #: scripts/hud.gd
@@ -23997,12 +23997,12 @@ msgstr "オフライン"
 #. interface
 #: scripts/hud.gd
 msgid "L PYLON"
-msgstr "左パイロン"
+msgstr "左兵装担架"
 
 #. interface
 #: scripts/hud.gd
 msgid "R PYLON"
-msgstr "右パイロン"
+msgstr "右兵装担架"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -24025,12 +24025,12 @@ msgstr "  79式長刀 (先に格納)"
 #. interface
 #: scripts/hud.gd
 msgid "L PYLON  EMPTY"
-msgstr "左パイロン  空き"
+msgstr "左兵装担架  空き"
 
 #. interface
 #: scripts/hud.gd
 msgid "L PYLON  TYPE-79"
-msgstr "左パイロン  79式長刀"
+msgstr "左兵装担架  79式長刀"
 
 #. interface
 #: scripts/hud.gd
@@ -26310,7 +26310,7 @@ msgstr "ピントル自動（自動照準・射撃）"
 #. interface
 #: scripts/key_binds.gd
 msgid "EXTRA PYLONS: AUTO / FORWARD"
-msgstr "追加パイロン：自動 / 前方"
+msgstr "追加兵装担架：自動 / 前方"
 
 #. interface
 #: scripts/key_binds.gd
@@ -27359,7 +27359,7 @@ msgstr "フロッグウィング"
 #: scripts/livery.gd
 #, c-format
 msgid "L hand %s, R hand %s, pylons %s + %s"
-msgstr "左手 %s、右手 %s、パイロン %s + %s"
+msgstr "左手 %s、右手 %s、兵装担架 %s + %s"
 
 #. interface
 #: scripts/livery.gd
@@ -27419,7 +27419,7 @@ msgstr "Tで肩部ピントルを展開し、突撃砲と連動射撃する。2�
 #. interface
 #: scripts/loading_screen.gd
 msgid "The 57 mm pylon autocannon fires armour-piercing slugs. Save it for the Tank-class swarm's big brothers."
-msgstr "57mmパイロン機関砲は徹甲弾を撃ち出す。戦車級の群れに混じる大型種のために温存せよ。"
+msgstr "57mm兵装担架機関砲は徹甲弾を撃ち出す。戦車級の群れに混じる大型種のために温存せよ。"
 
 #. interface
 #: scripts/loading_screen.gd
@@ -27529,12 +27529,12 @@ msgstr "79式長刀"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Pylon machine gun"
-msgstr "パイロン機関銃"
+msgstr "兵装担架機関砲"
 
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Heavy pylon cannon"
-msgstr "パイロン重機関砲"
+msgstr "兵装担架重機関砲"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -27549,21 +27549,21 @@ msgstr "兵装なし"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Pylon gun"
-msgstr "パイロン火器"
+msgstr "兵装担架火器"
 
 #. interface
 #: scripts/loadout_editor.gd
 #: scripts/rack_panel.gd
 #: scripts/tsf_os.gd
 msgid "LEFT PYLON"
-msgstr "左パイロン"
+msgstr "左兵装担架"
 
 #. interface
 #: scripts/loadout_editor.gd
 #: scripts/rack_panel.gd
 #: scripts/tsf_os.gd
 msgid "RIGHT PYLON"
-msgstr "右パイロン"
+msgstr "右兵装担架"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -27573,7 +27573,7 @@ msgstr "保持"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "PYLON GUN LAYOUT"
-msgstr "パイロン火器配置"
+msgstr "兵装担架火器配置"
 
 #. interface, TSF research
 #: scripts/loadout_editor.gd
@@ -27585,13 +27585,13 @@ msgstr "肩部ラック"
 #: scripts/loadout_editor.gd
 #: scripts/tsf_os.gd
 msgid "EXTRA LEFT PYLON"
-msgstr "追加左パイロン"
+msgstr "追加左兵装担架"
 
 #. interface
 #: scripts/loadout_editor.gd
 #: scripts/tsf_os.gd
 msgid "EXTRA RIGHT PYLON"
-msgstr "追加右パイロン"
+msgstr "追加右兵装担架"
 
 #. interface, mission
 #: scripts/loadout_editor.gd
@@ -27659,7 +27659,7 @@ msgstr "支援火器は両手持ち：%sに%sを装備"
 #: scripts/loadout_editor.gd
 #, c-format
 msgid "L  %s%s      R  %s%s      PYLONS  %s / %s"
-msgstr "左  %s%s      右  %s%s      パイロン  %s / %s"
+msgstr "左  %s%s      右  %s%s      兵装担架  %s / %s"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -27743,7 +27743,7 @@ msgstr "突撃砲"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Drawn from the launch, no pylon"
-msgstr "射出時から抜刀（パイロンなし）"
+msgstr "射出時から抜刀（兵装担架なし）"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -27763,7 +27763,7 @@ msgstr "機体固定：回転機関砲のみ"
 #. interface
 #: scripts/loadout_editor.gd
 msgid "This TSF has no pylons"
-msgstr "この戦術機にパイロンなし"
+msgstr "この戦術機に兵装担架なし"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -31067,12 +31067,12 @@ msgstr "機銃架オート：OFF（トリガー連動）"
 #. interface
 #: scripts/main.gd
 msgid "EXTRA PYLONS: AUTO, THEIR OWN TARGETS ALL ROUND"
-msgstr "追加パイロン：自動（全方位独立照準）"
+msgstr "追加兵装担架：自動（全方位独立照準）"
 
 #. interface
 #: scripts/main.gd
 msgid "EXTRA PYLONS: FORWARD, WITH THE PYLONS ON THE TRIGGERS"
-msgstr "追加パイロン：前方固定（パイロンと同時射撃）"
+msgstr "追加兵装担架：前方固定（兵装担架と同時射撃）"
 
 #. interface
 #: scripts/main.gd
@@ -34736,7 +34736,7 @@ msgstr "PING"
 #. interface
 #: scripts/net_panel.gd
 msgid "LOSS"
-msgstr "LOSS"
+msgstr "ロス"
 
 #. interface
 #: scripts/net_panel.gd
@@ -34944,12 +34944,12 @@ msgstr "   補給 %d%%   [%s] 兵装"
 #. interface
 #: scripts/op_respawn.gd
 msgid "   STAND STILL TO REFIT"
-msgstr "   静止して装備変更"
+msgstr "   静止して補給"
 
 #. interface
 #: scripts/op_respawn.gd
 msgid "   LAND AND STAND STILL TO REFIT"
-msgstr "   着地し静止して装備変更"
+msgstr "   着地し静止して補給"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -36874,12 +36874,12 @@ msgstr "次: %s  %d/%d XP"
 #: scripts/pilot_ranks.gd
 #, c-format
 msgid "NEXT: %s  %d/%d %s-GRADE%s COMPLETIONS"
-msgstr "次: %s  %d/%d (%s評価%s クリア)"
+msgstr "次: %s  %d/%d (%s評価%sでクリア)"
 
 #. interface
 #: scripts/pilot_ranks.gd
 msgid " OR BETTER"
-msgstr " 以上"
+msgstr "以上"
 
 #. interface
 #: scripts/pilot_ranks.gd
@@ -39715,7 +39715,7 @@ msgstr "着地して静止し、装備を取得"
 #. interface
 #: scripts/resupply.gd
 msgid "STAND STILL TO REARM"
-msgstr "静止して再補給"
+msgstr "静止して再武装"
 
 #. interface
 #: scripts/resupply.gd
@@ -41334,7 +41334,7 @@ msgstr "XINBAのライティング"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Xinba's sunlight, shadows and rain mist in missions. OFF: the game's own lighting, which runs faster. Picking a graphics preset sets this too: ON from MEDIUM up, OFF below. Alt+F7 switches it in a mission. How strong it is: F8 in the hangar.  Applies at once."
-msgstr "Xinba氏によるミッション中の太陽光・影・雨霧表現です。オフ：ゲーム標準のライティング（軽量）。グラフィックプリセットの選択時にも連動します（MEDIUM以上でオン、それ以下でオフ）。ミッション中はAlt+F7で切り替え、格納庫でF8で強度を調整できます。即時反映されます。"
+msgstr "Xinba氏によるミッション中の太陽光・影・雨霧表現です。オフ：ゲーム標準のライティング（軽量）。グラフィックプリセットの選択時にも連動します（MEDIUM以上でオン、それ以下でオフ）。ミッション中はAlt+F7で切り替え、格納庫でF8を押すと強度を調整できます。即時反映。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41485,7 +41485,7 @@ msgstr "長刀回転斬り視点"
 #. interface
 #: scripts/settings_rows.gd
 msgid "First person only. STEADY: the cockpit keeps facing your aim during the Q+E sword spin. SPINS WITH TSF: the view goes round with your TSF, which can make you feel sick. Always steady in VR.  Applies at once."
-msgstr "一人称視点専用。「固定」：Q+Eの近接長刀による回転斬り中も、コックピット視点が照準方向を向き続けます。「戦術機と連動」：戦術機に合わせて視点も回転します（3D酔いする場合があります）。VRでは常に固定になります。即時反映されます。"
+msgstr "一人称視点専用。「固定」：Q+Eの近接長刀による回転斬り中も、コックピット視点が照準方向を向き続けます。「戦術機と連動」：戦術機に合わせて視点も回転します（3D酔いする場合があります）。VRでは常に固定になります。即時反映。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41516,7 +41516,7 @@ msgstr "衝突警報"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone.  Applies at once."
-msgstr "ON：約2秒以内に大型BETA・壁・建物・地面へ衝突する進路にいると、飛行経路マーカーが赤変して「COLLISION」と表示され、警報音が鳴る。画面外の場合は赤い矢印で方向を示す。即時反映。"
+msgstr "ON：約2秒以内に大型BETA・壁・建物・地面へ衝突する進路にいると、飛行経路マーカーが赤変して「衝突」と表示され、警報音が鳴る。画面外の場合は赤い矢印で方向を示す。即時反映。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41526,7 +41526,7 @@ msgstr "パイロット通信"
 #. interface
 #: scripts/settings_rows.gd
 msgid "A look only. OFF: a still picture beside the radio's words. CAMERA: a pilot talking on the radio moves and speaks in a small window low on the screen. VN LARGE: a bigger one where there is room. Not in VR; anyone without a moving face keeps the still picture.  Applies at once."
-msgstr "表示形式のみの変更です。OFF：無線の台詞の横に静止画を表示。CAMERA：通話中のパイロットが画面下部の小窓で動きながら喋ります。VN LARGE：スペースがある場合に大きなウィンドウで表示。VRでは無効で、表情データがない人物は静止画になります。即時反映。"
+msgstr "表示形式のみの変更です。オフ：無線の台詞の横に静止画を表示。カメラ：通話中のパイロットが画面下部の小窓で動きながら喋ります。VN 大：スペースがある場合に大きなウィンドウで表示。VRでは無効で、表情データがない人物は静止画になります。即時反映。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -42589,7 +42589,7 @@ msgstr "薙ぎ払い接近"
 #. interface
 #: scripts/spire_boss.gd
 msgid "BETA   /   SUPERIOR"
-msgstr "BETA   /   スペリオル"
+msgstr "BETA   /   上位存在"
 
 #. interface
 #: scripts/spire_boss.gd
@@ -42600,7 +42600,7 @@ msgstr "左右交互入力   または   刀剣で切断"
 #: scripts/spire_boss.gd
 #, c-format
 msgid "FIRE AT SUPERIOR   /   FREE TSF %02d"
-msgstr "スペリオルを攻撃   /   戦術機 %02d を解放"
+msgstr "上位存在を攻撃   /   戦術機 %02d を解放"
 
 #. interface
 #: scripts/spire_boss.gd
@@ -43346,7 +43346,7 @@ msgstr "高速"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 IN HAND: NO PYLON TO STOW IT ON"
-msgstr "79式長刀装備中: 収納するパイロンなし"
+msgstr "79式長刀装備中: 収納する兵装担架なし"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -43448,7 +43448,7 @@ msgstr "%s手空き - 兵装担架に突撃砲なし"
 #: scripts/sword_cqb.gd
 #, c-format
 msgid "%s RIFLE %s THE %s PYLON   [H + %s] %s"
-msgstr "%s突撃砲 [%s: %sパイロン]   [H + %s] %s"
+msgstr "%s突撃砲 [%s: %s兵装担架]   [H + %s] %s"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43506,7 +43506,7 @@ msgstr "%s手空き"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "PYLON SWORD   [5] PUTS IT BACK"
-msgstr "パイロン長刀   [5] 収納"
+msgstr "兵装担架長刀   [5] 収納"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43523,7 +43523,7 @@ msgstr "%s を投棄"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 ON PYLON   [H + CLICK] RIFLES   LMB GRAB"
-msgstr "79式長刀（パイロン）   [H + CLICK] 突撃砲   LMB 掴む"
+msgstr "79式長刀（兵装担架）   [H + CLICK] 突撃砲   LMB 掴む"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -44342,7 +44342,7 @@ msgstr "79式長刀を抜刀"
 #. interface
 #: scripts/training.gd
 msgid "5  off its pylon, two hands"
-msgstr "5：パイロンから抜き両手持ち"
+msgstr "5：兵装担架から抜き両手持ち"
 
 #. interface
 #: scripts/training.gd
@@ -44402,7 +44402,7 @@ msgstr "刀身を横に構えた状態で至近距離をすれ違う     左 / �
 #. interface
 #: scripts/training.gd
 msgid "SWORD BACK ON ITS PYLON"
-msgstr "長刀をパイロンへ格納"
+msgstr "長刀を兵装担架へ格納"
 
 #. interface
 #: scripts/training.gd
@@ -47108,12 +47108,12 @@ msgstr "AMWS-21 支援仕様"
 #. interface
 #: scripts/weapons.gd
 msgid "Two 36 mm rifles, two heavy 120 mm pintle autocannons firing armour-piercing slugs that punch through BETA: line them up. Few shells."
-msgstr "36mm突撃銃×2、BETAを貫通する徹甲弾を放つ重120mmピントル機関砲×2を装備。一直線に並べて撃ち抜け。弾数は少ない。"
+msgstr "36mm突撃砲×2、BETAを貫通する徹甲弾を放つ重120mmピントル機関砲×2を装備。一直線に並べて撃ち抜け。弾数は少ない。"
 
 #. interface
 #: scripts/weapons.gd
 msgid "AR 36mm"
-msgstr "36mm突撃銃"
+msgstr "36mm突撃砲"
 
 #. interface
 #: scripts/weapons.gd
@@ -47123,7 +47123,7 @@ msgstr "120mm機関砲"
 #. interface
 #: scripts/weapons.gd
 msgid "Front line generalist: assault rifle and sword, medium pintles."
-msgstr "前線万能型：突撃銃と長刀、中口径ピントル砲を装備。"
+msgstr "前線万能型：突撃砲と長刀、中口径ピントル砲を装備。"
 
 #. interface
 #: scripts/weapons.gd
@@ -47133,12 +47133,12 @@ msgstr "20mmピントル砲"
 #. interface
 #: scripts/weapons.gd
 msgid "Ranged devastation: two MGs, heavy pintle autoguns. Eats ammo; no melee."
-msgstr "遠距離制圧型：機関銃×2、重ピントル機関砲を装備。弾薬消費が激しく、近接武器なし。"
+msgstr "遠距離制圧型：36mm機関砲×2、重ピントル機関砲を装備。弾薬消費が激しく、近接武器なし。"
 
 #. interface
 #: scripts/weapons.gd
 msgid "MG 36mm"
-msgstr "36mm機関銃"
+msgstr "36mm機関砲"
 
 #. interface
 #: scripts/weapons.gd
@@ -47149,7 +47149,7 @@ msgstr "57mm機関砲"
 #: scripts/weapons.gd
 #: scripts/xinba/research/Ammo.gd
 msgid "AC 120mm APFSDS"
-msgstr "120mm機関砲 APFSDS"
+msgstr "120mm突撃砲 APFSDS"
 
 #. interface
 #: scripts/weapons.gd
@@ -47578,7 +47578,7 @@ msgstr "予備"
 #. interface
 #: data/controls_card.json:caps.aux_auto.1
 msgid "PYLONS"
-msgstr "パイロン"
+msgstr "兵装担架"
 
 #. interface
 #: data/controls_card.json:caps.safety_arms.0
@@ -49540,7 +49540,7 @@ msgstr "国仲平野の予備発着場から開始。真野湾、避難所、両
 #. mission
 #: data/missions/seawall.json:description
 msgid "The BETA are coming out of the sea at Shiomi's wall. Launch from the mountain, hold the wall as long as it stands, and buy the people on the expressway every minute you can. The wall may not hold."
-msgstr "BETAがシオミの防潮壁の海側から押し寄せている。山側から発進し、防潮壁が持つ限り防衛線を維持して、高速道路の避難民のために1分でも多く時間を稼げ。防潮壁は持ちこたえられないかもしれない。"
+msgstr "BETAが潮見の防潮壁の海側から押し寄せている。山側から発進し、防潮壁が持つ限り防衛線を維持して、高速道路の避難民のために1分でも多く時間を稼げ。防潮壁は持ちこたえられないかもしれない。"
 
 #. mission
 #. Japanese in the game: 序章三「蛍」
@@ -51310,12 +51310,12 @@ msgstr "佐渡島 - 軌道降下"
 #. mission
 #: data/operations/seawall_hold_out.json:title
 msgid "THE SEAWALL: HOLD OUT 15:00"
-msgstr "防潮壁：15分間防衛"
+msgstr "防潮堤：15分間防衛"
 
 #. mission
 #: data/operations/seawall_no_end.json:title
 msgid "THE SEAWALL: NO END"
-msgstr "防潮壁：無限防衛"
+msgstr "防潮堤：無限防衛"
 
 #. mission
 #: data/sorties/ashfall_city/sortie.json:grades.B.desc
@@ -56207,7 +56207,7 @@ msgstr "防潮壁を守り抜いた"
 #: data/sorties/seawall/town_large.json:beats.3.key
 #: data/sorties/seawall/variant.json:hold.end.key
 msgid "SHIOMI IS SAFE - STAND BY"
-msgstr "シオミの安全確保 - 待機せよ"
+msgstr "潮見の安全確保 - 待機せよ"
 
 #. mission
 #: data/sorties/seawall/town_large.json:beats.4.objective
@@ -58887,7 +58887,7 @@ msgstr "旋回噴射、スピン、ハードダッシュ、ユニットの切断
 #. Japanese in the game: 今日は近接戦闘の訓練。装備の選び方から、剣と盾の使い方まで教えるわ。
 #: data/briefing_lines.json:lines.260.en
 msgid "Close combat training today. I'll take you from choosing a loadout through to using a sword and a shield."
-msgstr "今日は近接戦闘の訓練。兵装の選び方から、剣と盾の使い方まで教えるわ。"
+msgstr "今日は近接戦闘の訓練。兵装の選び方から、長刀と盾の使い方まで教えるわ。"
 
 #. briefing
 #. Japanese in the game: 標的はただの訓練用ダミーよ。打ち返してはこない。だから今日は、動きを体に覚えさせなさい。
@@ -62230,7 +62230,7 @@ msgstr "だめ、凛！悠真を連れて逃げて！"
 #. Japanese in the game: 全機、降下！あそこ、あの農家！ジャンプモード、彼女のそばに、今すぐ！
 #: data/radio_lines.json:lines.st_s5_order.en
 msgid "Everyone down! There, that farm! Jump mode, set down by her, NOW!"
-msgstr "全機、降下！あそこ、あの農家！ジャンプモード、彼女のそばに、今すぐ！"
+msgstr "全機、降下！あそこ、あの農家！跳躍モード、彼女のそばに、今すぐ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 紅中隊が急行中だ。三分持ちこたえろ。三分だ。
@@ -63182,7 +63182,7 @@ msgstr "ホタル小隊、高度六百まで上昇！今すぐ！六百からHAF
 #. Japanese in the game: 要撃級！全機、ジャンプモード！地面から離れて、そのまま浮いていなさい！戦車級に取り付かれるわよ！
 #: data/radio_lines.json:lines.st_s1_jumpmode.en
 msgid "Grappler-class! Everyone, jump mode! Get off the ground and stay off it! Don't let the Tank-class get on you!"
-msgstr "要撃級！全機、ジャンプモード！地面から離れて、そのまま浮いていなさい！戦車級に取り付かれるわよ！"
+msgstr "要撃級！全機、跳躍モード！地面から離れて、そのまま浮いていなさい！戦車級に取り付かれるわよ！"
 
 #. radio. Speaker: S1
 #. Japanese in the game: …緒方。…タンクファームが燃えてる。もう、守るデポなんて残ってない。
@@ -69538,7 +69538,7 @@ msgstr "予定より遅れている。速度を上げろ。"
 #. Japanese in the game: その場で待て。前方の状況を確認中だ。
 #: data/radio_lines_operations.json:lines.cp_op_wait.en
 msgid "Wait where you are. We're still confirming the situation ahead."
-msgstr "その場で待機せよ。前方の状況をなお確認中だ。"
+msgstr "その場で待機せよ。前方の状況を確認中だ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 前進を許可する。
@@ -69580,13 +69580,13 @@ msgstr "まだ気づかれていない。やむを得ない限り発砲するな
 #. Japanese in the game: まもなく前線を越える。その先へは支援を送れない。
 #: data/radio_lines_operations.json:lines.cp_op_cross_line.en
 msgid "You're about to cross the front line. We can't send help to you beyond that point."
-msgstr "まもなく最前線を越える。その先は援護を送れない。"
+msgstr "まもなく最前線を越える。その先へは援護を送れない。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 作戦区域を離れつつある。引き返せ。
 #: data/radio_lines_operations.json:lines.cp_op_leaving_area.en
 msgid "You're leaving the operation area. Turn back."
-msgstr "作戦空域から離脱しつつある。引き返せ。"
+msgstr "作戦区域から離脱しつつある。引き返せ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 予定の経路は塞がれている。マップの新しい経路を使え。
@@ -69604,7 +69604,7 @@ msgstr "指定の撤収地点へ向かえ。"
 #. Japanese in the game: 目標達成を確認した。
 #: data/radio_lines_operations.json:lines.cp_op_obj_done.en
 msgid "That objective is complete."
-msgstr "その目標は達成した。"
+msgstr "目標達成を確認した。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: よくやった。次の目標はマップに表示してある。
@@ -69634,7 +69634,7 @@ msgstr "近くに別の目標がある。弾薬に余裕があれば対処せよ
 #. Japanese in the game: 交代が来るまで、指定地点を守れ。
 #: data/radio_lines_operations.json:lines.cp_op_obj_defend.en
 msgid "Defend the marked position until you're relieved."
-msgstr "交代が到着するまで指定地点を防衛せよ。"
+msgstr "交代部隊が到着するまで指定地点を防衛せよ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 指定した目標を破壊せよ。
@@ -69658,7 +69658,7 @@ msgstr "何もなければ次のエリアへ移動せよ。"
 #. Japanese in the game: 近くで衛士が一名、機体を失っている。捜索して連れ帰れ。
 #: data/radio_lines_operations.json:lines.cp_op_obj_rescue.en
 msgid "A pilot is down near your position. Find them and bring them home."
-msgstr "現在地の近くでパイロットが撃墜された。捜索して連れ帰れ。"
+msgstr "近くで衛士が1名、機体を失っている。捜索して連れ帰れ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: まもなく車列がその区域を通過する。無事に送り届けろ。
@@ -69808,7 +69808,7 @@ msgstr "射撃中止。味方部隊がその区域に進入する。"
 #. Japanese in the game: 味方の戦術機が一機、行動不能になった。今、位置を表示する。
 #: data/radio_lines_operations.json:lines.cp_op_friendly_down.en
 msgid "One of our TSFs is down. We're marking its position now."
-msgstr "味方戦術機が1機撃墜された。現在、位置をマーキング中だ。"
+msgstr "味方の戦術機が1機、行動不能になった。現在、位置をマーキング中だ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 別の小隊が支援に向かっている。
@@ -69940,7 +69940,7 @@ msgstr "山岳地帯で通信が途絶える可能性がある。通信が切れ
 #. Japanese in the game: あの森の中は、こちらのセンサーではほとんど見えない。
 #: data/radio_lines_operations.json:lines.cp_op_map_forest.en
 msgid "Our sensors can't see much through that forest."
-msgstr "その森林越しではセンサーがほとんど通らない。"
+msgstr "その森林の向こうはセンサーでほとんど捉えられない。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 暗闇での作戦になる。互いに離れるな。
@@ -69958,7 +69958,7 @@ msgstr "今すぐそこから離脱しろ！"
 #. Japanese in the game: 高度が高すぎる。すぐに下げろ！
 #: data/radio_lines_operations.json:lines.cp_op_urg_low.en
 msgid "You're too high! Get down!"
-msgstr "高度が高すぎる！降下しろ！"
+msgstr "高度が高すぎる！すぐに下げろ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 防衛線が突破された！
@@ -69976,19 +69976,19 @@ msgstr "基地が攻撃を受けている！帰還して防衛しろ！"
 #. Japanese in the game: 車列が攻撃を受けている！
 #: data/radio_lines_operations.json:lines.cp_op_urg_convoy.en
 msgid "The convoy is under attack!"
-msgstr "輸送部隊が攻撃を受けている！"
+msgstr "輸送車列が攻撃を受けている！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 奴らが民間人へ向かっている。何としても止めろ！
 #: data/radio_lines_operations.json:lines.cp_op_urg_civilians.en
 msgid "They're heading straight for the civilians! Stop them!"
-msgstr "民間人に直進している！食い止めろ！"
+msgstr "民間人へ向かって直進している！食い止めろ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: もう時間がない！
 #: data/radio_lines_operations.json:lines.cp_op_urg_time.en
 msgid "You're almost out of time!"
-msgstr "時間がないぞ！"
+msgstr "もう時間がないぞ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: そちらの位置に砲撃が着弾する。退避しろ！
@@ -70504,7 +70504,7 @@ msgstr "4番、スペースを一回。跳んでみて！"
 #. Japanese in the game: 次は、ジャンプの頂点でもう一回スペース。ユニット点火、ジャンプモード！ Xなら地形追従つきで一発よ。
 #: data/radio_lines_prologue.json:lines.p1_s1_jm.en
 msgid "Now Space again at the top of the jump: the units light, jump mode! X does it in one, with the terrain assist."
-msgstr "次は、ジャンプの頂点でもう一回スペース。ユニット点火、ジャンプモード！ Xなら地形追従つきで一発よ。"
+msgstr "次は、ジャンプの頂点でもう一回スペース。ユニット点火、跳躍モード！ Xなら地形追従つきで一発よ。"
 
 #. radio. Speaker: S3
 #. Japanese in the game: 見てろよ、ひなた！ 完璧な点火！
@@ -73242,7 +73242,7 @@ msgstr "シミュレーション終了。その動き、体に染み込ませて
 #. Japanese in the game: 次は近接戦闘ね。剣の振り方、教えてあげるわ。
 #: data/radio_lines_sim.json:lines.ku_mv_done2.en
 msgid "Close combat next. I'll teach you how to swing a sword."
-msgstr "次は近接戦闘ね。剣の振り方を教えてあげるわ。"
+msgstr "次は近接戦闘ね。長刀の振り方を教えてあげるわ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: QとD、またはAとE。順番じゃなくて、同時に押すの。
@@ -73338,7 +73338,7 @@ msgstr "正面から撃たないで。すり抜けて、振り向いて、背中
 #. Japanese in the game: 今日は近接戦闘。BETAに張り付かれたら、銃より剣のほうが早い時もあるわ。
 #: data/radio_lines_sim.json:lines.ku_cq_intro.en
 msgid "Today it's close combat. Once the BETA are on top of you, a sword can be quicker than a gun."
-msgstr "今日は近接戦闘。BETAに張り付かれたら、銃より剣のほうが早い時もあるわ。"
+msgstr "今日は近接戦闘。BETAに張り付かれたら、銃より長刀のほうが早い時もあるわ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: まず装備の話。出撃前に格納庫で装備を選べるわ。ガン・スイーパーは手と肩に機関砲が四門。小型種の群れを薙ぎ払う装備よ。
@@ -73356,13 +73356,13 @@ msgstr "ヘビー・スイーパーは、兵装担架に57ミリ機関砲を積�
 #. Japanese in the game: ストーム・バンガードは前衛用。左腕に九二式の盾、右手に銃、肩に剣。今日は剣から始めて、最後に盾を付け替えるわ。
 #: data/radio_lines_sim.json:lines.ku_cq_loadouts3.en
 msgid "STORM VANGUARD is for the one up front: the Type-92 shield on the left arm, a gun in the right, a sword on the pylon. We'll start with the sword today and bolt the shield on at the end."
-msgstr "ストーム・バンガードは前衛用。左腕に92式装甲盾、右手に銃、兵装担架に剣を積むわ。今日は剣から始めて、最後に盾を装着するわよ。"
+msgstr "ストーム・バンガードは前衛用。左腕に92式装甲盾、右手に銃、兵装担架に長刀を積むわ。今日は長刀から始めて、最後に盾を装着するわよ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 剣を抜くには両手が空いてないとダメ。Hを押しながら左右クリックで、両方の銃を腰に収めて。
 #: data/radio_lines_sim.json:lines.ku_cq_holster.en
 msgid "You need both hands empty to draw the sword. Hold H and click left and right to put both rifles on your hips."
-msgstr "剣を抜くには両手が空いてないとダメ。Hを押しながら左右クリックで、両方の銃を腰に収めて。"
+msgstr "長刀を抜くには両手が空いてないとダメ。Hを押しながら左右クリックで、両方の銃を腰に収めて。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 五番キー。右肩の懸架腕が、七九式長刀を手に渡してくれるわ。
@@ -73398,7 +73398,7 @@ msgstr "機体に何かが取り付いたら、関節を狙われるわ。QとE�
 #. Japanese in the game: 剣を持ったままNOEに入ると、刃が横に構えられる。すれ違いざまに斬れるわ。
 #: data/radio_lines_sim.json:lines.ku_cq_noe.en
 msgid "Go into NOE with the sword out and the blade is held out at your side, so it cuts whatever you fly past."
-msgstr "剣を持ったままNOEに入ると、刃が横に構えられる。すれ違いざまに斬れるわ。"
+msgstr "長刀を持ったままNOEに入ると、刃が横に構えられる。すれ違いざまに斬れるわ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 前にダミーを一列に並べたわ。低く、近くをすり抜けて、三体斬りなさい。
@@ -73410,7 +73410,7 @@ msgstr "前にダミーを並べたわ。低く、近くをすり抜けて、3�
 #. Japanese in the game: 剣を懸架腕に戻して、五番。それからHと左右クリックで、銃を手に戻しなさい。
 #: data/radio_lines_sim.json:lines.ku_cq_sheathe.en
 msgid "Put the sword back on its pylon with five. Then H and both clicks to bring the rifles back into your hands."
-msgstr "5番で剣を兵装担架に戻して。それからHと左右クリックで、銃を手に戻しなさい。"
+msgstr "5番で長刀を兵装担架に戻して。それからHと左右クリックで、銃を手に戻しなさい。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 装備を替えるわ。ストーム・バンガード、九二式の盾を左腕に。
@@ -73428,7 +73428,7 @@ msgstr "左クリックを押し続けて盾を構える。防げるのは正面
 #. Japanese in the game: シミュレーション終了。剣も盾も、使い方は分かったわね。
 #: data/radio_lines_sim.json:lines.ku_cq_done.en
 msgid "Simulation complete. You know how to use a sword and a shield now."
-msgstr "シミュレーション終了。剣も盾も、使い方は分かったわね。"
+msgstr "シミュレーション終了。長刀も盾も、使い方は分かったわね。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: でも覚えておいて。ダミーは打ち返してこない。本物は違うわ。近接は最後の手段よ。
@@ -73446,7 +73446,7 @@ msgstr "Hを押しながら、左右両方クリック。銃を両方とも腰�
 #. Japanese in the game: 五番。剣を抜いて。
 #: data/radio_lines_sim.json:lines.ku_r_cq_draw_0_1.en
 msgid "Five. Draw the sword."
-msgstr "5番。剣を抜いて。"
+msgstr "5番。長刀を抜いて。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 左クリックを少し押さえてから離すの。すぐ離しちゃだめ。
@@ -73476,7 +73476,7 @@ msgstr "QとEを同時に。回転して。"
 #. Japanese in the game: コントロール。剣を持ったままNOEへ。
 #: data/radio_lines_sim.json:lines.ku_r_cq_noe_0_1.en
 msgid "Ctrl. NOE, with the sword still out."
-msgstr "Ctrl。剣を持ったままNOEへ。"
+msgstr "Ctrl。長刀を持ったままNOEへ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: もっと低く、もっと近く。刃が通るようにすり抜けるの。
@@ -73488,7 +73488,7 @@ msgstr "もっと低く、もっと近く。刃が通るようにすり抜ける
 #. Japanese in the game: 五番。剣を戻して。
 #: data/radio_lines_sim.json:lines.ku_r_cq_sheathe_0_1.en
 msgid "Five. Sword back on its pylon."
-msgstr "5番。剣を兵装担架に戻して。"
+msgstr "5番。長刀を兵装担架に戻して。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: Hと左右クリック。銃を手に戻して。
@@ -77092,7 +77092,7 @@ msgstr "……田んぼよりは楽だ。"
 #. Japanese in the game: よし！ 次はジャンプ。頂点でもう一度、ユニット点火。ジャンプモードで、そのまま保持！
 #: data/radio_lines_tutorial.json:lines.tu2_s1_hop.en
 msgid "Good! Now jump, and again at the top to light the units. Jump mode, and hold it there!"
-msgstr "よし！ 次はジャンプ。頂点でもう一度、ユニット点火。ジャンプモードで、そのまま保持！"
+msgstr "よし！ 次はジャンプ。頂点でもう一度、ユニット点火。跳躍モードで、そのまま保持！"
 
 #. radio. Speaker: S7
 #. Japanese in the game: うわっ、と、と……すみません、左に流れる！
@@ -78709,7 +78709,7 @@ msgstr "第一小隊は、私、つきかげ、はやぶさ、そして転属の
 #. Japanese in the game: 使うのはライフルの模擬弾だけ。肩の砲はロックされたまま。一機に四発当たったら撃墜判定。射撃をやめて、訓練場の端まで歩いて待機。最後まで誰かが残っていた小隊の勝ち。
 #: data/intro/briefing_kagari.json:lines.4.en
 msgid "Marker rounds only, from the rifles. The shoulder guns stay locked. Four paint hits on a machine and it's out: it stops firing, walks to the edge of the range and stands down. The last flight with anyone standing wins."
-msgstr "使うのはライフルの模擬弾だけ。肩の砲はロックされたまま。一機に四発当たったら撃墜判定。射撃をやめて、訓練場の端まで歩いて待機。最後まで誰かが残っていた小隊の勝ち。"
+msgstr "使うのは突撃砲の模擬弾だけ。肩の砲はロックされたまま。一機に四発当たったら撃墜判定。射撃をやめて、訓練場の端まで歩いて待機。最後まで誰かが残っていた小隊の勝ち。"
 
 #. intro. Speaker: kagari
 #. Japanese in the game: 屋代中尉が訓練場の管制と採点を担当します。大尉は丘の上から見ています。
@@ -79213,7 +79213,7 @@ msgstr "推進剤を大量に食うし、止まった的になるから。"
 #. Japanese in the game: ライフルが過熱するから。
 #: data/intro/class_quiz.json:questions.1.options.1.en
 msgid "It overheats the rifles."
-msgstr "ライフルが過熱するから。"
+msgstr "突撃砲が過熱するから。"
 
 #. intro
 #. Japanese in the game: 規則で禁止されているから。
@@ -79231,7 +79231,7 @@ msgstr "よろしい。跳んで、降りて、動く。ホバリングは必要
 #. Japanese in the game: 違います。ホバリングは推進剤を食いつぶすし、宙に止まっている機体はいちばん簡単な的です。ライフルは関係ありません。
 #: data/intro/class_quiz.json:questions.1.wrong.0.en
 msgid "No. Hovering eats your propellant, and a machine hanging still in the air is the easiest target there is. The rifles don't care either way."
-msgstr "違います。ホバリングは推進剤を食いつぶすし、宙に止まっている機体はいちばん簡単な的です。ライフルは関係ありません。"
+msgstr "違います。ホバリングは推進剤を食いつぶすし、宙に止まっている機体はいちばん簡単な的です。突撃砲は関係ありません。"
 
 #. intro. Speaker: yashiro
 #. Japanese in the game: 戦車級が機体の脚に取り付きました。どうする？
@@ -79249,7 +79249,7 @@ msgstr "そのまま飛ぶ。そのうち落ちる。"
 #. Japanese in the game: すぐに剥がす。急機動で振り落とすか、ナイフで。
 #: data/intro/class_quiz.json:questions.2.options.1.en
 msgid "Get it off now: a hard manoeuvre to throw it, or the knife."
-msgstr "すぐに剥がす。急機動で振り落とすか、ナイフで。"
+msgstr "すぐに剥がす。急機動で振り落とすか、短刀で。"
 
 #. intro
 #. Japanese in the game: コックピットに届く前に脱出する。
@@ -79339,7 +79339,7 @@ msgstr "隊長が射撃を許可するまで撃たない。"
 #. Japanese in the game: ライフルをしっかり持て、接敵が近い。
 #: data/intro/class_quiz.json:questions.4.options.1.en
 msgid "Hold your rifle tight; contact is coming."
-msgstr "ライフルをしっかり持て、接敵が近い。"
+msgstr "突撃砲をしっかり構えろ、接敵が近い。"
 
 #. intro
 #. Japanese in the game: レーザー級だけを撃て。
@@ -81639,7 +81639,7 @@ msgstr "[serious] 九州の俺の街は今や無人だ。全員避難した。�
 #. The [word] at the start picks the face: leave it in English.
 #: data/pilot_moods.json:lines.generic.hothead.7
 msgid "[annoyed] The Americans send rifles and speeches. Rifles I'll take."
-msgstr "[annoyed] アメリカはライフルと演説を送ってくる。ライフルだけはありがたく頂戴しておくさ。"
+msgstr "[annoyed] アメリカは突撃砲と演説を送ってくる。突撃砲だけはありがたく頂戴しておくさ。"
 
 #. chat
 #. The [word] at the start picks the face: leave it in English.
@@ -88069,7 +88069,7 @@ msgstr "お守り、持ってる？"
 #. Japanese in the game: おばあちゃんのを。パイロットスーツに縫い付けてある。
 #: data/pilot_pool.json:lines.bt_charm_b.a.en
 msgid "My grandmother's. Sewn into my flight suit."
-msgstr "おばあちゃんのを。パイロットスーツに縫い付けてある。"
+msgstr "おばあちゃんのを。強化装備に縫い付けてある。"
 
 #. character
 #. Japanese in the game: …じゃあ、二人分守ってもらって。
@@ -91017,7 +91017,7 @@ msgstr "74式近接戦闘長刀"
 #. TSF research
 #: scripts/xinba/research/Blades.gd
 msgid "Type 77 / J-series Saber"
-msgstr "77式長刀 / 殲撃系サーベル"
+msgstr "77式長刀 / J系サーベル"
 
 #. TSF research
 #: scripts/xinba/research/Blades.gd
@@ -91062,7 +91062,7 @@ msgstr "固定ランチャー"
 #. TSF research
 #: scripts/xinba/research/BMPT.gd
 msgid "Rack salvo · 0.5 s covers"
-msgstr "ラック斉射 · カバー 0.5秒"
+msgstr "ラック斉射 · カバー開放 0.5秒"
 
 #. TSF research
 #: scripts/xinba/research/BMPT.gd
@@ -91242,7 +91242,7 @@ msgstr "空中支援"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Jian-8"
-msgstr "殲-8"
+msgstr "J-8"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -91617,7 +91617,7 @@ msgstr "MiG-23"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Cheburashka"
-msgstr "チボラシュカ"
+msgstr "チェブラーシカ"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -91632,7 +91632,7 @@ msgstr "MiG-29"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Lastochka"
-msgstr "フルクラム"
+msgstr "ラーストチカ"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -91770,7 +91770,7 @@ msgstr "Tier %d   ·   %d スロット   ·   %.1f DPS"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "%.2f DMG   /   %.0f RPM"
-msgstr "単発 %.2f   /   %.0f 発/分"
+msgstr "威力 %.2f   /   %.0f 発/分"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -91842,7 +91842,7 @@ msgstr "徹甲榴 APHE"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Charge %d   /   Casing strength %d"
-msgstr "装薬 %d   /   弾殻強度 %d"
+msgstr "炸薬 %d   /   弾体強度 %d"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -91882,7 +91882,7 @@ msgstr "無料換装"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Calibre is independent. Charge and casing share two points."
-msgstr "口径は独立。装薬と弾殻強度で計2ptを自動配分。"
+msgstr "口径は独立。炸薬と弾体強度で計2ptを自動配分。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -91892,17 +91892,17 @@ msgstr "口径"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "%d rounds"
-msgstr "%d 発/匣"
+msgstr "%d 発/弾倉"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Charge"
-msgstr "装薬"
+msgstr "炸薬"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Casing strength"
-msgstr "弾殻強度"
+msgstr "弾体強度"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92022,12 +92022,12 @@ msgstr "12 発の子弾へ分離（各 75 ダメージ）。通常ルールで�
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Hand / pylon   ·   6 × %d rounds   ·   3 s reload"
-msgstr "手持ち / 担架   ·   6発 × %d弾倉   ·   装填 3秒"
+msgstr "手持ち / 兵装担架   ·   6発 × %d弾倉   ·   装填 3秒"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "%d loaded plus %d spares, %d total."
-msgstr "装填 %d 発、予備 %d 匣、計 %d 発。"
+msgstr "装填 %d 発、予備 %d 弾倉、計 %d 発。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92057,17 +92057,17 @@ msgstr "肩部"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Hangar → Pauldron racks"
-msgstr "格納庫 → 肩部兵装（左右1対）"
+msgstr "格納庫 → 肩部ラック（左右1組）"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "%d unit per refill · Airdrops, convoys or posts"
-msgstr "1組 %d 枠消費 · 空投・車列・指揮所で補給可"
+msgstr "1組 %d 枠消費 · 空中投下・車列・指揮所で補給可"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "%d units per refill · Convoys or posts only"
-msgstr "1組 %d 枠消費 · 車列・指揮所のみ補給可（空投不可）"
+msgstr "1組 %d 枠消費 · 車列・指揮所のみ補給可（空中投下不可）"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92102,7 +92102,7 @@ msgstr "片手   ·   精密直射"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Two hands   ·   G swaps calibre, Z zooms"
-msgstr "両手1挺   ·   G 口径切替、Z 倍率変更"
+msgstr "両手持ち   ·   G 口径切替、Z 倍率変更"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92112,7 +92112,7 @@ msgstr "手持ち専用"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Hangar → Left / Right pylon   ·   T deploy, G calibre"
-msgstr "格納庫 → 左右パイロン   ·   T 展開、G 口径切替"
+msgstr "格納庫 → 左右兵装担架   ·   T 展開、G 口径切替"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92267,7 +92267,7 @@ msgstr "装弾数"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Rounds per gun"
-msgstr "1丁あたり携行弾数"
+msgstr "1挺あたり携行弾数"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92282,7 +92282,7 @@ msgstr "反動"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Max spread multiplier"
-msgstr "連射散布上限"
+msgstr "連射散布倍率"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92332,7 +92332,7 @@ msgstr "1発毎装填"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Turn (charge / fire)"
-msgstr "蓄積・照射時旋回"
+msgstr "旋回（チャージ / 照射中）"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92387,7 +92387,7 @@ msgstr "散弾 CAN"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Hands, all pylons and JF-120  ·  Solo / co-op"
-msgstr "手持ち・全パイロン・JF-120   ·   単独/協力"
+msgstr "手持ち・全兵装担架・JF-120   ·   ソロ / マルチ"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92402,7 +92402,7 @@ msgstr "協力同期済   ·   ホスト側でダメージ判定"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Stock damage until all pilots sync in flight"
-msgstr "標準判定   ·   出撃後に全員同版で同期有効化"
+msgstr "標準判定   ·   出撃後、全員の同期完了で有効化"
 
 #. TSF research, TSF research guide
 #: scripts/xinba/research/Board.gd
@@ -92443,7 +92443,7 @@ msgstr "この武装パックを有効化して再起動してください"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Fixed weapons. For other TSFs only."
-msgstr "固定武装。本項は他機体専用"
+msgstr "固定武装。他機体専用"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92453,7 +92453,7 @@ msgstr "F-14 独立肩部搭載、4挺同時保持可"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Equip the pair in Pauldron Racks."
-msgstr "格納庫「肩部兵装」で左右1対装備"
+msgstr "格納庫「肩部ラック」で左右1組装備"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92498,7 +92498,7 @@ msgstr "第 %d 世代"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Datalink fitted    −200 GE"
-msgstr "超控指揮データリンク装備完了    −200 GE"
+msgstr "指揮統制データリンク装備完了    −200 GE"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92518,7 +92518,7 @@ msgstr "未購入。機体・残高・解放状態を確認してください。
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Four-Blade Link unlocked    −%d GE"
-msgstr "四刀連動を永久解放    −%d GE"
+msgstr "四刀連動 恒久解放    −%d GE"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92528,7 +92528,7 @@ msgstr "コクーン 恒久解放    −200 GE"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Speed damage unlocked    −200 GE"
-msgstr "高速増傷 恒久解放    −200 GE"
+msgstr "高速威力強化 恒久解放    −200 GE"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92543,7 +92543,7 @@ msgstr "残り出撃数と GE 残高を確認してください。"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "F-47    /    Formation · Command Override Datalink"
-msgstr "F-47    /    編隊 · 超控指揮データリンク"
+msgstr "F-47    /    編隊 · 指揮統制データリンク"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92563,7 +92563,7 @@ msgstr "指揮P消費はホスト限定。複数機重複不可、名簿階級�
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Permanent unlock. Free refits, no regular slot used."
-msgstr "永久解放。無料着脱可、通常スロットを消費しません。"
+msgstr "恒久解放。無料着脱可、通常スロットを消費しません。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92613,17 +92613,17 @@ msgstr "J-20   /   四刀連動    ·    ソロ＆マルチ対応"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Trails match the longer reach. Damage per blade and speed are unchanged."
-msgstr "軌跡も延長されたリーチに追従。単刀威力と機体速度は不変。"
+msgstr "刀身の軌跡も延長されたリーチに追従。1本あたりの威力と機体速度は不変。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Twin NOE    Stock grip, reach +20%    ·    Q+D / E+A pivot +25%"
-msgstr "ツインNOE    標準グリップ、リーチ +20%    ·    Q+D / E+A 旋回 +25%"
+msgstr "二刀NOE    標準保持、リーチ +20%    ·    Q+D / E+A 旋回斬り +25%"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Four blades    NOE X stance +20%    ·    Q+D / E+A pivot +40%"
-msgstr "四刀    超低空X字 +20%    ·    Q+D / E+A 旋回斬 +40%"
+msgstr "四刀    NOE X字構え +20%    ·    Q+D / E+A 旋回斬 +40%"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92633,7 +92633,7 @@ msgstr "Alt ダッシュおよび二刀特殊モーションに背面長刀が�
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Permanent, no slot required. The host resolves co-op hits."
-msgstr "永久解放・通常枠不要。マルチ時はホスト側で命中判定。"
+msgstr "恒久解放・通常枠不要。マルチ時はホスト側で命中判定。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92659,7 +92659,7 @@ msgstr "待機中は非加算。回避か防御発動後、0から再計数。"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "J-36   /   Speed damage"
-msgstr "J-36   /   高速増傷"
+msgstr "J-36   /   高速威力強化"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92774,12 +92774,12 @@ msgstr "あと %d GE 不足"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Datalink fitted"
-msgstr "超控指揮データリンクを装備しました"
+msgstr "指揮統制データリンクを装備しました"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Datalink removed"
-msgstr "超控指揮データリンクを取り外しました"
+msgstr "指揮統制データリンクを取り外しました"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92814,7 +92814,7 @@ msgstr "弾種保存に失敗。前回の選択を保持しました"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Saved for all 120 mm guns, including inner pylons."
-msgstr "弾種保存済。手持ちと全パイロン 120 mm 砲に同期。"
+msgstr "弾種保存済。手持ちと全兵装担架 120 mm 砲に同期。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92824,17 +92824,17 @@ msgstr "他の戦術機でもアンロック済み。"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Unlocked. Equip in the hangar."
-msgstr "アンロック完了。ハンガーで装備してください。"
+msgstr "アンロック完了。格納庫で装備してください。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Selected"
-msgstr "本機"
+msgstr "選択中"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Original paint restored"
-msgstr "初期塗装を復元しました"
+msgstr "原作配色を復元しました"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92884,7 +92884,7 @@ msgstr "プレミアム"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Pro %d"
-msgstr "会員 %d"
+msgstr "プレミアム %d"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92904,7 +92904,7 @@ msgstr "←  戻る"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Guide · FX"
-msgstr "案内 · 光影"
+msgstr "案内 · FX"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92955,7 +92955,7 @@ msgstr "ソ連"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Joint"
-msgstr "共同"
+msgstr "共同開発"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -92965,7 +92965,7 @@ msgstr "最終出撃"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Validation mode. Research is read-only. No legacy import."
-msgstr "検証モード：開発口座は読取専用、旧データ未移行。"
+msgstr "検証モード：開発アカウントは読み取り専用です。旧データの引き継ぎはありません。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93010,7 +93010,7 @@ msgstr "特殊機体"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "All 48 prerequisites unlocked"
-msgstr "全48個の前提条件をアンロック済み"
+msgstr "前提となる全48機を解放済み"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93055,7 +93055,7 @@ msgstr "使用中"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "1st Lt."
-msgstr "要中尉"
+msgstr "中尉以上"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93185,7 +93185,7 @@ msgstr "編隊"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Command Override Link"
-msgstr "超控指揮データリンク"
+msgstr "指揮統制リンク"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93240,7 +93240,7 @@ msgstr "ソロ＆マルチ   ·   通常枠不要"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Twin hit reach +20%   Four +20%    Q+D / E+A +25% / +40%"
-msgstr "2連撃リーチ +20%   4連撃 +20%    Q+D / E+A +25% / +40%"
+msgstr "二刀リーチ +20%   四刀 +20%    Q+D / E+A +25% / +40%"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93270,7 +93270,7 @@ msgstr "待機中は非加算。自動回避/防御後リセット。"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Special   /   Speed damage"
-msgstr "特殊強化   /   高速増傷"
+msgstr "特殊強化   /   高速威力強化"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93375,17 +93375,17 @@ msgstr "跳躍初速"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Hover / boost"
-msgstr "ホバー 巡航 / 加力"
+msgstr "ホバー 巡航 / ブースト"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "NOE / boost"
-msgstr "低空 巡航 / 加力"
+msgstr "低空 巡航 / ブースト"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "HAF / boost"
-msgstr "高空 巡航 / 加力"
+msgstr "高空 巡航 / ブースト"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93505,12 +93505,12 @@ msgstr "100 / 200 / 300 撃破"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "1 auto charge"
-msgstr "自動充填 · 1 層"
+msgstr "自動充填 · 1 回分"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Speed damage active"
-msgstr "高速増傷 解放済"
+msgstr "高速威力強化 解放済"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93536,7 +93536,7 @@ msgstr "戦術攻撃機 (TSA)"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Flight"
-msgstr "飛行"
+msgstr "飛行型"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93606,7 +93606,7 @@ msgstr "長刀外観    ·    すべて無料"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Equip the Type 79 in the hangar to use this skin on both hands and racks across all TSFs."
-msgstr "格納庫で79式長刀を装備すると、全機体の左右手・パイロンに選択外観が適用されます。"
+msgstr "格納庫で79式長刀を装備すると、全機体の手持ち・兵装担架に選択した外観が適用されます。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93776,7 +93776,7 @@ msgstr "AMWS-21/120"
 #: scripts/xinba/research/QuadGuns.gd
 #: xinba/NDIV_Research/weapons.json:jf120.en
 msgid "JF-120"
-msgstr "JF-120 重支援砲"
+msgstr "JF-120"
 
 #. TSF research
 #: scripts/xinba/research/LaunchCue.gd
@@ -93831,13 +93831,13 @@ msgstr "F8   研究でアンロック"
 #. TSF research
 #: scripts/xinba/research/Pilot.gd
 msgid "Dual guns only"
-msgstr "両手装備のみ"
+msgstr "二連装砲のみ"
 
 #. TSF research
 #: scripts/xinba/research/PodFX.gd
 #: scripts/xinba/research/QuadGuns.gd
 msgid "MOVING"
-msgstr "作動中"
+msgstr "開閉中"
 
 #. TSF research
 #: scripts/xinba/research/PodFX.gd
@@ -93863,7 +93863,7 @@ msgstr "EM-99"
 #. TSF research
 #: scripts/xinba/research/QuadGuns.gd
 msgid "IN"
-msgstr "格納"
+msgstr "内蔵"
 
 #. TSF research
 #: scripts/xinba/research/QuadGuns.gd
@@ -93928,7 +93928,7 @@ msgstr "近距離連射"
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
 msgid "Light pod · Short-range support"
-msgstr "軽型ミサイルポッド · 近距離制圧"
+msgstr "軽ミサイルポッド · 近距離制圧"
 
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
@@ -93948,7 +93948,7 @@ msgstr "大容量"
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
 msgid "Light pod · Sustained fire"
-msgstr "軽型ミサイルポッド · 持続制圧"
+msgstr "軽ミサイルポッド · 持続制圧"
 
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
@@ -93963,12 +93963,12 @@ msgstr "92式より高速だが、爆風半径はやや狭い。"
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
 msgid "Phenix Triple"
-msgstr "Phenix 3連装"
+msgstr "フェニックス 3連装"
 
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
 msgid "Heavy pod · Area saturation"
-msgstr "重型ミサイルポッド · 遠距離広域制圧"
+msgstr "重ミサイルポッド · 遠距離広域制圧"
 
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
@@ -93993,12 +93993,12 @@ msgstr "高速打撃"
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
 msgid "AIM-54CPP · 4-cell heavy missile pod"
-msgstr "AIM-54CPP · 4連装重型ミサイルポッド"
+msgstr "AIM-54CPP · 4連装重ミサイルポッド"
 
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
 msgid "R-376M · 6-cell heavy missile pod"
-msgstr "R-376M · 6連装重型ミサイルポッド"
+msgstr "R-376M · 6連装重ミサイルポッド"
 
 #. TSF research
 #: scripts/xinba/research/Shoulder.gd
@@ -94050,12 +94050,12 @@ msgstr "20秒 · 1回"
 #. TSF research
 #: scripts/xinba/research/TacDisplay.gd
 msgid "AI diamond"
-msgstr "AI 菱形陣"
+msgstr "AI ダイヤモンド編隊"
 
 #. TSF research
 #: scripts/xinba/research/TacDisplay.gd
 msgid "AI hold"
-msgstr "AI 待機"
+msgstr "AI 拠点防衛"
 
 #. TSF research
 #: scripts/xinba/research/TacDisplay.gd
@@ -94105,7 +94105,7 @@ msgstr "使用済み"
 #. TSF research
 #: scripts/xinba/research/TacDisplay.gd
 msgid "CD"
-msgstr "CD"
+msgstr "CT"
 
 #. TSF research
 #: scripts/xinba/research/WingFit.gd
@@ -94299,7 +94299,7 @@ msgstr "加速度+20%、最高速度+2%、超低空旋回+15%。背面マウン�
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.cocoon.desc_en
 msgid "Separate Su-47E and Su-37UB unlocks. Hold MMB 0.5 s to toggle. 300 s per sortie. Active evasion doubles fuel use. Each auto-dodge costs 20 s. Manual stop costs 10 s."
-msgstr "Su-47E / Su-37UB それぞれ個別に解放。個人撃破100→200→以降300ごとに自動チャージ（1層保持）。自動回避・迎撃で1層消費。"
+msgstr "Su-47E / Su-37UB それぞれ個別に解放。個人撃破100→200→以降300ごとに自動チャージ（1回分保持）。自動回避・迎撃で1回分消費。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.tsa.desc_en
@@ -94364,7 +94364,7 @@ msgstr "日本系・高精度  ·  Tier 1"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:type87v3.line_en
 msgid "36 mm   1080 rpm   ·   1.67 DMG   ·   2000 rounds"
-msgstr "36 mm   1080 発/分   ·   単発 1.67   ·   2000 発"
+msgstr "36 mm   1080 発/分   ·   威力 1.67   ·   2000 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:type87v3.trait_en
@@ -94385,7 +94385,7 @@ msgstr "米国系・汎用  ·  Tier 1"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:amws21.line_en
 msgid "36 mm   1050 rpm   ·   1.72 DMG   ·   2000 rounds"
-msgstr "36 mm   1050 発/分   ·   単発 1.72   ·   2000 発"
+msgstr "36 mm   1050 発/分   ·   威力 1.72   ·   2000 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:type82.en
@@ -94405,7 +94405,7 @@ msgstr "中華系・高威力弾  ·  Tier 1"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:type82.line_en
 msgid "36 mm   900 rpm   ·   2.00 DMG   ·   1700 rounds"
-msgstr "36 mm   900 発/分   ·   単発 2.00   ·   1700 発"
+msgstr "36 mm   900 発/分   ·   威力 2.00   ·   1700 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:type82.trait_en
@@ -94431,27 +94431,27 @@ msgstr "欧州系・高速装填  ·  Tier 1"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:gws9.line_en
 msgid "36 mm   1170 rpm   ·   1.54 DMG   ·   1600 rounds"
-msgstr "36 mm   1170 発/分   ·   単発 1.54   ·   1600 発"
+msgstr "36 mm   1170 発/分   ·   威力 1.54   ·   1600 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j11ac.en
 msgid "J-11 AC"
-msgstr "J-11 連装突撃砲"
+msgstr "J-11 突撃砲"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j11ac.short_en
 msgid "CN · Improved impact"
-msgstr "中華系・重弾改良"
+msgstr "中華系・強化高威力弾"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j11ac.role_en
 msgid "CN · Improved impact  ·  Tier 2"
-msgstr "中華系・重弾改良  ·  Tier 2"
+msgstr "中華系・強化高威力弾  ·  Tier 2"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j11ac.line_en
 msgid "36 mm   954 rpm   ·   2.15 DMG   ·   1700 rounds"
-msgstr "36 mm   954 発/分   ·   単発 2.15   ·   1700 発"
+msgstr "36 mm   954 発/分   ·   威力 2.15   ·   1700 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j11ac.trait_en
@@ -94471,7 +94471,7 @@ msgstr "ソ連系・高発射速度  ·  Tier 1"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:a97.line_en
 msgid "36 mm   1350 rpm   ·   1.34 DMG   ·   1900 rounds"
-msgstr "36 mm   1350 発/分   ·   単発 1.34   ·   1900 発"
+msgstr "36 mm   1350 発/分   ·   威力 1.34   ·   1900 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:a97.trait_en
@@ -94496,7 +94496,7 @@ msgstr "米国系・持続戦闘  ·  Tier 2"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:yf23ac.line_en
 msgid "36 mm   1125 rpm   ·   1.82 DMG   ·   2600 rounds"
-msgstr "36 mm   1125 発/分   ·   単発 1.82   ·   2600 発"
+msgstr "36 mm   1125 発/分   ·   威力 1.82   ·   2600 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:yf23ac.trait_en
@@ -94531,22 +94531,22 @@ msgstr "120 mm 専用。AUTO追尾射撃対応。補給可能。"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j36ac.en
 msgid "J-36 AC"
-msgstr "J-36 連装突撃砲"
+msgstr "J-36 突撃砲"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j36ac.short_en
 msgid "CN · Heavy penetrator"
-msgstr "中華系・高速重弾"
+msgstr "中華系・重量貫通弾"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j36ac.role_en
 msgid "CN · Heavy penetrator  ·  Tier 3"
-msgstr "中華系・高速重弾  ·  Tier 3"
+msgstr "中華系・重量貫通弾  ·  Tier 3"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j36ac.line_en
 msgid "36 mm   1008 rpm   ·   2.28 DMG   ·   1700 rounds"
-msgstr "36 mm   1008 発/分   ·   単発 2.28   ·   1700 発"
+msgstr "36 mm   1008 発/分   ·   威力 2.28   ·   1700 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j36ac.trait_en
@@ -94586,7 +94586,7 @@ msgstr "AMWS-21 支援型"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:amws21s.short_en
 msgid "Dual support"
-msgstr "連装支援"
+msgstr "連装支援砲"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:amws21s.role_en
@@ -94626,7 +94626,7 @@ msgstr "57 / 105 / 220 mm。AUTO / SEMI 切替対応。"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:mk57.trait_en
 msgid "Two points split between charge and casing."
-msgstr "2ポイントを装薬量と弾殻強度に配分。"
+msgstr "2ポイントを炸薬量と弾体強度に配分。"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:jf120.short_en
@@ -94661,7 +94661,7 @@ msgstr "指向性エネルギー兵器"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j36l.line_en
 msgid "The blue beam pierces enemies in line."
-msgstr "蒼色ビームが直線上の敵を貫通。"
+msgstr "青いビームが直線上の敵を貫通。"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:j36l.trait_en
@@ -94676,7 +94676,7 @@ msgstr "1200 mm OTH 支援砲"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:oth1200.short_en
 msgid "Blast"
-msgstr "広域爆圧"
+msgstr "広域爆風"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:oth1200.role_en
@@ -94716,7 +94716,7 @@ msgstr "2 秒チャージ後、瞬間貫通・5 秒間照射。"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:rail99.trait_en
 msgid "Destroys Effect on BETA. Terrain blocks the beam."
-msgstr "BETAを即死貫通。地形で遮蔽。"
+msgstr "BETAを即死させる。地形で遮蔽。"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:a97m2b.short_en
@@ -94731,7 +94731,7 @@ msgstr "ソ連系・強化連射  ·  Tier 2"
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:a97m2b.line_en
 msgid "36 mm   2160 rpm   ·   ~0.9467 DMG   ·   2850 rounds"
-msgstr "36 mm   2160 発/分   ·   単発 ~0.9467   ·   2850 発"
+msgstr "36 mm   2160 発/分   ·   威力 ~0.9467   ·   2850 発"
 
 #. TSF research
 #: xinba/NDIV_Research/weapons.json:a97m2b.trait_en
@@ -94926,7 +94926,7 @@ msgstr "完全・断片状の AL 雲およびマップ要請の AL 弾幕は、�
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "Each airdrop crate holds one missile supply unit, each convoy two and each forward command post six. The team shares these reserves for the sortie. A refill costs one unit for light missiles (Type 92, MLTMS-18) or two for heavy missiles (Phenix, AIM-54CPP, R-376M). Crates cannot pool units and only refill light racks. Missile refills use no gun magazines. Project100 cannot reload its built-in missiles in the field."
-msgstr "補給木箱にはミサイル補給単位が 1 単位、輸送車列には 2 単位、前線指揮所には 6 単位含まれており、出撃中は部隊全体で予備を共有します。補充には軽ミサイル（92式、MLTMS-18）で 1 単位、重ミサイル（Phenix、AIM-54CPP、R-376M）で 2 単位を消費します。木箱同士の単位合算はできず、軽ミサイルポッドのみ補充可能です。ミサイル補充では銃砲の弾倉を消費しません。Project100 の内蔵ミサイルは戦場での再装填ができません。"
+msgstr "補給木箱にはミサイル補給単位が 1 単位、輸送車列には 2 単位、前線指揮所には 6 単位含まれており、出撃中は部隊全体で予備を共有します。補充には軽ミサイル（92式、MLTMS-18）で 1 単位、重ミサイル（フェニックス、AIM-54CPP、R-376M）で 2 単位を消費します。木箱同士の単位合算はできず、軽ミサイルポッドのみ補充可能です。ミサイル補充では銃砲の弾倉を消費しません。Project100 の内蔵ミサイルは戦場での再装填ができません。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -95001,7 +95001,7 @@ msgstr "中華系統の初期機体は J-8 になりました（既存の J-8F �
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "The Su-37UB leads to the Su-47E and then T50-1. The Su-37M2 leads to Project100. Stock A-10 and A-10K share one unlock. Research the A-10C separately. Regular Gen 3 requires 1st Lt. Joint Research has no rank gate. Classified projects require ACE. BMPT requires the original 48 TSFs. M78 is optional. Existing owners regain access after unlocking the F-15 ACTV and F-47 without buying BMPT again."
-msgstr "Su-37UBからはSu-47E、続いてT50-1へ派生します。Su-37M2からはProject100へ派生します。標準のA-10とA-10Kはアンロックを共有しますが、A-10Cは個別に研究が必要です。通常の第3世代機は中尉以上が必要で、共同研究枠には階級制限がありません。機密計画にはエース階級が必要です。BMPTには初期の戦術機48機の取得が必要で、M78は任意です。既に所有している場合は、BMPTを再購入しなくてもF-15 ACTVとF-47をアンロックすれば再び使用可能になります。"
+msgstr "Su-37UBからはSu-47E、続いてT50-1へ派生します。Su-37M2からはProject100へ派生します。標準のA-10とA-10Kはアンロックを共有しますが、A-10Cは個別に研究が必要です。通常の第3世代機は中尉以上が必要で、共同開発ツリーには階級制限がありません。機密計画にはエース階級が必要です。BMPTには初期の戦術機48機の取得が必要で、M78は任意です。既に所有している場合は、BMPTを再購入しなくてもF-15 ACTVとF-47をアンロックすれば再び使用可能になります。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -95141,12 +95141,12 @@ msgstr "第1・第2・第3世代の基本価格は 1,000 / 2,500 / 4,000 SL で�
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "Black question marks indicate classified gear. Reach Ace pilot class to see and research it. Existing purchases carry over. BMPT appears once you own its original 48 prerequisites."
-msgstr "黒い疑問符は機密装備を示します。エースパイロット階級に到達すると閲覧・研究が可能になります。既存の購入履歴は引き継がれます。BMPTは初期の前提機48機をすべて所有すると表示されます。"
+msgstr "黒い疑問符は機密装備を示します。エース階級に到達すると閲覧・研究が可能になります。既存の購入履歴は引き継がれます。BMPTは初期の前提機48機をすべて所有すると表示されます。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "The fifth branch is now Joint Research. F-CK-1, Lavi, Rafale, EF-2000, M78 and BMPT have no rank gate. F-CK-1 and Lavi cost 300 GE each. The other four cost 600 GE each. All traits are included. Buy the first five in any order. BMPT keeps its previous requirements."
-msgstr "第5ツリーが「共同研究」になりました。F-CK-1、Lavi、Rafale、EF-2000、M78、BMPTには階級制限がありません。F-CK-1とLaviは各300 GE、残る4機は各600 GEで、すべての特性が含まれます。最初の5機は順不同で購入可能です。BMPTは従来通りの前提条件を維持しています。"
+msgstr "第5ツリーが「共同開発」になりました。F-CK-1、Lavi、Rafale、EF-2000、M78、BMPTには階級制限がありません。F-CK-1とLaviは各300 GE、残る4機は各600 GEで、すべての特性が含まれます。最初の5機は順不同で購入可能です。BMPTは従来通りの前提条件を維持しています。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -95211,7 +95211,7 @@ msgstr "50機中49機には固有の特性が組み込まれています（BMPT�
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "Standard TSFs cost the base price in SL plus the sum of their trait prices. All four starters are free. F-CK-1 and Lavi cost 300 GE each. The other four Joint Research TSFs cost 600 GE each, including all traits. No SL is charged. Existing owners pay nothing extra."
-msgstr "通常の戦術機は基本価格（SL）に各特性の価格を加算した費用がかかります。初期機4機はすべて無料です。F-CK-1とLaviは各300 GE、その他の共同研究戦術機4機はすべての特性を含め各600 GEで、SLは不要です。既に所有しているプレイヤーへの追加請求はありません。"
+msgstr "通常の戦術機は基本価格（SL）に各特性の価格を加算した費用がかかります。初期機4機はすべて無料です。F-CK-1とLaviは各300 GE、その他の共同開発戦術機4機はすべての特性を含め各600 GEで、SLは不要です。既に所有しているプレイヤーへの追加請求はありません。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -95346,7 +95346,7 @@ msgstr "中華系統の 82式 → J-11 → J-36 は単発威力重視、米国�
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "The Soviet tier 2 97M2B costs 500 SL and has two slots. Its 36 mm gun has 2,850 rounds plus a spare magazine, fires 2,160 rpm and deals about 0.9467 damage per hit. The upper barrel fires 120 mm shells."
-msgstr "ソ連の第2段階 97M2B は 500 SL でスロット 2 枠を持ちます。36 mm 機関砲は装弾数 2,850 発＋予備弾倉 1 個、発射速度 2,160 rpm、単発威力約 0.9467 で、上側砲身から 120 mm 弾を発射します。"
+msgstr "ソ連の Tier 2 兵装 97M2B は 500 SL でスロット 2 枠を持ちます。36 mm 機関砲は装弾数 2,850 発＋予備弾倉 1 個、発射速度 2,160 rpm、単発威力約 0.9467 で、上側砲身から 120 mm 弾を発射します。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -95401,7 +95401,7 @@ msgstr "AUTO モードでは内側 2 門も 120 mm 弾を連続射撃できま�
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "Wreck salvage now includes inner 36 mm spare magazines and 120 mm rounds. Every mount draws from the same stock. Unused ammunition stays in the wreck."
-msgstr "残骸回収では内側担架の 36 mm 予備弾倉と 120 mm 弾も回収対象になりました。各担架は同じ在庫から補給し、積載上限を超えた残弾は残骸にそのまま残ります。"
+msgstr "残骸回収では内側兵装担架の 36 mm 予備弾倉と 120 mm 弾も回収対象になりました。各兵装担架は同じ在庫から補給し、積載上限を超えた残弾は残骸にそのまま残ります。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -95456,7 +95456,7 @@ msgstr "BMPTの武装と連装ランチャーは機体に固定されていま�
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "Project100 branches from Su-37M2 at 7,000 SL. Model by 异种武御雷. Configuration 3 keeps its silhouette without the dangling belt. The built-in weapons are fixed and cannot be upgraded. Airframe upgrades still work."
-msgstr "Project100 は Su-37M2 から 7,000 SL で分岐します（モデル制作：异种武御雷）。垂れ下がる給弾ベルトのない構型 3 のシルエットを採用しています。内蔵兵装は固定式で強化不可ですが、機体強化は通常通り適用できます。"
+msgstr "Project100 は Su-37M2 から 7,000 SL で分岐します（モデル制作：異種武御雷）。垂れ下がる給弾ベルトのない形態 3 のシルエットを採用しています。内蔵兵装は固定式で強化不可ですが、機体改修は通常通り適用できます。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -97917,7 +97917,7 @@ msgstr "警察は3名から事情を聴いています。"
 #: data/equipment/guns/amws21s.json:about
 #: data/equipment/guns/t87s.json:about
 msgid "Long-barrel support gun"
-msgstr "長砲身支援銃"
+msgstr "長砲身支援突撃砲"
 
 #. loadout
 #: data/equipment/guns/type87v3.json:about
@@ -98470,7 +98470,7 @@ msgid ""
 "\n"
 "The SAFETIES are on keys 1 and 2: 1 arms the hand weapons, 2 arms the pintles. With the arms safe and the pintles out, only the pintles fire. Watch the HUD before you squeeze: a safe gun is a silent gun."
 msgstr ""
-"左クリック／右クリックで左右の銃を撃つ。両手に36 mm突撃銃を装備し、装弾数2000発のマガジンを持ち、腰部左右に予備を各1基携行する（手持ちが1挺のみの場合は腰の予備2基を両方使える）。空になった銃は自動で再装填される（約3秒）。Rで残弾の少ない方を任意に再装填できるが、そのマガジンに残っていた弾薬は破棄される。\n"
+"左クリック／右クリックで左右の銃を撃つ。両手に36 mm突撃砲を装備し、装弾数2000発のマガジンを持ち、腰部左右に予備を各1基携行する（手持ちが1挺のみの場合は腰の予備2基を両方使える）。空になった銃は自動で再装填される（約3秒）。Rで残弾の少ない方を任意に再装填できるが、そのマガジンに残っていた弾薬は破棄される。\n"
 "Tで背部の兵装担架に搭載した担架銃架（ピントル）――通常は一対の87式突撃砲P型――を展開・格納する。展開中は手持ちの銃と同時に射撃する。\n"
 "\n"
 "安全装置はキー1と2で切り替える。1で手持ち兵装の安全装置を解除、2でピントルの安全装置を解除する。腕部兵装を安全状態にし、ピントルを展開していれば、ピントルのみが射撃を行う。引き金を引く前にHUDを確認せよ――安全装置が掛かった銃は沈黙したままだ。"
@@ -98581,7 +98581,7 @@ msgstr "全衛士に通達。レーザーヤークト作戦、準備完了。ブ
 #. Japanese in the game: 全衛士に通達。レーザー級三巣掃討作戦、準備完了。ブリーフィングルームに集合しなさい。
 #: data/pa_lines.json:lines.7.en
 msgid "All pilots: Operation Three Nests is primed. Report to the briefing room."
-msgstr "全衛士に通達。レーザー級三巣掃討作戦、準備完了。ブリーフィングルームに集合しなさい。"
+msgstr "全衛士に通達。光線級三巣掃討作戦、準備完了。ブリーフィングルームに集合しなさい。"
 
 #. base PA. Speaker: CP
 #. Japanese in the game: 全衛士へ。出撃は中止。各自、待機しなさい。
@@ -100084,14 +100084,14 @@ msgstr "実行"
 #. the Mission Builder: a unit the player put there, not the mission's own
 #: tools/localisation/make_template.py
 msgid "Yours."
-msgstr "お前のだ。"
+msgstr "独自配置。"
 
 #. the Mission Builder: friendly vehicles (never BETA)
 #: tools/localisation/make_template.py
 #, c-format
 msgid "%d TANK"
 msgid_plural "%d TANKS"
-msgstr[0] "戦車級 %d体"
+msgstr[0] "戦車 %d両"
 
 #. the Mission Builder: friendly vehicles (never BETA)
 #: tools/localisation/make_template.py
@@ -100167,7 +100167,7 @@ msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対�
 
 #. workaround: settings footer strips trailing Applies at once.
 msgid "Xinba's sunlight, shadows and rain mist in missions. OFF: the game's own lighting, which runs faster. Picking a graphics preset sets this too: ON from MEDIUM up, OFF below. Alt+F7 switches it in a mission. How strong it is: F8 in the hangar."
-msgstr "Xinba氏によるミッション中の太陽光・影・雨霧表現です。オフ：ゲーム標準のライティング（軽量）。グラフィックプリセットの選択時にも連動します（MEDIUM以上でオン、それ以下でオフ）。ミッション中はAlt+F7で切り替え、格納庫でF8で強度を調整できます。即時反映されます。"
+msgstr "Xinba氏によるミッション中の太陽光・影・雨霧表現です。オフ：ゲーム標準のライティング（軽量）。グラフィックプリセットの選択時にも連動します（MEDIUM以上でオン、それ以下でオフ）。ミッション中はAlt+F7で切り替え、格納庫でF8を押すと強度を調整できます。"
 
 #. workaround: settings footer strips trailing Applies at once.
 msgid "ON: thrusting backwards, the jump units swing round and brake with their main nozzles. OFF: the original pose, with small jets out of their tops. F-4, F-15 and Type-94."
@@ -100191,7 +100191,7 @@ msgstr "三人称視点のみ。水平維持：地平線を水平に保つ。機
 
 #. workaround: settings footer strips trailing Applies at once.
 msgid "First person only. STEADY: the cockpit keeps facing your aim during the Q+E sword spin. SPINS WITH TSF: the view goes round with your TSF, which can make you feel sick. Always steady in VR."
-msgstr "一人称視点専用。「固定」：Q+Eの近接長刀による回転斬り中も、コックピット視点が照準方向を向き続けます。「戦術機と連動」：戦術機に合わせて視点も回転します（3D酔いする場合があります）。VRでは常に固定になります。即時反映されます。"
+msgstr "一人称視点専用。「固定」：Q+Eの近接長刀による回転斬り中も、コックピット視点が照準方向を向き続けます。「戦術機と連動」：戦術機に合わせて視点も回転します（3D酔いする場合があります）。VRでは常に固定になります。"
 
 #. workaround: settings footer strips trailing Applies at once.
 msgid "ON: a small winged circle on the HUD shows where your TSF is actually going, apart from where it points and aims. A crossed circle: you're flying backwards. Only when flying or jumping at speed."
@@ -100199,11 +100199,11 @@ msgstr "ON：機首や照準の向きとは別に、戦術機の実際の進行�
 
 #. workaround: settings footer strips trailing Applies at once.
 msgid "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone."
-msgstr "ON：約2秒以内に大型BETA・壁・建物・地面へ衝突する進路にいると、飛行経路マーカーが赤変して「COLLISION」と表示され、警報音が鳴る。画面外の場合は赤い矢印で方向を示す。"
+msgstr "ON：約2秒以内に大型BETA・壁・建物・地面へ衝突する進路にいると、飛行経路マーカーが赤変して「衝突」と表示され、警報音が鳴る。画面外の場合は赤い矢印で方向を示す。"
 
 #. workaround: settings footer strips trailing Applies at once.
 msgid "A look only. OFF: a still picture beside the radio's words. CAMERA: a pilot talking on the radio moves and speaks in a small window low on the screen. VN LARGE: a bigger one where there is room. Not in VR; anyone without a moving face keeps the still picture."
-msgstr "表示形式のみの変更です。OFF：無線の台詞の横に静止画を表示。CAMERA：通話中のパイロットが画面下部の小窓で動きながら喋ります。VN LARGE：スペースがある場合に大きなウィンドウで表示。VRでは無効で、表情データがない人物は静止画になります。"
+msgstr "表示形式のみの変更です。オフ：無線の台詞の横に静止画を表示。カメラ：通話中のパイロットが画面下部の小窓で動きながら喋ります。VN 大：スペースがある場合に大きなウィンドウで表示。VRでは無効で、表情データがない人物は静止画になります。"
 
 #. workaround: settings footer strips trailing Applies at once.
 msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge. The zoom key changes the range."
@@ -100584,3 +100584,460 @@ msgstr "いいえ"
 #. workaround: missing short confirmation button in ndiv.pot
 msgid "Yes"
 msgstr "はい"
+
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "00A 武御雷"
+msgstr "00式A 武御雷"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "00F 武御雷"
+msgstr "00式F 武御雷"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "120 mm Auto Cannon"
+msgstr "120mm 自動砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "1200 mm OTH · 19.8 rpm · 整合包每匣 5 发，备 3 匣 · Full pack 5 + 3 mags (20 rounds)"
+msgstr "1200 mm OTH · 19.8 rpm · 5発装填＋予備3弾倉（計20発）"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "1200 mm OTH 炮"
+msgstr "1200mm OTH 砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "1200 mm OTH 炮 / OTH"
+msgstr "1200mm OTH 砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "82 式突击炮"
+msgstr "82式突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "82 式突击炮 / TYPE 82"
+msgstr "82式突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "94 式 不知火"
+msgstr "94式 不知火"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "94 式 不知火 Phase 3"
+msgstr "94式 不知火 Phase 3"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "94 式不知火（旧版）"
+msgstr "94式 不知火（旧版）"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "94-1C 不知火壹型丙"
+msgstr "94式 不知火・壱型丙"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "97 式 吹雪"
+msgstr "97式 吹雪"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "97M2B"
+msgstr "97M2B 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "99 式电磁炮"
+msgstr "99式電磁投射砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "99 式电磁炮 / TYPE 99 EM"
+msgstr "99式電磁投射砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "A-10 雷电 II"
+msgstr "A-10 サンダーボルト II"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "A-10C 雷电 II 飞行型"
+msgstr "A-10C サンダーボルト II 飛行型"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "A97 突击炮"
+msgstr "A-97 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "A97 突击炮 / A97"
+msgstr "A-97 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "AMWS-21/120 支援突击炮"
+msgstr "AMWS-21/120 支援突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "AMWS-21/120 支援突击炮 / AMWS-21/120 Support"
+msgstr "AMWS-21/120 支援突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "BMPT 终结者 2"
+msgstr "BMPT ターミネーター2"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "EF-2000 台风"
+msgstr "EF-2000 タイフーン"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-14 雄猫"
+msgstr "F-14 トムキャット"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-15 ACTV 主动控制验证机"
+msgstr "F-15 ACTV アクティブ制御実証機"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-15 鹰"
+msgstr "F-15 イーグル"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-15E 攻击鹰"
+msgstr "F-15E ストライク・イーグル"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-15J 阳炎"
+msgstr "F-15J 陽炎"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-16 战隼"
+msgstr "F-16 ファイティング・ファルコン"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-18E 超级大黄蜂"
+msgstr "F-18E スーパーホーネット"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-22A 猛禽"
+msgstr "F-22A ラプター"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-4 幽灵 II"
+msgstr "F-4 ファントム II"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-47 四代战术机"
+msgstr "F-47 第4世代戦術機"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-4J 激震"
+msgstr "F-4J 撃震"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-5 自由战士"
+msgstr "F-5 フリーダム・ファイター"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "F-CK-1 经国"
+msgstr "F-CK-1 経国"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "FC-31 鹘鹰"
+msgstr "FC-31 鶻鷹"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "GUNS / 枪炮"
+msgstr "火器 (GUNS)"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "GWS-9 突击炮"
+msgstr "GWS-9 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "GWS-9 突击炮 / GWS-9"
+msgstr "GWS-9 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Gun development. Type 87 equipment starts unlocked. / 枪炮研发，初始 87 系免费。"
+msgstr "突撃砲・重火器を開発します。初期配備の87式系は無料です。"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-10 歼-10 基础型"
+msgstr "J-10 基本型"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-10B 猛龙"
+msgstr "J-10B 猛龍"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-10X 歼-10X"
+msgstr "J-10X"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-11 歼-11"
+msgstr "J-11"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-16 潜龙"
+msgstr "J-16 潜龍"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-20 威龙"
+msgstr "J-20 威龍"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-36 歼-36"
+msgstr "J-36"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-8 歼-8"
+msgstr "J-8"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-8F 歼-8F"
+msgstr "J-8F"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "J-9 歼-9"
+msgstr "J-9"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "JF-120 枭龙"
+msgstr "JF-120 支援砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "JF-120 枭龙 / THUNDER"
+msgstr "JF-120 支援砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "JF-17 枭龙"
+msgstr "JF-17 梟龍"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Lavi 幼狮"
+msgstr "Lavi ラビ"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "MISSILES / 导弹"
+msgstr "ミサイル (MISSILES)"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "MiG-21 米格-21"
+msgstr "MiG-21 バラライカ"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "MiG-23 米格-23"
+msgstr "MiG-23 チボラシュカ"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "MiG-29 米格-29"
+msgstr "MiG-29 フルクラム"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "MiG-29OVT 米格-29OVT"
+msgstr "MiG-29OVT フルクラム"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Missile pod development. / 导弹舱研发。"
+msgstr "肩部ミサイルポッドを開発します。"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Mk.57 中队支援炮"
+msgstr "Mk.57 中隊支援砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Mk.57 中队支援炮 / MK.57"
+msgstr "Mk.57 中隊支援砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Project100 integral arm cannon"
+msgstr "Project100 内蔵腕部砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "R-376M x6"
+msgstr "R-376M ×6"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Rafale 阵风"
+msgstr "Rafale ラファール"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Research airframes by nation. / 按国别研发机体，首发四架机体免费。"
+msgstr "陣営別に戦術機を開発します。初期配備4機は無料です。"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Su-27 苏-27"
+msgstr "Su-27 ジュラーヴリク"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Su-37M2 苏-37M2"
+msgstr "Su-37M2 チェルミナートル"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Su-37UB 苏-37UB"
+msgstr "Su-37UB チェルミナートル"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "Su-47E 金雕"
+msgstr "Su-47E ビェールクト"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "TSF / 机体"
+msgstr "戦術機 (TSF)"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "XAMWS-24 突击炮"
+msgstr "XAMWS-24 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "XAMWS-24 突击炮 / XAMWS-24"
+msgstr "XAMWS-24 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "XAMWS-24 试制突击炮"
+msgstr "XAMWS-24 試製突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "XAMWS-24 试制突击炮 / XAMWS-24"
+msgstr "XAMWS-24 試製突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "XFJ-01 不知火贰型 Phase 3 一号机"
+msgstr "XFJ-01 不知火・弐型 Phase 3 1号機"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "YF-23 黑寡妇 II"
+msgstr "YF-23 ブラック・ウィドウ II"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中华战线 · 定向能武器"
+msgstr "統一中華戦線・指向性エネルギー兵器"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中华战线 · 定向能武器 / Directed energy"
+msgstr "統一中華戦線・指向性エネルギー兵器"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中华战线 · 重火力支援"
+msgstr "統一中華戦線・重火力支援"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中华战线 · 重火力支援 / TUF heavy support"
+msgstr "統一中華戦線・重火力支援"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中系 · 重弹  ·  1 级"
+msgstr "中華系・高威力弾・Tier 1 · 36 / 120 mm · 1700発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中系 · 重弹  ·  1 级 / CN · High impact  ·  Tier 1 · 36 / 120 mm · 1700"
+msgstr "中華系・高威力弾・Tier 1 · 36 / 120 mm · 1700発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中系 · 重弹改进  ·  2 级"
+msgstr "中華系・重弾改良・Tier 2 · 36 / 120 mm · 1700発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中系 · 重弹改进  ·  2 级 / CN · Improved impact  ·  Tier 2 · 36 / 120 mm · 1700"
+msgstr "中華系・重弾改良・Tier 2 · 36 / 120 mm · 1700発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中系 · 高速重弹  ·  3 级"
+msgstr "中華系・高速重弾・Tier 3 · 36 / 120 mm · 1700発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中系 · 高速重弹  ·  3 级 / CN · Heavy penetrator  ·  Tier 3 · 36 / 120 mm · 1700"
+msgstr "中華系・高速重弾・Tier 3 · 36 / 120 mm · 1700発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中队支援炮 · 变口径"
+msgstr "中隊支援砲・可変口径 · F8で改装可能"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "中队支援炮 · 变口径 / Modular support gun · F8"
+msgstr "中隊支援砲・可変口径 · F8で改装可能"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "单手或背挂"
+msgstr "片手・兵装担架兼用 · 120 mm · 6発 × 9弾倉"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "单手或背挂 / Hand or pylon · 120 mm · 6 × 9"
+msgstr "片手・兵装担架兼用 · 120 mm · 6発 × 9弾倉"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "日本帝国 · 电磁投射试验"
+msgstr "日本帝国・電磁投射砲試験型"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "日本帝国 · 电磁投射试验 / Railgun trials"
+msgstr "日本帝国・電磁投射砲試験型"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "欧系 · 快速换弹  ·  1 级"
+msgstr "欧州系・高速装填・Tier 1 · 36 / 120 mm · 1600発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "欧系 · 快速换弹  ·  1 级 / EU · Fast reload  ·  Tier 1 · 36 / 120 mm · 1600"
+msgstr "欧州系・高速装填・Tier 1 · 36 / 120 mm · 1600発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-11 双管炮"
+msgstr "J-11 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-11 双管突击炮"
+msgstr "J-11 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-11 双管突击炮 / J-11 AC"
+msgstr "J-11 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-16"
+msgstr "J-16"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-36 双管炮"
+msgstr "J-36 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-36 双管突击炮"
+msgstr "J-36 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-36 双管突击炮 / J-36 AC"
+msgstr "J-36 突撃砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-36L 蓝光长枪"
+msgstr "J-36L レーザー砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "歼-36L 蓝光长枪 / J-36L"
+msgstr "J-36L レーザー砲"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "美系 · 持续作战  ·  2 级"
+msgstr "米国系・持続戦闘・Tier 2 · 36 / 120 mm · 2600発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "美系 · 持续作战  ·  2 级 / US · Sustained fire  ·  Tier 2 · 36 / 120 mm · 2600"
+msgstr "米国系・持続戦闘・Tier 2 · 36 / 120 mm · 2600発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "苏系 · 强化射速  ·  2 级"
+msgstr "ソ連系・強化連射・Tier 2 · 36 / 120 mm · 2850発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "苏系 · 强化射速  ·  2 级 / SU · Rapid fire  ·  Tier 2 · 36 / 120 mm · 2850"
+msgstr "ソ連系・強化連射・Tier 2 · 36 / 120 mm · 2850発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "苏系 · 高射速  ·  1 级"
+msgstr "ソ連系・高発射速度・Tier 1 · 36 / 120 mm · 1900発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "苏系 · 高射速  ·  1 级 / SU · High cyclic rate  ·  Tier 1 · 36 / 120 mm · 1900"
+msgstr "ソ連系・高発射速度・Tier 1 · 36 / 120 mm · 1900発"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "阳炎（旧测试版）"
+msgstr "陽炎（旧テスト版）"
+
+#. workaround: built-in Xinba equipment/research bilingual name fallback
+msgid "阳炎（旧版）"
+msgstr "陽炎（旧版）"
