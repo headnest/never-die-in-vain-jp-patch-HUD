@@ -1003,12 +1003,12 @@ msgstr "全面POTATO設定：群衆密度も %s（同じ避難民数でも描画
 #. interface
 #: scripts/auto_config_panel.gd
 msgid "Your processor is what holds this PC back in big fights. Lowering the resolution won't make those any smoother, so the picture stays as good as it can be for free."
-msgstr "大規模戦闘ではプロセッサがボトルネックとなっています。解像度を下げても動作は滑らかにならないため、負荷が増えない範囲で画質を最大限に維持しています。"
+msgstr "大規模戦闘のボトルネックは CPU。解像度を下げてもフレームレートは改善しないため、負荷に影響しない範囲で画質を高く維持する。"
 
 #. interface
 #: scripts/auto_config_panel.gd
 msgid "Your graphics card is what holds this PC back, so the picture is set to what it can draw in time."
-msgstr "グラフィックカードがボトルネックとなっているため、時間内に描画可能な画質設定に調整されています。"
+msgstr "ボトルネックは GPU のため、処理時間内に描画できる範囲へ画質を調整した。"
 
 #. interface
 #: scripts/auto_config_panel.gd
@@ -1344,7 +1344,7 @@ msgstr "肩部兵装担架準拠"
 #: scripts/loadout_editor.gd
 #: scripts/weapons.gd
 msgid "AC TYPE 87-P"
-msgstr "87式突撃砲-P"
+msgstr "87式突撃砲-担架"
 
 #. interface
 #: scripts/aux_pylons.gd
@@ -3724,7 +3724,7 @@ msgstr ""
 #: scripts/bug_note.gd
 #, c-format
 msgid "NOE assist %s, throttle %d%%"
-msgstr "超低空飛行アシスト %s、スロットル %d%%"
+msgstr "匍匐飛行アシスト %s、スロットル %d%%"
 
 #. interface
 #: scripts/bug_note.gd
@@ -3772,7 +3772,7 @@ msgstr " (オーバーヒート)"
 msgid ""
 "  Weapons: loadout %s   pintles %s (load %s, fitted %s)   safeties arms %s / pintles %s   fire selector %s\n"
 msgstr ""
-"  兵装: 装備編成 %s   ピントル %s (装填 %s、装着 %s)   安全装置 腕部 %s / ピントル %s   射撃セレクター %s\n"
+"  兵装: 装備編成 %s   兵装担架 %s (装填 %s、装着 %s)   安全装置 腕部 %s / 兵装担架 %s   射撃セレクター %s\n"
 
 #. interface
 #: scripts/bug_note.gd
@@ -3936,7 +3936,7 @@ msgstr "NOE"
 #: scripts/net.gd
 #: data/missions/tutorial_02.json:steps.3
 msgid "HAF"
-msgstr "HAF"
+msgstr "高高度飛行"
 
 #. interface
 #: scripts/bug_note.gd
@@ -6150,7 +6150,7 @@ msgstr "%s（%.1f, %.1f）座席 %d%s"
 #. interface
 #: scripts/chibi_outfits.gd
 msgid "Hardsuit"
-msgstr "強化スーツ"
+msgstr "強化装備"
 
 #. interface
 #: scripts/chibi_outfits.gd
@@ -6527,7 +6527,7 @@ msgstr "武装"
 #. interface
 #: scripts/cockpit_dress.gd
 msgid "PNTL"
-msgstr "ピントル"
+msgstr "兵装担架"
 
 #. interface
 #: scripts/cockpit_dress.gd
@@ -6574,7 +6574,7 @@ msgstr "1 武装"
 #. interface
 #: scripts/cockpit_dress.gd
 msgid "2 PNTL"
-msgstr "2 ピントル"
+msgstr "2 兵装担架"
 
 #. interface
 #: scripts/cockpit_dress.gd
@@ -6808,7 +6808,7 @@ msgstr "4番機、随伴しろ。突撃砲を構えろ。"
 #. interface
 #: scripts/comms.gd
 msgid "Base, Four. Contact soon, going NOE."
-msgstr "基地へ、こちら4番機。間もなく会敵、超低空飛行へ移行。"
+msgstr "基地へ、こちら4番機。間もなく会敵、匍匐飛行へ移行。"
 
 #. interface
 #: scripts/comms.gd
@@ -6960,7 +6960,7 @@ msgstr "帰還カット"
 #. interface
 #: scripts/cqb_knife.gd
 msgid "TYPE-65 AWAY"
-msgstr "65式短刀 抜刀"
+msgstr "65式近接戦闘短刀 抜刀"
 
 #. interface
 #: scripts/cqb_knife.gd
@@ -6971,12 +6971,12 @@ msgstr "両手塞がり   [H + LMB / RMB] で銃を納め、次に [5]"
 #: scripts/cqb_knife.gd
 #, c-format
 msgid "TYPE-65 KNIFE   [%s] SLASH / SLASH / STAB   [5] SHEATHE"
-msgstr "65式短刀   [%s] 斬撃 / 斬撃 / 刺突   [5] 納刀"
+msgstr "65式近接戦闘短刀   [%s] 斬撃 / 斬撃 / 刺突   [5] 納刀"
 
 #. interface
 #: scripts/cqb_knife.gd
 msgid "TYPE-65 LOST"
-msgstr "65式短刀 喪失"
+msgstr "65式近接戦闘短刀 喪失"
 
 #. interface
 #: scripts/crash.gd
@@ -10221,7 +10221,7 @@ msgstr "AI射撃精度"
 #. interface
 #: scripts/custom_missions/mission_tools.gd
 msgid "Wing standard repeats every four seats. Two carry shields, one carries a sword and one carries two rifles."
-msgstr "中隊標準編成は4番機ごとに繰り返される。2機が92式装甲盾、1機が長刀、1機が突撃砲×2を携行する。"
+msgstr "中隊標準編成は4番機ごとに繰り返される。2機が92式多目的追加装甲、1機が長刀、1機が突撃砲×2を携行する。"
 
 #. interface
 #: scripts/custom_missions/mission_tools.gd
@@ -16991,7 +16991,7 @@ msgstr "シールド"
 #: data/controls_card.json:caps.sword.1
 #: data/missions/training_cqb.json:steps.1
 msgid "SWORD"
-msgstr "長刀"
+msgstr "近接戦闘長刀"
 
 #. interface
 #: scripts/custom_missions/sortie.gd
@@ -18140,12 +18140,12 @@ msgstr "右跳躍ユニット"
 #. interface
 #: scripts/damage_holo.gd
 msgid "PYLON L"
-msgstr "左兵装担架"
+msgstr "兵装担架 左"
 
 #. interface
 #: scripts/damage_holo.gd
 msgid "PYLON R"
-msgstr "右兵装担架"
+msgstr "兵装担架 右"
 
 #. interface
 #: scripts/damage_holo.gd
@@ -18459,7 +18459,7 @@ msgstr "体当たり"
 #: scripts/mode_figure.gd
 #: data/missions/training.json:steps.2
 msgid "HOVER"
-msgstr "ホバー"
+msgstr "ホバリング"
 
 #. interface
 #: scripts/death_log.gd
@@ -18836,7 +18836,7 @@ msgstr "対地高度"
 #: scripts/main_state.gd
 #: data/controls_card.json:rows.5.1.2.0
 msgid "ALT"
-msgstr "高度"
+msgstr "ALT"
 
 #. interface, mission
 #: scripts/dive/telemetry.gd
@@ -18991,7 +18991,7 @@ msgstr "単発"
 #: scripts/tsf_os.gd
 #: scripts/weapons.gd
 msgid "BURST"
-msgstr "点射"
+msgstr "3"
 
 #. interface
 #: scripts/equipment.gd
@@ -20316,7 +20316,7 @@ msgstr "戦艦"
 #. interface
 #: scripts/fleet_damage.gd
 msgid "DESTROYER"
-msgstr "駆逐艦"
+msgstr "突撃級（駆逐艦）"
 
 #. interface
 #: scripts/fleet_damage.gd
@@ -22203,7 +22203,7 @@ msgstr "高高度飛行"
 #. interface
 #: scripts/haf.gd
 msgid "HAF OFF — NOE FLIGHT"
-msgstr "HAF解除 — 超低空飛行（NOE）"
+msgstr "HAF解除 — 匍匐飛行（NOE）"
 
 #. interface
 #: scripts/haf.gd
@@ -22214,12 +22214,12 @@ msgstr "HAF強制解除 — 高度 %d m 未満"
 #. interface
 #: scripts/haf.gd
 msgid "HAF AUTHORISATION WITHDRAWN"
-msgstr "HAF許可取り消し"
+msgstr "高高度飛行許可撤回"
 
 #. interface
 #: scripts/haf.gd
 msgid "HAF AUTHORISED  [U]"
-msgstr "HAF許可  [U]"
+msgstr "高高度飛行許可  [U]"
 
 #. interface
 #: scripts/haf.gd
@@ -22346,7 +22346,7 @@ msgstr "緊急脱出後、戦車級の群れに遭遇"
 #: scripts/hall_wall.gd
 #: scripts/lounge_cast.gd
 msgid "Crashed flying nap-of-the-earth"
-msgstr "超低空飛行（NOE）中に墜落"
+msgstr "匍匐飛行（NOE）中に墜落"
 
 #. interface
 #: scripts/hall_wall.gd
@@ -23041,7 +23041,7 @@ msgstr "機体反転"
 #: scripts/training.gd
 #: data/missions/training.json:briefing.1.slide.cards.4.name
 msgid "NOE FLIGHT"
-msgstr "超低空飛行"
+msgstr "匍匐飛行"
 
 #. interface
 #: scripts/hud.gd
@@ -23061,12 +23061,12 @@ msgstr "逆噴射"
 #: data/missions/prologue_01.json:steps.1
 #: data/missions/training.json:briefing.1.slide.cards.2.name
 msgid "JUMP MODE"
-msgstr "跳躍モード"
+msgstr "跳躍機動"
 
 #. interface
 #: scripts/hud.gd
 msgid "WALK - SLOW"
-msgstr "歩行 - 低速"
+msgstr "低速歩行"
 
 #. interface, mission
 #: scripts/hud.gd
@@ -23111,12 +23111,12 @@ msgstr "推力 %d%%"
 #. interface
 #: scripts/hud.gd
 msgid "TERRAIN FOLLOW ON"
-msgstr "地形追従 オン"
+msgstr "地形追従 ON"
 
 #. interface
 #: scripts/hud.gd
 msgid "TERRAIN FOLLOW OFF"
-msgstr "地形追従 オフ"
+msgstr "地形追従 OFF"
 
 #. interface
 #: scripts/hud.gd
@@ -23150,12 +23150,12 @@ msgstr "降下＆捕捉"
 #: scripts/hud.gd
 #, c-format
 msgid "TERRAIN ASSIST %d m"
-msgstr "地形アシスト %d m"
+msgstr "地形追従 %d m"
 
 #. interface
 #: scripts/hud.gd
 msgid "TERRAIN ASSIST OFF"
-msgstr "地形アシスト OFF"
+msgstr "地形追従 OFF"
 
 #. interface
 #: scripts/hud.gd
@@ -23373,7 +23373,7 @@ msgstr "  助走中"
 #. interface
 #: scripts/hud.gd
 msgid "HAF  HIGH ALTITUDE FLIGHT  高高度飛行"
-msgstr "HAF  高高度飛行"
+msgstr "高高度飛行"
 
 #. interface
 #: scripts/hud.gd
@@ -23413,7 +23413,7 @@ msgstr "編隊追従中"
 #. interface
 #: scripts/hud.gd
 msgid "FORMATION LOCK READY"
-msgstr "編隊追従準備完了"
+msgstr "編隊追従待機"
 
 #. interface
 #: scripts/hud.gd
@@ -23614,7 +23614,7 @@ msgstr "過熱"
 #. interface
 #: scripts/hud.gd
 msgid "BOOST LOCKED"
-msgstr "推力ロック"
+msgstr "推進過熱遮断"
 
 #. interface
 #: scripts/hud.gd
@@ -23720,7 +23720,7 @@ msgstr "設定"
 #. interface
 #: scripts/hud.gd
 msgid "CEIL  ----"
-msgstr "上限  ----"
+msgstr "CEIL  ----"
 
 #. interface
 #: scripts/hud.gd
@@ -23731,7 +23731,7 @@ msgstr "上限  %+d m"
 #. interface
 #: scripts/hud.gd
 msgid "LASER CEILING %d m - CONFIRMED"
-msgstr "光線級射程上限 %d m - 確認"
+msgstr "光線高度制限 %d m - 確認"
 
 #. interface
 #: scripts/hud.gd
@@ -23780,7 +23780,7 @@ msgstr "IFF解除 — 取り付きを排除せよ"
 #. interface
 #: scripts/hud.gd
 msgid "PINTLES NO ARC"
-msgstr "担架 射角外"
+msgstr "兵装担架 射界外"
 
 #. interface
 #: scripts/hud.gd
@@ -23855,28 +23855,28 @@ msgstr "   [5] 納刀"
 #. interface
 #: scripts/hud.gd
 msgid "TYPE-79 CQB BLADE   [5] SHEATHE"
-msgstr "79式長刀   [5] 納刀"
+msgstr "79式近接戦闘長刀   [5] 納刀"
 
 #. interface
 #: scripts/hud.gd
 msgid "RMB CUT (DRAG)   LMB LEFT HAND   MMB TWO HANDS"
-msgstr "RMB 斬撃(ドラッグ)   LMB 左手   MMB 両手"
+msgstr "RMB ドラッグ: 斬撃   LMB 左手   MMB 両手"
 
 #. interface
 #: scripts/hud.gd
 msgid "LMB CUT (DRAG)   RMB PARRY / BLOCK   MMB ONE HAND"
-msgstr "LMB 斬撃(ドラッグ)   RMB パリィ / 防御   MMB 片手"
+msgstr "LMB ドラッグ: 斬撃   RMB パリィ / 防御   MMB 片手"
 
 #. interface
 #: scripts/hud.gd
 msgid "LMB CUT (DRAG)   RMB RIGHT HAND   MMB TWO HANDS"
-msgstr "LMB 斬撃(ドラッグ)   RMB 右手   MMB 両手"
+msgstr "LMB ドラッグ: 斬撃   RMB 右手   MMB 両手"
 
 #. interface
 #: scripts/hud.gd
 #, c-format
 msgid "%s CUT (DRAG)   %s SHIELD BLOCK   MMB BASH"
-msgstr "%s 斬撃(ドラッグ)   %s 盾防御   MMB バッシュ"
+msgstr "%s ドラッグ: 斬撃   %s 盾防御   MMB バッシュ"
 
 #. interface
 #: scripts/hud.gd
@@ -23886,24 +23886,24 @@ msgstr "LMB 斬撃: 上ドラッグ両手斬り・下突き・左右各刀   RMB
 #. interface
 #: scripts/hud.gd
 msgid "PINTLES ON"
-msgstr "ピントル ON"
+msgstr "兵装担架 展開"
 
 #. interface
 #. The [word] at the start picks the face: leave it in English.
 #: scripts/hud.gd
 msgid "[T] PINTLES"
-msgstr "[T] ピントル"
+msgstr "[T] 兵装担架"
 
 #. interface
 #: scripts/hud.gd
 #: scripts/mfd.gd
 msgid "ARMS + PINTLES"
-msgstr "腕部 + ピントル"
+msgstr "腕部＋兵装担架"
 
 #. interface
 #: scripts/hud.gd
 msgid "ARMS   (T: pintles)"
-msgstr "腕部   (T: ピントル)"
+msgstr "腕部 (T: 兵装担架)"
 
 #. interface
 #: scripts/hud.gd
@@ -24008,7 +24008,7 @@ msgstr "右兵装担架"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 msgid "  TYPE-79"
-msgstr "  79式長刀"
+msgstr "  79式近接戦闘長刀"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -24020,22 +24020,22 @@ msgstr "  空き"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 msgid "  TYPE-79 (HOLSTER FIRST)"
-msgstr "  79式長刀 (先に格納)"
+msgstr "  79式近接戦闘長刀 (先に格納)"
 
 #. interface
 #: scripts/hud.gd
 msgid "L PYLON  EMPTY"
-msgstr "左兵装担架  空き"
+msgstr "左兵装担架  空"
 
 #. interface
 #: scripts/hud.gd
 msgid "L PYLON  TYPE-79"
-msgstr "左兵装担架  79式長刀"
+msgstr "左兵装担架  79式近接戦闘長刀"
 
 #. interface
 #: scripts/hud.gd
 msgid "TYPE-79 (2H)"
-msgstr "79式長刀 (両手)"
+msgstr "両手 79式近接戦闘長刀"
 
 #. interface
 #: scripts/hud.gd
@@ -24064,18 +24064,18 @@ msgstr "   [%s] 右   [%s+%s] 左   [%s+both] 両手"
 #: scripts/hud.gd
 #, c-format
 msgid "WEAPONS: SAFE (%s)"
-msgstr "兵装: 安全装置 (%s)"
+msgstr "腕部兵装 安全 [%s]"
 
 #. interface
 #: scripts/hud.gd
 #, c-format
 msgid "PINTLES: SAFE (%s)"
-msgstr "ピントル: 安全装置 (%s)"
+msgstr "兵装担架 安全 [%s]"
 
 #. interface
 #: scripts/hud.gd
 msgid "PINTLES SAFE"
-msgstr "ピントル安全装置"
+msgstr "兵装担架 安全"
 
 #. interface
 #: scripts/hud.gd
@@ -24181,7 +24181,7 @@ msgstr "推進剤 %d%%"
 #: scripts/hud.gd
 #, c-format
 msgid "PINTLE %s: %s"
-msgstr "ピントル %s: %s"
+msgstr "兵装担架 %s: %s"
 
 #. interface
 #: scripts/hud.gd
@@ -24679,7 +24679,7 @@ msgstr "%s: ロビーへ戻る（新規衛士登録）    %s: メニュー"
 #. interface
 #: scripts/hud.gd
 msgid "ALT (AGL)"
-msgstr "高度 (対地)"
+msgstr "ALT AGL"
 
 #. interface
 #: scripts/hud.gd
@@ -24725,7 +24725,7 @@ msgstr "高度"
 #. interface
 #: scripts/hud_fan.gd
 msgid "CEIL ----"
-msgstr "上限 ----"
+msgstr "CEIL ----"
 
 #. interface
 #: scripts/hud_fan.gd
@@ -24745,7 +24745,7 @@ msgstr "昇降率 %+d m/s"
 #: scripts/hud_fan.gd
 #: scripts/hud_lore.gd
 msgid "LASER CEILING %d m"
-msgstr "光線級照射上限 %d m"
+msgstr "光線高度制限 %d m"
 
 #. interface
 #: scripts/hud_fan.gd
@@ -24757,67 +24757,67 @@ msgstr "主兵装"
 #: scripts/resupply.gd
 #: data/controls_card.json:caps.pintle_auto.0
 msgid "PINTLE"
-msgstr "銃架"
+msgstr "兵装担架"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "NNE"
-msgstr "北北東"
+msgstr "NNE"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "ENE"
-msgstr "東北東"
+msgstr "ENE"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "ESE"
-msgstr "東南東"
+msgstr "ESE"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "SSE"
-msgstr "南南東"
+msgstr "SSE"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "SSW"
-msgstr "南南西"
+msgstr "SSW"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "WSW"
-msgstr "西南西"
+msgstr "WSW"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "WNW"
-msgstr "西北西"
+msgstr "WNW"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "NNW"
-msgstr "北北西"
+msgstr "NNW"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "AIRSPEED"
-msgstr "対気速度"
+msgstr "IAS"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "TIMER"
-msgstr "タイマー"
+msgstr "経過時間"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "MAIN"
-msgstr "メイン"
+msgstr "選択"
 
 #. interface
 #: scripts/hud_lore.gd
 msgid "SUB"
-msgstr "サブ"
+msgstr "選択"
 
 #. interface
 #: scripts/hud_objectives.gd
@@ -26300,27 +26300,27 @@ msgstr "右射撃 / 右手"
 #. interface
 #: scripts/key_binds.gd
 msgid "SHOULDER PINTLES"
-msgstr "肩部ピントル"
+msgstr "肩部兵装担架"
 
 #. interface
 #: scripts/key_binds.gd
 msgid "PINTLE AUTO (THEY PICK AND FIRE)"
-msgstr "ピントル自動（自動照準・射撃）"
+msgstr "兵装担架自動射撃（自動照準・射撃）"
 
 #. interface
 #: scripts/key_binds.gd
 msgid "EXTRA PYLONS: AUTO / FORWARD"
-msgstr "追加兵装担架：自動 / 前方"
+msgstr "予備兵装担架：制御移譲 / 連動"
 
 #. interface
 #: scripts/key_binds.gd
 msgid "SAFETY: ARM WEAPONS"
-msgstr "安全装置：兵装作動"
+msgstr "安全装置：腕部兵装"
 
 #. interface
 #: scripts/key_binds.gd
 msgid "SAFETY: PINTLES"
-msgstr "安全装置：ピントル"
+msgstr "安全装置：兵装担架"
 
 #. interface
 #: scripts/key_binds.gd
@@ -26332,7 +26332,7 @@ msgstr "射撃モード切替"
 #. interface
 #: scripts/key_binds.gd
 msgid "120 MM BARREL"
-msgstr "120mm砲身"
+msgstr "120mm 滑腔砲切替"
 
 #. interface
 #: scripts/key_binds.gd
@@ -26381,7 +26381,7 @@ msgstr "高所後方視点"
 #. interface
 #: scripts/key_binds.gd
 msgid "CHASE CAMERA SHOULDER"
-msgstr "肩越し後方視点"
+msgstr "追従カメラの左右切替"
 
 #. interface
 #: scripts/key_binds.gd
@@ -26474,7 +26474,7 @@ msgstr "無線ホイール"
 #. interface
 #: scripts/key_binds.gd
 msgid "WEAPONS HOLD / FREE (LEAD)"
-msgstr "攻撃待機 / 自由（小隊長）"
+msgstr "射撃禁止／兵器使用自由（小隊長）"
 
 #. interface
 #: scripts/key_binds.gd
@@ -26716,7 +26716,7 @@ msgstr "Zキーで光学照準倍率を x5 / x10 / x20 に順次切替。"
 #. interface
 #: scripts/key_binds.gd
 msgid "T  the 87-P     FOLLOW TAKA-1"
-msgstr "T  87式-P     TAKA-1に追従"
+msgstr "T  87式-担架     TAKA-1に追従"
 
 #. interface
 #: scripts/key_binds.gd
@@ -26744,8 +26744,8 @@ msgid ""
 "Click a binding (or Enter on it), then press the key or mouse button for it: Esc cancels.  Right-click a binding: clear it.\n"
 "Saved as you go, on this PC only (multiplayer: your controls only).  Esc, F12 (screenshot) and Delete (bug report) are fixed."
 msgstr ""
-"割り当てをクリック（またはEnter）し、設定したいキー／マウスボタンを押してください（Escで中止）。右クリックで解除。\n"
-"変更は随時このPCにのみ保存されます（マルチプレイ時は自身の操作のみ）。Esc、F12（スクリーンショット）、Delete（バグ報告）は固定です。"
+"項目をクリック（または Enter）してから割り当てるキー／マウスボタンを押す（Esc でキャンセル、右クリックで解除）。\n"
+"変更はこの PC に自動保存される（マルチプレイ時は自分の操作のみ有効）。Esc・F12（スクリーンショット）・Delete（バグ報告）は変更不可。"
 
 #. interface
 #: scripts/key_binds_page.gd
@@ -27151,12 +27151,12 @@ msgstr "長刀のみ"
 #. interface
 #: scripts/livery.gd
 msgid "AC TYPE 87-P x2"
-msgstr "87式突撃砲-P x2"
+msgstr "87式突撃砲-担架 x2"
 
 #. interface
 #: scripts/livery.gd
 msgid "87-P + SWORD"
-msgstr "87式-P + 長刀"
+msgstr "87式-担架 + 長刀"
 
 #. interface
 #: scripts/livery.gd
@@ -27171,7 +27171,7 @@ msgstr "57mm機関砲 + 長刀"
 #. interface
 #: scripts/livery.gd
 msgid "TYPE-79 x2"
-msgstr "79式長刀 x2"
+msgstr "79式近接戦闘長刀 x2"
 
 #. interface
 #: scripts/livery.gd
@@ -27186,12 +27186,12 @@ msgstr "非装備 (兵装なし)"
 #. interface
 #: scripts/livery.gd
 msgid "87-P LEFT (RIGHT EMPTY)"
-msgstr "左87式-P (右非装備)"
+msgstr "左87式-担架 (右非装備)"
 
 #. interface
 #: scripts/livery.gd
 msgid "SWORD LEFT + 87-P RIGHT"
-msgstr "左長刀 + 右87式-P"
+msgstr "左長刀 + 右87式-担架"
 
 #. interface
 #: scripts/livery.gd
@@ -27201,7 +27201,7 @@ msgstr "左長刀 (右非装備)"
 #. interface
 #: scripts/livery.gd
 msgid "87-P RIGHT (LEFT EMPTY)"
-msgstr "右87式-P (左非装備)"
+msgstr "右87式-担架 (左非装備)"
 
 #. interface
 #: scripts/livery.gd
@@ -27389,12 +27389,12 @@ msgstr "..WWWWRKKRWWWW.."
 #. interface
 #: scripts/loading_screen.gd
 msgid "Stay low. Above the laser ceiling a Laser-class group sees you from kilometres away, and the first beam is usually the last."
-msgstr "低空を維持せよ。対レーザー限界高度を超えれば、光線級群に数キロ先から捕捉される。初撃で終わるのが常だ。"
+msgstr "低空を維持せよ。対光線高度制限を超えれば、光線級群に数キロ先から捕捉される。初撃で終わるのが常だ。"
 
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOE flight (Ctrl) hugs the ground under the laser ceiling. X turns on terrain follow, so the hills do the work."
-msgstr "超低空飛行（Ctrl）で限界高度下の地表を這え。Xで地形追従を有効にすれば、起伏が機体を隠してくれる。"
+msgstr "匍匐飛行（Ctrl）で限界高度下の地表を這え。Xで地形追従を有効にすれば、起伏が機体を隠してくれる。"
 
 #. interface
 #: scripts/loading_screen.gd
@@ -27414,7 +27414,7 @@ msgstr "Shift長押しでブーストする。跳躍ユニットが過熱する�
 #. interface
 #: scripts/loading_screen.gd
 msgid "T deploys the shoulder pintles: rifles and pintle guns then fire together. 2 arms or safes the pintles."
-msgstr "Tで肩部ピントルを展開し、突撃砲と連動射撃する。2でピントルの安全装置を解除・施錠できる。"
+msgstr "Tで肩部兵装担架を展開し、突撃砲と連動射撃する。2で兵装担架の安全装置を解除・施錠できる。"
 
 #. interface
 #: scripts/loading_screen.gd
@@ -27524,12 +27524,12 @@ msgstr "57mm"
 #: scripts/rack_panel.gd
 #: data/controls_card.json:caps.sword.0
 msgid "TYPE-79"
-msgstr "79式長刀"
+msgstr "79式近接戦闘長刀"
 
 #. interface
 #: scripts/loadout_editor.gd
 msgid "Pylon machine gun"
-msgstr "兵装担架機関砲"
+msgstr "兵装担架機関銃"
 
 #. interface
 #: scripts/loadout_editor.gd
@@ -27585,13 +27585,13 @@ msgstr "肩部ラック"
 #: scripts/loadout_editor.gd
 #: scripts/tsf_os.gd
 msgid "EXTRA LEFT PYLON"
-msgstr "追加左兵装担架"
+msgstr "予備左兵装担架"
 
 #. interface
 #: scripts/loadout_editor.gd
 #: scripts/tsf_os.gd
 msgid "EXTRA RIGHT PYLON"
-msgstr "追加右兵装担架"
+msgstr "予備右兵装担架"
 
 #. interface, mission
 #: scripts/loadout_editor.gd
@@ -28672,7 +28672,7 @@ msgstr "BETAの群れ：0～2.6km（奴らの盾であり、こちらの盾で�
 #. interface
 #: scripts/lore_graphic.gd
 msgid "RUN IN: 18.7 km AT NOE, 5-20 m"
-msgstr "突入行程：18.7kmを超低空（NOE、高度5～20m）で進入"
+msgstr "突入行程：18.7kmを匍匐（NOE、高度5～20m）で進入"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -31057,22 +31057,22 @@ msgstr "%02d番機"
 #. interface
 #: scripts/main.gd
 msgid "PINTLE AUTO: ON, THEY PICK AND FIRE"
-msgstr "機銃架オート：ON（自動照準・射撃）"
+msgstr "兵装担架 -制御移譲"
 
 #. interface
 #: scripts/main.gd
 msgid "PINTLE AUTO: OFF, ON THE TRIGGERS"
-msgstr "機銃架オート：OFF（トリガー連動）"
+msgstr "兵装担架 -連動"
 
 #. interface
 #: scripts/main.gd
 msgid "EXTRA PYLONS: AUTO, THEIR OWN TARGETS ALL ROUND"
-msgstr "追加兵装担架：自動（全方位独立照準）"
+msgstr "予備兵装担架 -制御移譲"
 
 #. interface
 #: scripts/main.gd
 msgid "EXTRA PYLONS: FORWARD, WITH THE PYLONS ON THE TRIGGERS"
-msgstr "追加兵装担架：前方固定（兵装担架と同時射撃）"
+msgstr "予備兵装担架 -連動"
 
 #. interface
 #: scripts/main.gd
@@ -31099,12 +31099,12 @@ msgstr "この出撃をホスト中 - 終了後に帰還します"
 #. interface
 #: scripts/main.gd
 msgid "JUMP MODE: TSF FOREFRONT STYLE   [9]"
-msgstr "跳躍モード: TSF FOREFRONT式   [9]"
+msgstr "跳躍機動：TSF FOREFRONT式   [9]"
 
 #. interface
 #: scripts/main.gd
 msgid "JUMP MODE: STANDARD   [9]"
-msgstr "跳躍モード: 標準   [9]"
+msgstr "跳躍機動：標準   [9]"
 
 #. interface
 #: scripts/main.gd
@@ -34672,7 +34672,7 @@ msgstr "撃墜"
 #: data/controls_card.json:caps.weapon_toggle.1
 #: data/controls_card.json:caps.safety_pintles.1
 msgid "PINTLES"
-msgstr "ピントル"
+msgstr "兵装担架"
 
 #. interface
 #: scripts/net.gd
@@ -35194,7 +35194,7 @@ msgstr "フルオート"
 #. interface
 #: scripts/os_config.gd
 msgid "AS HAND GUNS"
-msgstr "手持ち武器連動"
+msgstr "腕部兵装連動"
 
 #. interface
 #. The BETA Tank-class, a monster. Not the vehicle: that's the entry without a context.
@@ -35210,7 +35210,7 @@ msgstr "戦車級"
 #: scripts/tsf_os.gd
 msgctxt "beta"
 msgid "DESTROYER"
-msgstr "突撃級"
+msgstr "突撃級（駆逐艦）"
 
 #. interface
 #: scripts/os_config.gd
@@ -35354,7 +35354,7 @@ msgstr "ズームキー開始倍率"
 #. interface
 #: scripts/os_config.gd
 msgid "HAND GUNS AT THE START"
-msgstr "開始時の手持ち火器"
+msgstr "開始時の腕部兵装"
 
 #. interface
 #: scripts/os_config.gd
@@ -35439,7 +35439,7 @@ msgstr "プリセットは最大%d個まで：先に1つ削除してください
 #: scripts/os_config.gd
 #, c-format
 msgid "SAVED:  RUN %s"
-msgstr "保存完了:  RUN %s"
+msgstr "保存完了：  RUN %s"
 
 #. interface
 #: scripts/other_wing.gd
@@ -35698,7 +35698,7 @@ msgstr "// コントローラーボタン"
 #. interface
 #: scripts/pad_page.gd
 msgid "Pick a row, then press the button for it. START leaves it as it was. The sticks are set: one moves, one aims."
-msgstr "項目を選択し、割り当てるボタンを押す。STARTで変更せず維持。スティックは固定（片方が移動、片方が照準）。"
+msgstr "項目を選んで割り当てるボタンを押す（START でキャンセル）。スティックは移動用と照準用で固定。"
 
 #. interface
 #: scripts/pad_page.gd
@@ -36757,12 +36757,12 @@ msgstr "背面装甲"
 #. interface
 #: scripts/pilot_mech.gd
 msgid "LEFT PINTLE"
-msgstr "左ピントル"
+msgstr "左兵装担架"
 
 #. interface
 #: scripts/pilot_mech.gd
 msgid "RIGHT PINTLE"
-msgstr "右ピントル"
+msgstr "右兵装担架"
 
 #. interface
 #: scripts/pilot_mech.gd
@@ -37205,7 +37205,7 @@ msgstr "SPACE / クリック：リングが重なる瞬間にスイング     ES
 #: scripts/quick_menu.gd
 #: scripts/vr_controls.gd
 msgid "PINTLE AUTO"
-msgstr "銃座 自動"
+msgstr "兵装担架 -制御移譲"
 
 #. interface
 #: scripts/pintle_cam.gd
@@ -38027,7 +38027,7 @@ msgid ""
 "THE HIGHWAY"
 msgstr ""
 "高速道路沿いに\n"
-"超低空飛行"
+"匍匐飛行"
 
 #. interface
 #: scripts/projector.gd
@@ -38394,7 +38394,7 @@ msgstr "%s   (%d / %d)      髪型: %s      左右: アニメーション   上�
 #: scripts/quick_menu.gd
 #: scripts/vr_controls.gd
 msgid "HAND GUNS"
-msgstr "手持ち火器"
+msgstr "腕部兵装"
 
 #. interface
 #: scripts/quick_menu.gd
@@ -38417,7 +38417,7 @@ msgstr "担架展開 / 収納"
 #. interface
 #: scripts/quick_menu.gd
 msgid "EXTRA PYLONS"
-msgstr "追加兵装担架"
+msgstr "予備兵装担架"
 
 #. interface
 #: scripts/quick_menu.gd
@@ -38541,7 +38541,7 @@ msgstr "帰投要請"
 #. interface
 #: scripts/quick_menu.gd
 msgid "TAKE THE SHIELD"
-msgstr "92式装甲盾を取る"
+msgstr "92式多目的追加装甲を取る"
 
 #. interface
 #: scripts/quick_menu.gd
@@ -38556,7 +38556,7 @@ msgstr "突撃砲を取る: 右手"
 #. interface
 #: scripts/quick_menu.gd
 msgid "TAKE A TYPE-79"
-msgstr "79式長刀を取る"
+msgstr "79式近接戦闘長刀を取る"
 
 #. interface
 #: scripts/quick_menu.gd
@@ -39658,7 +39658,7 @@ msgstr "解除"
 #: scripts/resupply.gd
 #, c-format
 msgid "(reported) missing mags %d pintle %.0f%% prop %.0f"
-msgstr "（報告）不足: 弾倉 %d 機銃弾 %.0f%% 推進剤 %.0f"
+msgstr "（報告）不足: 弾倉 %d 担架弾 %.0f%% 推進剤 %.0f"
 
 #. interface
 #: scripts/resupply.gd
@@ -39747,7 +39747,7 @@ msgstr "%s 装甲盾を装着"
 #. interface
 #: scripts/resupply.gd
 msgid "TYPE-79 IN YOUR %s"
-msgstr "%sに79式長刀を装備"
+msgstr "%sに79式近接戦闘長刀を装備"
 
 #. interface
 #: scripts/resupply.gd
@@ -39815,7 +39815,7 @@ msgstr "緊急補給弾を要請中"
 #: scripts/resupply.gd
 #, c-format
 msgid "%s LOW - 6 > CP > SUPPLY FOR EMERGENCY RESUPPLY (ONCE PER SORTIE)"
-msgstr "%s低下 - 6 > CP > 補給 で緊急補給を要請（1出撃につき1回）"
+msgstr "%s低下 - 6 > CP > 補給で緊急補給要請"
 
 #. interface, mission
 #: scripts/resupply.gd
@@ -39971,7 +39971,7 @@ msgstr "装填"
 #: scripts/resupply.gd
 #, c-format
 msgid "STOCK  MAG %d   PINTLE %.1f   PROP %.0f"
-msgstr "備蓄  弾倉 %d   機銃弾 %.1f   推進剤 %.0f"
+msgstr "備蓄  弾倉 %d   担架弾 %.1f   推進剤 %.0f"
 
 #. interface
 #: scripts/resupply.gd
@@ -40818,7 +40818,7 @@ msgstr "ゲームプレイ"
 #. interface
 #: scripts/settings_rows.gd
 msgid "The game's language, the HUD's style and size, the cockpit, your TSF, flight aids and the base's second flight."
-msgstr "ゲームの言語、HUDのスタイルとサイズ、コクピット、搭乗戦術機、飛行補助、基地の第2小隊に関する設定。"
+msgstr "言語、HUD の表示形式とサイズ、コックピット、搭乗機、飛行補助、基地の第2小隊に関する設定。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40848,7 +40848,7 @@ msgstr "基地"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Field of view and camera shake. The speed effects are on the GRAPHICS page."
-msgstr "視野角とカメラの揺れ。速度エフェクトは「グラフィック」ページにあります。"
+msgstr "視野角とカメラ揺れの設定。速度エフェクトは「グラフィック」ページで変更する。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40858,7 +40858,7 @@ msgstr "外観・演出"
 #. interface
 #: scripts/settings_rows.gd
 msgid "How your TSF looks and moves. Looks only: nothing here changes how it flies or fights."
-msgstr "戦術機の見た目と挙動。外見のみで、飛行や戦闘性能には一切影響しません。"
+msgstr "戦術機の外観やモーション演出の設定。見た目のみで、飛行・戦闘性能には影響しない。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40893,7 +40893,7 @@ msgstr "コントローラー"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Untested: here for you to experiment with. The sticks, and which button does what."
-msgstr "未検証：試験用設定です。スティックや各ボタンの割り当てを設定します。"
+msgstr "未検証の試験機能。スティック配置とボタン割り当てを設定する。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40908,7 +40908,7 @@ msgstr "AIチャット"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Optional: your own AI service (OpenRouter, Ollama or another) for talking to the characters in the base."
-msgstr "任意：基地内でキャラクターと会話するための独自のAIサービス（OpenRouter、Ollama等）。"
+msgstr "任意設定。OpenRouter や Ollama などの AI サービスを接続し、基地キャラクターとの自由会話を有効にする。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41056,7 +41056,7 @@ msgstr "オフ：すべての場面でBGMを再生しません。その他の音
 #: scripts/settings_rows.gd
 #, c-format
 msgid "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. %s: the radio show, at the base only. Story scenes keep their own music. [%s] changes it in the game."
-msgstr "マイミュージック：手持ちの楽曲を出撃中や基地で再生します（自分だけに聞こえます）。%s：基地限定のラジオ番組。ストーリーシーンでは専用BGMが流れます。ゲーム内では[%s]で切り替えます。"
+msgstr "マイミュージックは出撃中と基地で任意の曲を再生する（自分にのみ再生）。%s は基地専用のラジオ番組。ストーリー中は専用 BGM を維持。ゲーム中は [%s] で切替。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41072,7 +41072,7 @@ msgstr "マイミュージック再生順"
 #: scripts/settings_rows.gd
 #, c-format
 msgid "SHUFFLE: your songs in a random order. IN ORDER: by file name. [%s] skips to the next song."
-msgstr "シャッフル：ランダム順で再生。順番通り：ファイル名順で再生。[%s]で次の曲へスキップします。"
+msgstr "シャッフルはランダム再生、順番どおりはファイル名順に再生。[%s] で次の曲へスキップ。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41082,7 +41082,7 @@ msgstr "マイミュージックフォルダを開く"
 #. interface
 #: scripts/settings_rows.gd
 msgid "The user-dropbox folder. Put MP3, OGG or WAV files in it; the game finds them while it runs."
-msgstr "ユーザー用フォルダ（user-dropbox）。MP3、OGG、WAVファイルを入れると起動中でも自動で読み込まれます。"
+msgstr "user-dropbox フォルダを開く。MP3 / OGG / WAV を配置すると起動中でも自動で読み込まれる。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41092,7 +41092,7 @@ msgstr "スクーター・スタイルメーター"
 #. interface
 #: scripts/settings_rows.gd
 msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "W.E.E.V.スクーター搭乗時のスタイルメーター（トリックやドリフトで増加し、時間経過で減少し、得点倍率がかかる）、スコア、セッション最高記録を表示します。オフで非表示になりますが、得点は通常通り加算されます。即座に反映。"
+msgstr "W.E.E.V. スクーター乗車時のスタイルメーター（トリックやドリフトで上昇し得点倍率を上げる）・スコア・自己ベストを表示する。OFF で非表示（計測自体は継続）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41102,7 +41102,7 @@ msgstr "ボイス再生"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Every voice line: the radio, the briefings, the story, the base, the PA. OFF: no voices at all, only their text."
-msgstr "無線、作戦説明、ストーリー、基地、館内放送を含むすべてのボイス。オフ：音声を再生せず、テキストのみ表示します。"
+msgstr "無線・ブリーフィング・ストーリー・基地・館内放送の全ボイスを再生する。OFF にすると音声をすべて消し、テキストのみ表示。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41117,7 +41117,7 @@ msgstr "無線ボイス"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Your wing and the other flights talking on the radio in a sortie. OFF: you read it instead; briefings, story scenes and the base keep their voices."
-msgstr "出撃中の自小隊や他小隊による無線通信のボイス。オフ：テキスト表示のみになります（作戦説明、ストーリー、基地のボイスは維持されます）。"
+msgstr "出撃中の自隊および友軍小隊の無線ボイス。OFF でテキスト表示のみになる（ブリーフィング・ストーリー・基地の音声は維持）。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41132,7 +41132,7 @@ msgstr "僚機無線"
 #. interface
 #: scripts/settings_rows.gd
 msgid "SILENT: the AI pilots in your own flight say nothing on the radio in a sortie, no voice and no text. They fly and fight as ever. Not in story missions or the simulator."
-msgstr "無言：出撃中、自小隊のAI衛士が無線で一切発言しません（音声もテキストもなし）。飛行や戦闘は通常通り行います。ストーリー任務やシミュレーターは対象外です。"
+msgstr "無音にすると出撃中の自小隊 AI 衛士の無線（音声・テキスト両方）を停止する。飛行・戦闘行動は変化しない。ストーリー任務とシミュレーターでは無効。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41147,7 +41147,7 @@ msgstr "司令部・他隊無線"
 #. interface
 #: scripts/settings_rows.gd
 msgid "SILENT: CP, the other flights and everyone else outside your own flight say nothing on the radio in a sortie, no voice and no text. Your orders still show on the objective. Not in story missions or the simulator."
-msgstr "無言：出撃中、司令部（CP）、他小隊、その他自小隊外の全員が無線で一切発言しません（音声もテキストもなし）。命令は目標表示には引き続き表示されます。ストーリー任務やシミュレーターは対象外です。"
+msgstr "無音にすると出撃中の CP や他小隊など自小隊以外の無線（音声・テキスト両方）を停止する。目標表示の命令は維持。ストーリー任務とシミュレーターでは無効。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41246,7 +41246,7 @@ msgstr "小隊の近くで、戦術機が編隊内の位置を自動で維持し
 #: scripts/settings_rows.gd
 #, c-format
 msgid "STANDARD: let go of the keys and the TSF brakes itself. FOREFRONT: it coasts on and leans into its thrust. [%s] switches it in a sortie."
-msgstr "標準：キーを離すと機体が自動制動します。前衛（フォアフロント）：慣性で滑空し、推力方向に機体を傾けます。出撃中は[%s]で切り替えます。"
+msgstr "STANDARD は移動キーを離すと自動制動する。FOREFRONT は慣性で滑空し推力任せに加速する。出撃中は [%s] で切替。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41256,7 +41256,7 @@ msgstr "空気抵抗 (試験)"
 #. interface
 #: scripts/settings_rows.gd
 msgid "A trial (0.7.10). ON: in NOE each TSF's shape and what it carries set its drag: the chunky F-4 or a shield and pylon guns top out slower and coast down sooner, the slim Shiranui goes faster. A sideways slide you aren't pushing bleeds off harder, so a skid or a turn-round is shorter and easier to judge; A / D and the dodges keep their reach. OFF: as before.  Applies at once."
-msgstr "試験機能（0.7.10）。オン：NOE飛行時、機体形状と装備によって空気抵抗が変化します。大柄なF-4や盾・兵装担架の銃器搭載時は最高速度が落ち減速も早くなり、細身の不知火は高速が出ます。入力していない横滑りの減衰も強まり、スリップや急反転の距離が短く見切りやすくなります（A / D移動と回避の伸びは維持）。オフ：従来通り。即座に反映。"
+msgstr "試験機能（0.7.10）。ON にすると NOE 飛行時に機体形状と搭載装備で空気抵抗が変化する（大柄な F-4 や92式多目的追加装甲・兵装担架の火砲を搭載した機体は最高速が低く減速が早い一方、細身の不知火は高速）。無入力時の横滑り減衰も強まり、滑走や反転を制御しやすくなる（A / D 移動と回避距離は不変）。OFF で従来挙動。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41267,7 +41267,7 @@ msgstr "抜刀時外部カメラ"
 #: scripts/settings_rows.gd
 #, c-format
 msgid "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [%s] takes EXT CAMERA ON and EXT CAMERA OFF.  Applies at once."
-msgstr "オン：近接長刀を構えている間、画面下部に小さな外部視点ウィンドウを表示します。オフ（既定）：コックピット視点のみ。出撃中、機体コンソール[%s]から EXT CAMERA ON / EXT CAMERA OFF で切り替え可能。即座に反映。"
+msgstr "ON にすると近接戦闘長刀の展開中、画面下部に小型の外部視点ウィンドウを表示する。OFF（既定）はコックピットのみ。出撃中は機体コンソール [%s] から EXT CAMERA ON / OFF でも切替可能。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41277,7 +41277,7 @@ msgstr "近接ソフトロック"
 #. interface
 #: scripts/settings_rows.gd
 msgid "With the cut button held and the blade ready, the nearest BETA to your aim inside an Alt dash's reach is locked: the aim eases onto it and Alt + W dashes at it. OFF: no lock, the dash goes where the TSF faces.  Applies at once."
-msgstr "斬撃ボタン長押しで刀を構えた際、Altダッシュの射程内で照準に最も近いBETAをロックします。照準が対象に吸い付き、Alt + Wで対象へダッシュします。オフ：ロックせず、機体の正面方向へダッシュします。即座に反映。"
+msgstr "斬撃ボタンを長押しして長刀を構えている間、Alt ダッシュの射程内で照準に最も近い BETA をロックし、Alt + W で対象へ踏み込む。OFF ではロックせず機体の正面へダッシュする。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41287,7 +41287,7 @@ msgstr "ロックダッシュ斬撃"
 #. interface
 #: scripts/settings_rows.gd
 msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes into the blade's reach. MANUAL: the dash takes you there and you let the button go yourself.  Applies at once."
-msgstr "自動：ロックしたBETAへAlt + Wで接近し、刀の射程に入ると自動で斬りつけます。手動：ダッシュで接近したあと、自分でボタンを離して斬撃します。即座に反映。"
+msgstr "AUTO はロック対象への Alt + W ダッシュ後、間合いに入った瞬間に自動斬撃する。MANUAL は接近後にボタンを離して手動で斬る。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41303,7 +41303,7 @@ msgstr "跳躍斬撃アシスト"
 #. interface
 #: scripts/settings_rows.gd
 msgid "In Jump Mode, lower normal sword swings for short BETA in front of you. Aim up to keep the cut high. Switch OFF for manual aim."
-msgstr "跳躍モード時、目の前の背の低いBETAに向けて通常斬撃の軌道を自動で下げます。上を向くと高い位置を斬れます。手動照準にする場合はオフにしてください。"
+msgstr "跳躍モード時、前方の背の低い BETA に合わせて通常の斬撃高さを自動補正する。高い位置を斬る場合は上を向く。OFF で完全手動照準。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41314,7 +41314,7 @@ msgstr "照準アシスト"
 #: scripts/settings_rows.gd
 #, c-format
 msgid "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [%s] takes AIM ASSIST ON and AIM ASSIST OFF.  Applies at once."
-msgstr "レティクルをBETAのすぐ近くに合わせると、射撃が対象に収束します。弱：わずかなズレを補正。中：明らかなニアミスを補正。強：コントローラーのスティック向けに広範囲を補正。弾の拡散自体は従来通りです。出撃中、機体コンソール[%s]から AIM ASSIST ON / AIM ASSIST OFF で切り替え可能。即座に反映。"
+msgstr "レティクル付近の BETA へ弾道を自動収束させる。小はごく僅かなズレを補正、中は明確なニアミスも補正、大はコントローラーのスティック向けに広く補正する（銃自体の集弾・拡散は不変）。出撃中は機体コンソール [%s] から AIM ASSIST ON / OFF でも切替可能。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41344,7 +41344,7 @@ msgstr "  (このレンダラーでは不可)"
 #. interface
 #: scripts/settings_rows.gd
 msgid "OFF: permadeath. A pilot who dies is gone, yours and your wingmates'. YOU ONLY, WINGMATES ONLY or EVERYONE: those who die in a mission are back alive at the base afterwards, and nobody can quite explain it. In multiplayer the host's setting counts, as it stood when the session was made."
-msgstr "OFF：パーマデス。戦死した衛士は、自機も僚機も二度と戻らない。自分のみ／僚機のみ／全員：作戦中に戦死しても、作戦終了後には何事もなかったかのように基地へ生還している。マルチプレイではセッション作成時点のホストの設定が適用される。"
+msgstr "OFF はパーマデス（自機・僚機ともに戦死すると永久ロスト）。YOU ONLY / WINGMATES ONLY / EVERYONE にすると、任務で戦死した対象が帰還後の基地に生存した状態で復帰する。マルチプレイ時はセッション作成時点のホスト設定を適用。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41360,7 +41360,7 @@ msgstr "脱出ポッド：拳銃で自決"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: when BETA are breaking into your pod, you can turn your sidearm on yourself. It counts as the death that was coming, and nothing is shown. OFF: it's never offered. You can still draw and fire at the hatch."
-msgstr "ON：BETAが脱出ポッドをこじ開けようとしている時、拳銃を自分に向けられる。避けられない死として処理され、直接的な描写はない。OFF：選択肢が出ない。拳銃を抜いてハッチに向けて撃つことは引き続き可能。"
+msgstr "ON にすると脱出ポッドへ BETA が侵入した際、拳銃による自決の選択肢が有効になる（戦死扱いとなり、直接描写は表示しない）。OFF で選択肢を非表示（ハッチへの応戦は引き続き可能）。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41390,7 +41390,7 @@ msgstr "マルチプレイ時の視点制限"
 #. interface
 #: scripts/settings_rows.gd
 msgid "For the games you host. ANY: every pilot switches views as they like (F3, F4). FIRST PERSON ONLY: everyone flies from the cockpit. THIRD PERSON ONLY: everyone flies from the outside views. The host's setting counts, as it stood when the session was made."
-msgstr "ホスト時の設定。制限なし：各パイロットが自由に視点を切り替えられる（F3、F4）。一人称のみ：全員コックピット視点固定。三人称のみ：全員機外視点固定。セッション作成時点のホストの設定が適用される。"
+msgstr "ホスト時の視点制限。ANY は各自で自由に切替可能（F3 / F4）、FIRST PERSON ONLY は全員コックピット固定、THIRD PERSON ONLY は全員外部視点固定。セッション作成時点のホスト設定を適用。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41420,7 +41420,7 @@ msgstr "Sレトロ姿勢"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: thrusting backwards, the jump units swing round and brake with their main nozzles. OFF: the original pose, with small jets out of their tops. F-4, F-15 and Type-94.  Applies at once."
-msgstr "ON：後進噴射時、跳躍ユニットが前方へ回転してメインノズルで制動する。OFF：従来の姿勢（上部からの小型噴射）。対象：F-4、F-15、94式。即時反映。"
+msgstr "ON にすると後方推力時に跳躍ユニットが回転し、メインノズルで制動する。OFF では従来姿勢のまま上部小型スラスターで制動する（F-4・F-15・94式対応）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41435,7 +41435,7 @@ msgstr "地上滑走姿勢"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
-msgstr "ON：地表スレスレを高速滑走する際、戦術機が低く大きく構えた滑走姿勢をとる。OFF：従来の姿勢。即時反映。"
+msgstr "ON にすると地表付近のブースト移動時に低い滑走姿勢へ移行する。OFF で従来姿勢。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41445,7 +41445,7 @@ msgstr "36mm薬莢の排出"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Spent cases flying from the 36 mm guns. The rounds are caseless in the lore, so it's OFF to start with. The 57 mm always throws its cases.  Applies at once."
-msgstr "36mm機関砲からの空薬莢排出演出。原作設定ではケースレス弾のため初期値はOFF。57mmは常に排莢する。即時反映。"
+msgstr "36mm 砲の排莢演出。原作設定ではケースレス弾のため初期値は OFF（57mm 砲は常時排莢）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41455,7 +41455,7 @@ msgstr "被弾時の映像ノイズ"
 #. interface
 #: scripts/settings_rows.gd
 msgid "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it.  Applies at once."
-msgstr "原作準拠コックピット時：戦術機が被弾すると一瞬映像が乱れる。映像のみ：HUDは乱れず安定表示。OFF：ノイズなし。即時反映。"
+msgstr "LORE コックピットで被弾時にモニター映像へ一時的なノイズを入れる。VIEW ONLY は HUD のみ乱れず維持、OFF で演出を無効化。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41465,7 +41465,7 @@ msgstr "後方カメラのロール追従"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Third person only. HORIZON: the view keeps the horizon level. FOLLOW TSF: the view rolls with your TSF, so upside down it stays the right way up on screen and the world turns over instead. The cockpit is the same either way.  Applies at once."
-msgstr "三人称視点のみ。水平維持：地平線を水平に保つ。機体追従：戦術機の傾きに合わせてカメラも回転し、背面飛行時は自機が正立したまま周囲の天地が反転する。コックピット視点はどちらでも同じ。即時反映。"
+msgstr "三人称視点のみ有効。HORIZON は地平線を水平に維持、FOLLOW TSF は機体のロールに追従してカメラも傾く（コックピット視点には影響しない）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41506,7 +41506,7 @@ msgstr "飛行経路マーカー"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: a small winged circle on the HUD shows where your TSF is actually going, apart from where it points and aims. A crossed circle: you're flying backwards. Only when flying or jumping at speed.  Applies at once."
-msgstr "ON：機首や照準の向きとは別に、戦術機の実際の進行方向をHUD上に翼付きの小さな円で表示する。×印の円は後進飛行中を示す。高速飛行・跳躍中のみ表示。即時反映。"
+msgstr "ON にすると高速飛行・跳躍中、機首の向きとは別に実際の進行方向を示すフライトパスマーカーを HUD に表示する（×印は後退飛行中）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41516,7 +41516,7 @@ msgstr "衝突警報"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone.  Applies at once."
-msgstr "ON：約2秒以内に大型BETA・壁・建物・地面へ衝突する進路にいると、飛行経路マーカーが赤変して「衝突」と表示され、警報音が鳴る。画面外の場合は赤い矢印で方向を示す。即時反映。"
+msgstr "ON にすると約 2 秒以内に大型 BETA・壁・建物・地面へ衝突する進路を取った際、フライトパスマーカーが赤く点灯して COLLISION 警告と警報音を鳴らす（画面外の場合は赤矢印で方向指示）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41526,12 +41526,12 @@ msgstr "パイロット通信"
 #. interface
 #: scripts/settings_rows.gd
 msgid "A look only. OFF: a still picture beside the radio's words. CAMERA: a pilot talking on the radio moves and speaks in a small window low on the screen. VN LARGE: a bigger one where there is room. Not in VR; anyone without a moving face keeps the still picture.  Applies at once."
-msgstr "表示形式のみの変更です。オフ：無線の台詞の横に静止画を表示。カメラ：通話中のパイロットが画面下部の小窓で動きながら喋ります。VN 大：スペースがある場合に大きなウィンドウで表示。VRでは無効で、表情データがない人物は静止画になります。即時反映。"
+msgstr "表示演出のみ。OFF は無線テキスト横に静止画を表示、CAMERA は画面下部の小窓に動く衛士を表示、VN LARGE はより大きく表示する（VR 非対応。3D 顔モデルがない衛士は静止画のまま）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
 msgid "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge. The zoom key changes the range.  Applies at once."
-msgstr "ノースアップ：N（北）を上に固定表示。ヘディングアップ：戦術機の正面が常に上になるようレーダーが回転し、Nが外周を移動する。ズームキーで探知範囲を切り替え可能。即時反映。"
+msgstr "NORTH UP は北を上に固定、HEADING UP は自機の進行方向が常に上になるようスコープが回転する。ズームキーで縮尺を切替。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41551,7 +41551,7 @@ msgstr "僚機マーカー"
 #. interface
 #: scripts/settings_rows.gd
 msgid "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too.  Applies at once."
-msgstr "控えめ：小隊員の上部に淡く小さな三角を表示し、接近すると消える。強調：距離付きの大きな緑の三角を常時表示し、レーダー上も緑色になる。即時反映。"
+msgstr "SUBTLE は僚機の上に小さく薄い三角マーカーを表示（接近時に非表示）。BOLD は距離付きの大きめな緑マーカーを常時表示し、レーダー上でも緑表示にする。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41561,7 +41561,7 @@ msgstr "強調"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's.  Applies at once."
-msgstr "1行表示：別小隊を編成表に「紫電小隊 3/4」のように1行で表示。衛士ごと：自小隊の下に別小隊の全衛士を1行ずつ表示。即時反映。"
+msgstr "ONE LINE は他小隊を 1 行に集約表示（「シデン小隊 3/4」など）。EACH PILOT は自小隊の下に他小隊の各衛士を 1 行ずつ展開表示する。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41602,7 +41602,7 @@ msgstr "原作コックピット座席表示"
 #. interface
 #: scripts/settings_rows.gd
 msgid "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there.  Applies at once."
-msgstr "原作準拠コックピットで外部映像投影ON時の設定。表示：座席・コンソール・搭乗衛士を半透過表示。非表示：それらを消し外界のみ表示。投影OFF時は常に表示される。即時反映。"
+msgstr "LORE コックピットでセンサー映像 ON 時の座席・コンソール・衛士モデルの表示設定。SHOWN は半透明表示、HIDDEN は完全に非表示にして外界のみ映す（映像 OFF 時は常時表示）。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41612,7 +41612,7 @@ msgstr "戦死演出"
 #. interface
 #: scripts/settings_rows.gd
 msgid "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info.  Applies at once."
-msgstr "ON：自機の戦死シーンが再生される。OFF：画面が砂嵐にフェードアウトし、そのまま作戦情報へ移る。即時反映。"
+msgstr "ON にすると自機撃破時の死亡演出を再生する。OFF では砂嵐にフェードアウトして任務結果へ移行する。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41622,7 +41622,7 @@ msgstr "戦術機テクスチャ"
 #. interface
 #: scripts/settings_rows.gd
 msgid "The wear, panel lines and grime on every TSF. OFF: flat paint.  Applies at once."
-msgstr "全戦術機の傷・パネルライン・汚れの表現。OFF：単色塗装のみ。即時反映。"
+msgstr "全戦術機のパネルライン・傷・汚れの質感表現。OFF にすると単色のフラット塗装になる。（即時反映）"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41860,7 +41860,7 @@ msgstr "機体行動不能"
 #: data/missions/training.json:params.2.0
 #: data/missions/training_survival.json:params.4.0
 msgid "LASER CEILING"
-msgstr "レーザー照射高度上限"
+msgstr "光線高度制限"
 
 #. interface
 #: scripts/sim_bout.gd
@@ -42941,7 +42941,7 @@ msgstr "群れ: 小隊の次の目標は %d体の集団"
 #. interface
 #: scripts/story_lead.gd
 msgid "STRIKE: NOE RUNS OVER THEM - SHOOT THE LASER-CLASS ON THE PASS"
-msgstr "強襲: 超低空飛行で上空を通過し、すれ違いざまに光線級を撃破せよ"
+msgstr "強襲: 匍匐飛行で上空を通過し、すれ違いざまに光線級を撃破せよ"
 
 #. interface
 #: scripts/story_lead.gd
@@ -43040,7 +43040,7 @@ msgstr "%s 距離 %.1f KM"
 #: scripts/story_sortie.gd
 #, c-format
 msgid "LASER CEILING DOWN TO %d M"
-msgstr "光線級照射上限高度が %d M に低下"
+msgstr "光線高度制限が %d M に低下"
 
 #. interface
 #: scripts/story_sortie.gd
@@ -43346,7 +43346,7 @@ msgstr "高速"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 IN HAND: NO PYLON TO STOW IT ON"
-msgstr "79式長刀装備中: 収納する兵装担架なし"
+msgstr "79式近接戦闘長刀装備中: 収納する兵装担架なし"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -43357,7 +43357,7 @@ msgstr "   [MMB] 持ち替え"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "ONE TYPE-79 FITTED   [5] DRAW"
-msgstr "79式長刀 1振装備   [5] 抜刀"
+msgstr "79式近接戦闘長刀 1振装備   [5] 抜刀"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43436,7 +43436,7 @@ msgstr "右突撃砲"
 #: scripts/sword_cqb.gd
 #, c-format
 msgid "%s %s   [H + LMB / RMB] the hands   [5] TYPE-79"
-msgstr "%s %s   [H + LMB / RMB] 左右腕   [5] 79式長刀"
+msgstr "%s %s   [H + LMB / RMB] 左右腕   [5] 79式近接戦闘長刀"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43523,7 +43523,7 @@ msgstr "%s を投棄"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 ON PYLON   [H + CLICK] RIFLES   LMB GRAB"
-msgstr "79式長刀（兵装担架）   [H + CLICK] 突撃砲   LMB 掴む"
+msgstr "兵装担架 79式近接戦闘長刀   [H + CLICK] 突撃砲   LMB 掴む"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43534,23 +43534,23 @@ msgstr "%s 装備"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 ONE-HANDED (LEFT)   LMB CUT / COMBO   [5] SHEATHE"
-msgstr "79式長刀 片手持ち（左）   LMB 斬撃 / 連続斬り   [5] 納刀"
+msgstr "左片手 79式近接戦闘長刀   LMB 斬撃 / 連続斬り   [5] 納刀"
 
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 ONE-HANDED   RMB CUT / COMBO   LMB LEFT HAND   [MMB] TWO HANDS   [5] SHEATHE"
-msgstr "79式長刀 片手持ち   RMB 斬撃 / 連続斬り   LMB 左手   [MMB] 両手持ち   [5] 納刀"
+msgstr "79式近接戦闘長刀 片手持ち   RMB 斬撃 / 連続斬り   LMB 左手   [MMB] 両手持ち   [5] 納刀"
 
 #. interface
 #: scripts/sword_cqb.gd
 #, c-format
 msgid "TYPE-79 TWO-HANDED   LMB CUT / COMBO   RMB PARRY, HOLD BLOCK   [MMB] ONE HAND   [5] SHEATHE   [5 + %s] DRAW SECOND"
-msgstr "79式長刀 両手持ち   LMB 斬撃 / 連続斬り   RMB 弾き / 長押し防御   [MMB] 片手持ち   [5] 納刀   [5 + %s] 二刀抜刀"
+msgstr "79式近接戦闘長刀 両手持ち   LMB 斬撃 / 連続斬り   RMB 弾き / 長押し防御   [MMB] 片手持ち   [5] 納刀   [5 + %s] 二刀抜刀"
 
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 TWO-HANDED   LMB CUT / COMBO   RMB PARRY, HOLD BLOCK   [MMB] ONE HAND   [5] SHEATHE"
-msgstr "79式長刀 両手持ち   LMB 斬撃 / 連続斬り   RMB 弾き / 長押し防御   [MMB] 片手持ち   [5] 納刀"
+msgstr "79式近接戦闘長刀 両手持ち   LMB 斬撃 / 連続斬り   RMB 弾き / 長押し防御   [MMB] 片手持ち   [5] 納刀"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43560,7 +43560,7 @@ msgstr "弾き成功   反撃斬り"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "DUAL TYPE-79   LMB ALTERNATE   FIFTH CUT BOTH   RMB PARRY / HOLD GUARD   [5 + LMB / RMB] SHEATHE ONE   [5] SHEATHE BOTH"
-msgstr "79式長刀 二刀流   LMB 交互斬り   5段目で両手斬り   RMB 弾き / 長押し防御   [5 + LMB / RMB] 片方納刀   [5] 両方納刀"
+msgstr "79式近接戦闘長刀 二刀流   LMB 交互斬り   5段目で両手斬り   RMB 弾き / 長押し防御   [5 + LMB / RMB] 片方納刀   [5] 両方納刀"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43610,7 +43610,7 @@ msgstr "失敗"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "the Type-92 blocks (its button held, the sword in the other hand)"
-msgstr "92式装甲盾で防御（盾ボタン長押し、もう片方の手で長刀を保持）"
+msgstr "92式多目的追加装甲で防御（盾ボタン長押し、もう片方の手で長刀を保持）"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43625,12 +43625,12 @@ msgstr "MMB再押下: 両手持ち"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-79 LOST"
-msgstr "79式長刀 喪失"
+msgstr "79式近接戦闘長刀 喪失"
 
 #. interface
 #: scripts/sword_cqb.gd
 msgid "TYPE-92 DISCARDED"
-msgstr "92式装甲盾 投棄"
+msgstr "92式多目的追加装甲 投棄"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43646,12 +43646,12 @@ msgstr "腕部喪失 - 片手のみ使用可"
 #. interface
 #: scripts/sword_cqb.gd
 msgid "DUAL TYPE-79 IN HAND"
-msgstr "79式長刀 二刀装備中"
+msgstr "79式近接戦闘長刀 二刀装備中"
 
 #. interface
 #: scripts/sword_cqb.gd
 msgid "DUAL TYPE-79   [5] SHEATHE BOTH"
-msgstr "79式長刀 二刀   [5] 両方納刀"
+msgstr "79式近接戦闘長刀 二刀   [5] 両方納刀"
 
 #. interface
 #: scripts/sword_cqb.gd
@@ -43804,7 +43804,7 @@ msgstr "ホイール  ズーム %d / %d     TABを離して閉じる"
 #: scripts/tac_map.gd
 #, c-format
 msgid "LASER CEILING  %+d m"
-msgstr "レーザー制限高度  %+d m"
+msgstr "光線高度制限  %+d m"
 
 #. interface
 #: scripts/tac_map.gd
@@ -44337,7 +44337,7 @@ msgstr "H 長押し + 左・右クリック"
 #. interface
 #: scripts/training.gd
 msgid "DRAW THE TYPE-79"
-msgstr "79式長刀を抜刀"
+msgstr "79式近接戦闘長刀を抜刀"
 
 #. interface
 #: scripts/training.gd
@@ -44417,7 +44417,7 @@ msgstr "盾を構える - 3回"
 #. interface
 #: scripts/training.gd
 msgid "hold LEFT CLICK  the Type-92 up, front only     raised just as a blow lands: PERFECT BLOCK"
-msgstr "左クリック長押し：92式装甲盾を前面に構える     攻撃が当たる瞬間に構える：パーフェクトブロック"
+msgstr "左クリック長押し：92式多目的追加装甲を前面に構える     攻撃が当たる瞬間に構える：パーフェクトブロック"
 
 #. interface
 #: scripts/training.gd
@@ -45625,7 +45625,7 @@ msgstr "研究:$.PROGRAMMES"
 #. interface
 #: scripts/tsf_os.gd
 msgid "AS THE HAND GUNS"
-msgstr "手持ち火器と同様"
+msgstr "腕部兵装に追従"
 
 #. interface
 #. The BETA Soldier-class, a monster, not a person.
@@ -45647,7 +45647,7 @@ msgstr "展開・自動射撃ON"
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON"
-msgstr "パイロン"
+msgstr "兵装担架"
 
 #. interface, mission
 #: scripts/tsf_os.gd
@@ -45673,207 +45673,207 @@ msgstr "ライト"
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE BURST"
-msgstr "左右パイロン 射撃モード バースト"
+msgstr "PYLON LR FIREMODE BURST"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE SEMI"
-msgstr "左右パイロン 射撃モード 単発"
+msgstr "PYLON LR FIREMODE SEMI"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE AUTO"
-msgstr "左右パイロン 射撃モード フルオート"
+msgstr "PYLON LR FIREMODE AUTO"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE FOLLOW"
-msgstr "左右パイロン 射撃モード 追従"
+msgstr "PYLON LR FIREMODE FOLLOW"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR RANGE 300"
-msgstr "左右パイロン 射程 300"
+msgstr "PYLON LR RANGE 300"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR TARGET TANKS"
-msgstr "左右パイロン 標的 戦車級"
+msgstr "PYLON LR TARGET TANKS"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR TARGET LASERS"
-msgstr "左右パイロン 標的 光線級"
+msgstr "PYLON LR TARGET LASERS"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR TARGET ALL"
-msgstr "左右パイロン 標的 全種"
+msgstr "PYLON LR TARGET ALL"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON AUTO ON"
-msgstr "パイロン 自動制御 ON"
+msgstr "PYLON AUTO ON"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON AUTO OFF"
-msgstr "パイロン 自動制御 OFF"
+msgstr "PYLON AUTO OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON RESET"
-msgstr "パイロン リセット"
+msgstr "PYLON RESET"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HELP PYLON"
-msgstr "ヘルプ パイロン"
+msgstr "HELP PYLON"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON 3 FIREMODE BURST"
-msgstr "3番パイロン 射撃モード バースト"
+msgstr "PYLON 3 FIREMODE BURST"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR PRIORITY LASERS GRAPPLERS"
-msgstr "左右パイロン 優先標的 光線級・要撃級"
+msgstr "PYLON LR PRIORITY LASERS GRAPPLERS"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR PRIORITY OFF"
-msgstr "左右パイロン 優先標的 OFF"
+msgstr "PYLON LR PRIORITY OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR 120MM ON"
-msgstr "左右パイロン 120mm ON"
+msgstr "PYLON LR 120MM ON"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR 120MM OFF"
-msgstr "左右パイロン 120mm OFF"
+msgstr "PYLON LR 120MM OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON CAMERA ON"
-msgstr "パイロン カメラ ON"
+msgstr "PYLON CAMERA ON"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON CAMERA OFF"
-msgstr "パイロン カメラ OFF"
+msgstr "PYLON CAMERA OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HANDS FIREMODE BURST"
-msgstr "手持ち火器 射撃モード バースト"
+msgstr "HANDS FIREMODE BURST"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HANDS 120MM"
-msgstr "手持ち火器 120mm"
+msgstr "HANDS 120MM"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HANDS 36MM"
-msgstr "手持ち火器 36mm"
+msgstr "HANDS 36MM"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "ZOOM 10"
-msgstr "ズーム 10"
+msgstr "ZOOM 10"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "LIGHTS ON"
-msgstr "ライト ON"
+msgstr "LIGHTS ON"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "LIGHTS OFF"
-msgstr "ライト OFF"
+msgstr "LIGHTS OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "LIGHTS AUTO"
-msgstr "ライト自動"
+msgstr "LIGHTS AUTO"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "LIGHTS AUTO OFF"
-msgstr "ライト自動オフ"
+msgstr "LIGHTS AUTO OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "WARN AMMO 30"
-msgstr "弾薬警告 30"
+msgstr "WARN AMMO 30"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "WARN AMMO OFF"
-msgstr "弾薬警告 OFF"
+msgstr "WARN AMMO OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "WARN FUEL 40"
-msgstr "推進剤警告 40"
+msgstr "WARN FUEL 40"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HUD BRIGHTNESS 80"
-msgstr "HUD輝度 80"
+msgstr "HUD BRIGHTNESS 80"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "START PYLONS OUT"
-msgstr "初期パイロン状態 展開"
+msgstr "START PYLONS OUT"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "START PYLONS STOWED"
-msgstr "初期パイロン状態 格納"
+msgstr "START PYLONS STOWED"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "START PYLONS AUTO"
-msgstr "初期パイロン状態 自動"
+msgstr "START PYLONS AUTO"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "MISSILES PRIORITY LASERS GRAPPLERS"
-msgstr "ミサイル 優先標的 光線級・要撃級"
+msgstr "MISSILES PRIORITY LASERS GRAPPLERS"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "MISSILES PRIORITY OFF"
-msgstr "ミサイル 優先標的 OFF"
+msgstr "MISSILES PRIORITY OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE"
-msgstr "ヘルプ 機体"
+msgstr "HELP MACHINE"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "EXT CAMERA ON"
-msgstr "外部カメラ ON"
+msgstr "EXT CAMERA ON"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "EXT CAMERA OFF"
-msgstr "外部カメラ OFF"
+msgstr "EXT CAMERA OFF"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "AIM ASSIST ON"
-msgstr "照準アシスト ON"
+msgstr "AIM ASSIST ON"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "AIM ASSIST OFF"
-msgstr "照準アシスト OFF"
+msgstr "AIM ASSIST OFF"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46036,7 +46036,7 @@ msgstr "自動射撃: %s"
 #: scripts/tsf_os.gd
 #, c-format
 msgid "HAND GUNS:  %s,  %s"
-msgstr "手持ち火器: %s, %s"
+msgstr "腕部兵装: %s, %s"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46088,7 +46088,7 @@ msgstr "HUD 輝度: %d%%"
 #: scripts/tsf_os.gd
 #, c-format
 msgid "PYLONS AT THE START:  %s"
-msgstr "出撃時のパイロン: %s"
+msgstr "出撃時の兵装担架: %s"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46116,7 +46116,7 @@ msgstr "システム"
 #. interface
 #: scripts/tsf_os.gd
 msgid "NO NAME.  NAME <WHAT YOU LIKE>"
-msgstr "名称未指定。NAME <任意の名前>"
+msgstr "名前なし。  NAME <任意の名前>"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46183,7 +46183,7 @@ msgstr "ミサイル"
 #: scripts/tsf_os.gd
 #, c-format
 msgid "PYLON CAMERA:  %s"
-msgstr "パイロンカメラ: %s"
+msgstr "兵装担架カメラ: %s"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46220,7 +46220,7 @@ msgstr "推進剤警告は 20% 未満には設定できません。"
 #. interface
 #: scripts/tsf_os.gd
 msgid "START WITH THE PYLONS OUT, STOWED OR AUTO?"
-msgstr "出撃時のパイロン状態は OUT（展開）、STOWED（格納）、AUTO（自動）のどれですか？"
+msgstr "出撃時の兵装担架状態は OUT（展開）、STOWED（格納）、AUTO（自動）のどれですか？"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46235,7 +46235,7 @@ msgstr "全出撃用の設定として保存しました。"
 #. interface
 #: scripts/tsf_os.gd
 msgid "LOCK WHAT FIRST? LIKE MISSILES PRIORITY LASERS."
-msgstr "何を優先ロックしますか？例: MISSILES PRIORITY LASERS"
+msgstr "何を先にロックするか指定せよ。例：MISSILES PRIORITY LASERS"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46245,7 +46245,7 @@ msgstr "ランチャー固有の順序"
 #. interface
 #: scripts/tsf_os.gd
 msgid "BOTH HAND GUNS SHARE ONE SELECTOR.  HANDS FIREMODE BURST."
-msgstr "両手の銃は1つのセレクターを共有します。例: HANDS FIREMODE BURST"
+msgstr "両腕の突撃砲は同じセレクターを共有している。例：HANDS FIREMODE BURST"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46256,7 +46256,7 @@ msgstr "手持ち火器に 120MM はありません。"
 #: scripts/tsf_os.gd
 #, c-format
 msgid "HAND GUNS:  %s"
-msgstr "手持ち火器: %s"
+msgstr "腕部兵装: %s"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46273,12 +46273,12 @@ msgstr "どのモードですか？AUTO、SEMI、または BURST。"
 #: scripts/tsf_os.gd
 #, c-format
 msgid "NO PYLON %d ON THIS MACHINE."
-msgstr "この機体にパイロン %d はありません。"
+msgstr "この機体に兵装担架 %d はありません。"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "NO 120MM ON THESE PYLONS."
-msgstr "このパイロンに 120MM はありません。"
+msgstr "この兵装担架に 120MM はありません。"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46289,7 +46289,7 @@ msgstr "回転機関砲: 射撃モードなし、常にフルオート。"
 #: scripts/tsf_os.gd
 #, c-format
 msgid "EXTRA PYLONS:  %s"
-msgstr "追加パイロン: %s"
+msgstr "予備兵装担架: %s"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46299,7 +46299,7 @@ msgstr "前方固定、トリガー連動"
 #. interface
 #: scripts/tsf_os.gd
 msgid "NO PRESETS. MAKE THEM IN THE HANGAR'S OS TAB, OR SAVE AS <NAME>."
-msgstr "プリセットがありません。格納庫の OS タブで作成するか、SAVE AS <名前> で保存してください。"
+msgstr "プリセットなし。格納庫の OS タブで作るか、SAVE AS <NAME> で保存。"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46339,62 +46339,62 @@ msgstr "プリセットの上限は %d 個です。先に格納庫で1つ削除�
 #: scripts/tsf_os.gd
 #, c-format
 msgid "SAVED.  RUN %s"
-msgstr "保存完了。RUN %s"
+msgstr "保存完了。  RUN %s"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HELP PYLON:  THE PYLON GUNS AND AUTOFIRE"
-msgstr "HELP PYLON: パイロン兵装と自動射撃について"
+msgstr "HELP PYLON:  兵装担架の火砲と自動射撃"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE:  ITS NAME, ZOOM, HAND GUNS, WARNINGS, LIGHTS, HUD"
-msgstr "HELP MACHINE: 機体名、ズーム、手持ち火器、警告、ライト、HUDについて"
+msgstr "HELP MACHINE:  システム名、ズーム、腕部兵装、警告、照明、HUD"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "STATUS:  WHAT EVERYTHING IS SET TO"
-msgstr "STATUS: 現在の全設定を表示"
+msgstr "STATUS:  現在の全設定を表示"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "RUN <NAME>:  A PRESET.  PRESETS LISTS THEM"
-msgstr "RUN <名前>: プリセットを実行。PRESETS で一覧表示"
+msgstr "RUN <NAME>:  プリセットを実行。PRESETS で一覧表示"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "SAVE:  START EVERY SORTIE WITH THESE SETTINGS"
-msgstr "SAVE: この設定を以降の全出撃の初期設定にする"
+msgstr "SAVE:  全出撃をこの設定で開始"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "SAVE AS <NAME>:  KEEP THE PYLONS' AS A PRESET"
-msgstr "SAVE AS <名前>: パイロン設定をプリセットとして保存"
+msgstr "SAVE AS <NAME>:  兵装担架の設定をプリセットとして保存"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "EXT CAMERA ON / OFF:  THE OUTSIDE VIEW WHILE A SWORD IS OUT"
-msgstr "EXT CAMERA ON / OFF: 長刀抜刀時の外部カメラ表示"
+msgstr "EXT CAMERA ON / OFF:  近接戦闘長刀の展開中に外部視点へ切替"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "AIM ASSIST ON / OFF:  THE GUNS CONVERGE ON A BETA BESIDE THE RETICLE"
-msgstr "AIM ASSIST ON / OFF: 照準付近のBETAへ射線を収束させる"
+msgstr "AIM ASSIST ON / OFF:  照準付近の BETA へ弾道を収束"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "AIM ASSIST SLIGHT / MODERATE / GENEROUS:  HOW WIDE"
-msgstr "AIM ASSIST SLIGHT / MODERATE / GENEROUS: 照準アシストの範囲"
+msgstr "AIM ASSIST SLIGHT / MODERATE / GENEROUS:  エイムアシストの補正幅（狭い / 中 / 広い）"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "CLEAR:  CLEAR THE SCREEN"
-msgstr "CLEAR: 画面を消去"
+msgstr "CLEAR:  画面を消去"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "EXIT:  CLOSE THE INTERFACE"
-msgstr "EXIT: インターフェースを閉じる"
+msgstr "EXIT:  インターフェースを閉じる"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46414,7 +46414,7 @@ msgstr "HANDS FIREMODE BURST: 手持ち火器の射撃モード（AUTO / SEMI �
 #. interface
 #: scripts/tsf_os.gd
 msgid "HANDS 120MM / 36MM:  THE HAND GUNS' BARREL"
-msgstr "HANDS 120MM / 36MM: 手持ち火器の銃身を選択"
+msgstr "HANDS 120MM / 36MM:  腕部兵装の口径切替"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46429,17 +46429,17 @@ msgstr "WARN FUEL 40: 推進剤残量 40% で警告"
 #. interface
 #: scripts/tsf_os.gd
 msgid "START PYLONS OUT / STOWED / AUTO:  AS A SORTIE STARTS"
-msgstr "START PYLONS OUT / STOWED / AUTO: 出撃時のパイロン初期状態"
+msgstr "START PYLONS OUT / STOWED / AUTO: 出撃時の兵装担架初期状態"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "LIGHTS ON / OFF:  THE FLASHLIGHT"
-msgstr "ライト オン / オフ:  フラッシュライト"
+msgstr "LIGHTS ON / OFF:  フラッシュライトの点灯／消灯"
 
 #. interface
 #: scripts/tsf_os.gd
 msgid "LIGHTS AUTO ON / OFF:  ON BY ITSELF IN LOW LIGHT"
-msgstr "ライト自動 オン / オフ:  暗所で自動点灯"
+msgstr "LIGHTS AUTO ON / OFF:  暗所でフラッシュライトを自動点灯"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46459,7 +46459,7 @@ msgstr "  FIREMODE AUTO / SEMI / BURST"
 #. interface
 #: scripts/tsf_os.gd
 msgid "  FIREMODE FOLLOW:  AS THE HAND GUNS' SELECTOR"
-msgstr "  FIREMODE FOLLOW: 手持ち火器のセレクターに連動"
+msgstr "  FIREMODE FOLLOW:  腕部兵装のセレクターに追従"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -47108,7 +47108,7 @@ msgstr "AMWS-21 支援仕様"
 #. interface
 #: scripts/weapons.gd
 msgid "Two 36 mm rifles, two heavy 120 mm pintle autocannons firing armour-piercing slugs that punch through BETA: line them up. Few shells."
-msgstr "36mm突撃砲×2、BETAを貫通する徹甲弾を放つ重120mmピントル機関砲×2を装備。一直線に並べて撃ち抜け。弾数は少ない。"
+msgstr "36mm突撃銃×2、BETAを貫通する徹甲弾を放つ重120mm兵装担架機関砲×2を装備。一直線に並べて撃ち抜け。弾数は少ない。"
 
 #. interface
 #: scripts/weapons.gd
@@ -47118,22 +47118,22 @@ msgstr "36mm突撃砲"
 #. interface
 #: scripts/weapons.gd
 msgid "AC 120mm"
-msgstr "120mm機関砲"
+msgstr "120mm滑腔砲"
 
 #. interface
 #: scripts/weapons.gd
 msgid "Front line generalist: assault rifle and sword, medium pintles."
-msgstr "前線万能型：突撃砲と長刀、中口径ピントル砲を装備。"
+msgstr "前線万能型：突撃銃と長刀、中口径兵装担架搭載砲を装備。"
 
 #. interface
 #: scripts/weapons.gd
 msgid "PINTLE 20mm"
-msgstr "20mmピントル砲"
+msgstr "20mm兵装担架搭載砲"
 
 #. interface
 #: scripts/weapons.gd
 msgid "Ranged devastation: two MGs, heavy pintle autoguns. Eats ammo; no melee."
-msgstr "遠距離制圧型：36mm機関砲×2、重ピントル機関砲を装備。弾薬消費が激しく、近接武器なし。"
+msgstr "遠距離制圧型：機関銃×2、重兵装担架機関砲を装備。弾薬消費が激しく、近接武器なし。"
 
 #. interface
 #: scripts/weapons.gd
@@ -47149,7 +47149,7 @@ msgstr "57mm機関砲"
 #: scripts/weapons.gd
 #: scripts/xinba/research/Ammo.gd
 msgid "AC 120mm APFSDS"
-msgstr "120mm突撃砲 APFSDS"
+msgstr "120mm滑腔砲 APFSDS"
 
 #. interface
 #: scripts/weapons.gd
@@ -47174,7 +47174,7 @@ msgstr "IFF"
 #. interface
 #: scripts/weapons.gd
 msgid "PINTLES OUT OF ARC (NOE)"
-msgstr "ピントル射界外（超低空飛行）"
+msgstr "兵装担架 射界外"
 
 #. interface
 #: scripts/weapons.gd
@@ -47223,27 +47223,27 @@ msgstr "本ビルドはプレアルファ版です。"
 #. interface
 #: scripts/welcome_page.gd
 msgid "Expect bugs, missing pieces and big changes between versions."
-msgstr "不具合や未実装要素、バージョン間の大幅な変更が含まれる場合があります。"
+msgstr "開発途上のため、不具合や未実装要素、バージョン間の大幅な仕様変更がある。"
 
 #. interface
 #: scripts/welcome_page.gd
 msgid "Best way to playtest: the PLAYTESTING menu."
-msgstr "テストプレイには「PLAYTESTING」メニューの利用を推奨します。"
+msgstr "テストプレイは「PLAYTESTING」メニューからの開始を推奨。"
 
 #. interface
 #: scripts/welcome_page.gd
 msgid "It takes you straight into a mission. Use that, not CAMPAIGN or SORTIES, which open the isometric base."
-msgstr "直接ミッションへ出撃できます。クォータービューの基地画面を開く「CAMPAIGN」や「SORTIES」ではなく、こちらをご利用ください。"
+msgstr "基地パート（CAMPAIGN / SORTIES）を挟まず、直接ミッションへ出撃できる。"
 
 #. interface
 #: scripts/welcome_page.gd
 msgid "The game now runs on DirectX 12."
-msgstr "現在、本ゲームは DirectX 12 で動作します。"
+msgstr "現在の既定レンダラーは DirectX 12。"
 
 #. interface
 #: scripts/welcome_page.gd
 msgid "If it gives you trouble, switch to Vulkan in SETTINGS > GRAPHICS > RENDERER and restart."
-msgstr "問題が発生する場合は、「設定 > グラフィック > レンダラー」から Vulkan に切り替えて再起動してください。"
+msgstr "描画に問題が出る場合は、設定 > グラフィック > レンダラーで Vulkan に切り替えて再起動する。"
 
 #. interface
 #: scripts/welcome_page.gd
@@ -47253,7 +47253,7 @@ msgstr "お手柔らかに。"
 #. interface
 #: scripts/welcome_page.gd
 msgid "Fans are welcome to contribute and help improve things."
-msgstr "改善に向けたフィードバックやご協力も大歓迎です。"
+msgstr "改善へのフィードバックや協力を歓迎する。"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -47311,7 +47311,7 @@ msgstr "に復帰"
 #. interface
 #: scripts/wing_pairs.gd
 msgid "the flight lead in NOE (formation: the regroup)"
-msgstr "小隊長は超低空飛行中（陣形: 再編隊）"
+msgstr "小隊長は匍匐飛行中（陣形: 再編隊）"
 
 #. interface
 #: scripts/wing_pairs.gd
@@ -48368,7 +48368,7 @@ msgstr "W: 歩行     A / D: 平行移動     マウス: 旋回"
 #. mission
 #: data/missions/intro_exercise.json:story.beats.3.objective
 msgid "TAKE OFF - NOE - FORM ON KAGARI"
-msgstr "離陸 ― 超低空飛行(NOE) ― 篝に編隊合流"
+msgstr "離陸 ― 匍匐飛行(NOE) ― 篝に編隊合流"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.3.key
@@ -48378,7 +48378,7 @@ msgstr "離陸 ― 超低空飛行(NOE) ― 篝に編隊合流"
 #: data/missions/prologue_01.json:story.beats.13.keys.jump
 #: data/missions/story_01.json:story.beats.1.key
 msgid "CTRL: NOE FLIGHT"
-msgstr "CTRL: 超低空飛行(NOE)"
+msgstr "CTRL: 匍匐飛行(NOE)"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.4.objective
@@ -48470,7 +48470,7 @@ msgstr "マスターアーム ― 射撃準備完了"
 #: data/missions/intro_exercise.json:story.beats.10.key
 #: data/missions/prologue_01.json:story.beats.16.key
 msgid "1: ARM THE HAND GUNS"
-msgstr "1: 手持ち火器の安全装置を解除"
+msgstr "1: 腕部兵装の安全装置を解除"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.10.note
@@ -48509,7 +48509,7 @@ msgstr "紅に編隊合流"
 #. mission
 #: data/missions/intro_exercise.json:story.beats.12.key
 msgid "FOLLOW KURENAI - NOE"
-msgstr "紅に追従 ― 超低空飛行(NOE)"
+msgstr "紅に追従 ― 匍匐飛行(NOE)"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.13.objective
@@ -48908,7 +48908,7 @@ msgstr "チュートリアル - 基本操作"
 #. mission
 #: data/missions/prologue_01.json:description
 msgid "Hotaru Flight's first session in the real machines, flown as Cadet Yuma Kirishima, Hotaru-4. 1st Lt. Tachibana takes her seven rookies through the basics on the Kitayama airfield: look and walk, the steady walk and the skim, the controls card, jumps and jump mode, climbing and landing, the terrain assist, the dash and the pivot burn, a short NOE loop, then the range north of the runway: the safeties, the Type 87 machine guns and their two modes (the 36 mm and the 120 mm), a magazine change, the positions in passing and the cadets' kit, a word on melee and the zoom, on plywood BETA that Fujimura painted. About six to eight minutes. Nobody dies today."
-msgstr "蛍小隊の初の実機搭乗訓練。蛍4・霧島ユマ訓練生として出撃する。橘中尉の指導のもと、7人の新人とともに北山飛行場で基礎を学ぶ。視線移動と歩行、定速歩行と滑空移動、操作一覧、跳躍と跳躍モード、上昇と着地、地形追従アシスト、ダッシュとピボットバーン、短い超低空飛行（NOE）周回、そして滑走路北側の射撃場へ――安全装置、87式突撃砲の2種類の射撃モード（36mmおよび120mm）、弾倉交換、任務配置の概要と訓練生の装備、近接戦闘とズームの解説まで、藤村が塗装したベニヤ板製のBETA標的を相手に行う。所要時間約6〜8分。今日、死ぬ者はいない。"
+msgstr "蛍小隊の初の実機搭乗訓練。蛍4・霧島ユマ訓練生として出撃する。橘中尉の指導のもと、7人の新人とともに北山飛行場で基礎を学ぶ。視線移動と歩行、定速歩行と滑空移動、操作一覧、跳躍と跳躍モード、上昇と着地、地形追従アシスト、ダッシュとピボットバーン、短い匍匐飛行（NOE）周回、そして滑走路北側の射撃場へ――安全装置、87式突撃砲の2種類の射撃モード（36mmおよび120mm）、弾倉交換、任務配置の概要と訓練生の装備、近接戦闘とズームの解説まで、藤村が塗装したベニヤ板製のBETA標的を相手に行う。所要時間約6〜8分。今日、死ぬ者はいない。"
 
 #. mission
 #: data/missions/prologue_01.json:slides.0.title
@@ -48953,7 +48953,7 @@ msgstr "pb2"
 #. mission
 #: data/missions/prologue_01.json:briefing.1.title
 msgid "LEGS, JETS, NOE"
-msgstr "歩行・跳躍・超低空飛行（NOE）"
+msgstr "歩行・跳躍・匍匐飛行（NOE）"
 
 #. mission
 #: data/missions/prologue_01.json:briefing.1.params.1
@@ -49417,7 +49417,7 @@ msgid ""
 "1: ARM THE HAND GUNS (TYPE 87)\n"
 "(the HUD says SAFE / ARMED)"
 msgstr ""
-"1：携行火器（87式突撃砲）の安全装置解除\n"
+"1：腕部兵装（87式突撃砲）の安全装置解除\n"
 "（HUDに SAFE / ARMED が表示される）"
 
 #. mission
@@ -49638,12 +49638,12 @@ msgstr "fb2"
 #. mission
 #: data/missions/story_01.json:briefing.3.title
 msgid "LAUNCH - NOE UP THE RIVER"
-msgstr "発進 - 河川沿いに超低空飛行"
+msgstr "発進 - 河川沿いに匍匐飛行"
 
 #. mission
 #: data/missions/story_01.json:briefing.3.do.0.label
 msgid "NOE  50 m"
-msgstr "超低空  50 m"
+msgstr "匍匐  50 m"
 
 #. mission
 #: data/missions/story_01.json:briefing.3.do.1.text
@@ -50030,12 +50030,12 @@ msgstr "撤退 - ホタル1の命令により高度600 mへ上昇"
 #. mission
 #: data/missions/story_01.json:story.beats.8.cues.80.3
 msgid "SPACE: CLIMB (NOE)"
-msgstr "SPACE：上昇（超低空）"
+msgstr "SPACE：上昇（匍匐）"
 
 #. mission
 #: data/missions/story_01.json:story.beats.9.key
 msgid "SPACE: CLIMB (NOE) - FOLLOW HOTARU-1"
-msgstr "SPACE：上昇（超低空） - ホタル1に追従"
+msgstr "SPACE：上昇（匍匐） - ホタル1に追従"
 
 #. mission
 #: data/missions/story_01.json:story.beats.10.objective
@@ -50052,7 +50052,7 @@ msgstr "C：急降下  -  限界高度以下に潜り込め"
 #. mission
 #: data/missions/story_01.json:story.beats.10.cues.22.2
 msgid "HIT THE DECK - NOE"
-msgstr "低空へ突っ込め - 超低空飛行"
+msgstr "低空へ突っ込め - 匍匐飛行"
 
 #. mission
 #: data/missions/story_01.json:story.beats.10.cues.22.3
@@ -50298,7 +50298,7 @@ msgstr "上昇 - 尾根を越えろ"
 #. mission
 #: data/missions/story_alarm.json:story.beats.11.objective
 msgid "UNDER THE RIDGE - STAY ON THE DECK"
-msgstr "尾根の下へ - 超低空を維持せよ"
+msgstr "尾根の下へ - 匍匐を維持せよ"
 
 #. mission
 #: data/missions/story_alarm.json:story.beats.11.key
@@ -50360,7 +50360,7 @@ msgstr "シミュレーター - 任意"
 #. mission
 #: data/missions/training.json:description
 msgid "Optional, any time, alone or with the others in your lobby: the simulator, as your own pilot. (The story's tutorials are PROLOGUE I and II on the STORY board; this is the refresher.) Captain Kurenai on the radio. Start on your feet and learn the machine one step at a time: look, walk, jump, hover, boost, then NOE flight and terrain-follow, the laser ceiling, and finally live fire on the range with your two AC Type 87s: plain painted training dummies, standing still. Nothing here can kill you for real. Next: ADVANCED MANOEUVRES, then COMBAT SURVIVAL, then CLOSE COMBAT."
-msgstr "いつでも、単独でもロビーの仲間とでも挑戦できる任意訓練。自身の衛士としてシミュレーターに挑む。（ストーリー上のチュートリアルは「ストーリー」の序章一・序章二にあり、こちらは復習用。）無線で紅大尉が指導する。歩行状態から始め、機体の操縦を段階的に学ぶ：視線操作、歩行、跳躍、ホバー、ブースト、さらにNOE飛行と地形追従、レーザー限界高度、そして最後に射撃場で両手の87式突撃砲による実弾射撃を行う。標的は塗装された静止訓練ダミーだ。ここでは実際に命を落とすことはない。次の課程：高等機動訓練、戦闘生存訓練、近接格闘訓練。"
+msgstr "いつでも、単独でもロビーの仲間とでも挑戦できる任意訓練。自身の衛士としてシミュレーターに挑む。（ストーリー上のチュートリアルは「ストーリー」の序章一・序章二にあり、こちらは復習用。）無線で紅大尉が指導する。歩行状態から始め、機体の操縦を段階的に学ぶ：視線操作、歩行、跳躍、ホバー、ブースト、さらにNOE飛行と地形追従、光線高度制限、そして最後に射撃場で両手の87式突撃砲による実弾射撃を行う。標的は塗装された静止訓練ダミーだ。ここでは実際に命を落とすことはない。次の課程：高等機動訓練、戦闘生存訓練、近接格闘訓練。"
 
 #. mission
 #: data/missions/training.json:steps.5
@@ -50477,7 +50477,7 @@ msgstr "シミュレーター：損耗なし。機体を失うと現在の段階
 #. mission
 #: data/missions/training.json:params.1.1
 msgid "Walk  >  jump  >  hover  >  boost  >  NOE  >  terrain-follow  >  laser ceiling  >  gunnery"
-msgstr "歩行  >  跳躍  >  ホバー  >  ブースト  >  NOE  >  地形追従  >  レーザー限界高度  >  射撃"
+msgstr "歩行  >  跳躍  >  ホバー  >  ブースト  >  NOE  >  地形追従  >  光線高度制限  >  射撃"
 
 #. mission
 #: data/missions/training.json:params.2.1
@@ -50610,12 +50610,12 @@ msgstr "左クリック長押し"
 #. mission
 #: data/missions/training_cqb.json:params.1.1
 msgid "Loadouts  >  holster  >  draw  >  cuts  >  parry  >  throw-off spin  >  NOE blade  >  the Type-92 shield"
-msgstr "兵装  >  収納  >  抜刀  >  斬撃  >  パリィ  >  振り落としスピン  >  NOE斬撃  >  92式装甲盾"
+msgstr "兵装  >  収納  >  抜刀  >  斬撃  >  パリィ  >  振り落としスピン  >  NOE斬撃  >  92式多目的追加装甲"
 
 #. mission
 #: data/missions/training_cqb.json:params.2.1
 msgid "AC Type 87 x2, 87-P left pylon, Type-79 right pylon; then STORM VANGUARD (Type-92 shield, left arm)"
-msgstr "87式突撃砲×2、左兵装担架に87-P、右兵装担架に79式長刀。後半はストーム・バンガード（左腕に92式装甲盾）"
+msgstr "87式突撃砲×2、左兵装担架に87-P、右兵装担架に79式近接戦闘長刀。後半はストーム・バンガード（左腕に92式多目的追加装甲）"
 
 #. mission
 #. Japanese in the game: 戦術機高等機動訓練
@@ -50751,13 +50751,13 @@ msgstr "戦闘生存訓練（紅シミュレーター）"
 #. mission
 #: data/missions/training_survival.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai on staying alive: the Type 87's 36 mm, the G switch to its 120 mm barrel, chaff and the laser ceiling, a low run on the deck, the radio wheel and formation lock, flying home on a crippled leg, and ejecting. Every target is a static training dummy."
-msgstr "いつでも、単独でもロビーの仲間とでも挑戦できる任意訓練。紅大尉による生残術の指導：87式突撃砲の36mm機関砲と、Gキーによる120mm滑腔砲への切り替え、チャフとレーザー限界高度、超低空飛行、無線ホイールと編隊ロック、脚部損傷状態での帰還飛行、そして緊急脱出。標的はすべて静止訓練ダミーだ。"
+msgstr "いつでも、単独でもロビーの仲間とでも挑戦できる任意訓練。紅大尉による生残術の指導：87式突撃砲の36mm機関砲と、Gキーによる120mm滑腔砲への切り替え、チャフと光線高度制限、匍匐飛行、無線ホイールと編隊ロック、脚部損傷状態での帰還飛行、そして緊急脱出。標的はすべて静止訓練ダミーだ。"
 
 #. mission
 #: data/missions/training_survival.json:steps.3
 #: data/missions/training_survival.json:briefing.1.slide.cards.3.name
 msgid "LOW RUN"
-msgstr "超低空飛行"
+msgstr "匍匐飛行"
 
 #. mission
 #: data/missions/training_survival.json:steps.5
@@ -50788,7 +50788,7 @@ msgstr "標的に合わせた銃身の使い分け"
 #. mission
 #: data/missions/training_survival.json:briefing.0.slide.points.1
 msgid "Staying under the laser ceiling"
-msgstr "レーザー限界高度以下に留まる"
+msgstr "光線高度制限以下に留まる"
 
 #. mission
 #: data/missions/training_survival.json:briefing.0.slide.points.2
@@ -50808,7 +50808,7 @@ msgstr "tr_sv2"
 #. mission
 #: data/missions/training_survival.json:params.1.1
 msgid "36 mm  >  120 mm  >  chaff  >  low run  >  radio wheel  >  crippled leg  >  eject"
-msgstr "36mm  >  120mm  >  チャフ  >  超低空飛行  >  無線ホイール  >  脚部損傷  >  緊急脱出"
+msgstr "36mm  >  120mm  >  チャフ  >  匍匐飛行  >  無線ホイール  >  脚部損傷  >  緊急脱出"
 
 #. mission
 #: data/missions/training_survival.json:params.2.1
@@ -51037,7 +51037,7 @@ msgstr ""
 #. mission
 #: data/missions/tutorial_02.json:story.beats.5.objective
 msgid "TAKE OFF - NOE - FORM ON HOTARU-1"
-msgstr "離陸 - 超低空飛行（NOE） - ホタル-1に編隊合流"
+msgstr "離陸 - 匍匐飛行（NOE） - ホタル-1に編隊合流"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.5.keys.walk
@@ -51147,7 +51147,7 @@ msgstr "ペイント対抗戦 - 先取点勝負"
 #. mission
 #: data/missions/tutorial_02.json:story.beats.11.note
 msgid "Hand guns only"
-msgstr "手持ち銃火器のみ"
+msgstr "腕部兵装のみ"
 
 #. mission
 #: data/missions/tutorial_02.json:story.beats.11.keys.any
@@ -51974,7 +51974,7 @@ msgstr "撤退 - 艦へ戻れ"
 #: data/sorties/refugee/rtb_home.json:beats.3.key
 #: data/sorties/refugee/rtb_home.json:beats.4.key
 msgid "FOLLOW TAKA-1 - NOE, HOME"
-msgstr "タカ-1に追従 - 超低空で帰投"
+msgstr "タカ-1に追従 - 匍匐で帰投"
 
 #. mission
 #: data/sorties/hive_landing/sortie.json:stages.0.name
@@ -52422,7 +52422,7 @@ msgstr "西側塹壕 - 内部に留まれ"
 #. mission
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.1.key
 msgid "FOLLOW TAKA-1 - NOE - DON'T CLIMB"
-msgstr "タカ-1に追従 - 超低空維持、上昇するな"
+msgstr "タカ-1に追従 - 匍匐維持、上昇するな"
 
 #. mission
 #: data/sorties/hive_landing_horde/heavy_trench.json:beats.1.plan_label
@@ -53422,7 +53422,7 @@ msgstr "防衛線へ後退せよ"
 #: data/sorties/laserjagd_v2/exit_hold.json:beats.0.key
 #: data/sorties/laserjagd_v2/exit_late.json:beats.0.key
 msgid "FOLLOW TAKA-1 - NOE"
-msgstr "TAKA-1に追従 - 超低空（NOE）"
+msgstr "TAKA-1に追従 - 匍匐（NOE）"
 
 #. mission
 #: data/sorties/laserjagd/exit_hold.json:beats.1.objective
@@ -54030,7 +54030,7 @@ msgstr "前進 - {route_west}"
 #: data/sorties/laserjagd/rtb_home.json:beats.2.key
 #: data/sorties/laserjagd_v2/rtb_home.json:beats.2.key
 msgid "FOLLOW TAKA-1 - NOE, HOME - BACKSPACE: SKIP TO THE DEBRIEF"
-msgstr "TAKA-1に追従 - 超低空（NOE）で帰投 - Backspace：戦果報告へスキップ"
+msgstr "TAKA-1に追従 - 匍匐（NOE）で帰投 - Backspace：戦果報告へスキップ"
 
 #. mission
 #: data/sorties/laserjagd/sortie.json:stages.3.name
@@ -54117,7 +54117,7 @@ msgstr "予備群：光線級16体"
 #: data/sorties/laserjagd_horde/sortie.json:mission.params.0.1
 #: data/sorties/line_cull/sortie.json:mission.params.0.1
 msgid "Taka Flight: four TSF, NOE all the way in"
-msgstr "タカ小隊：戦術機4機、全行程超低空進入（NOE）"
+msgstr "タカ小隊：戦術機4機、全行程匍匐進入（NOE）"
 
 #. mission
 #: data/sorties/laserjagd/sortie.json:mission.params.1.1
@@ -54220,7 +54220,7 @@ msgstr "展開 - {farp_name}"
 #: data/sorties/laserjagd_v2/start_farp.json:briefing.0.do.1.label
 #: data/sorties/line_cull/sortie.json:pack_briefing.start_farp.0.do.1.label
 msgid "NOE  ~3 KM"
-msgstr "超低空  約3km"
+msgstr "匍匐  約3km"
 
 #. mission
 #: data/sorties/laserjagd/start_farp.json:beats.0.objective
@@ -54271,7 +54271,7 @@ msgstr "展開 - 飛行場より発進"
 #: data/sorties/line_cull/sortie.json:pack_briefing.start_pad.0.do.0.label
 #: data/sorties/refugee/start_pad.json:briefing.0.do.0.label
 msgid "NOE - LONG TRANSIT"
-msgstr "超低空 - 長距離移動"
+msgstr "匍匐 - 長距離移動"
 
 #. mission
 #: data/sorties/laserjagd/start_post.json:name
@@ -54321,7 +54321,7 @@ msgstr "稜線離脱 - 低空維持"
 #. mission
 #: data/sorties/laserjagd/start_post.json:beats.1.key
 msgid "CTRL: NOE FLIGHT - DOWN THE SLOPE"
-msgstr "管制：超低空飛行 - 斜面を降下せよ"
+msgstr "管制：匍匐飛行 - 斜面を降下せよ"
 
 #. mission
 #: data/sorties/laserjagd/start_post.json:beats.2.key
@@ -54376,7 +54376,7 @@ msgstr "進撃 - 光線級のもとへ"
 #: data/sorties/laserjagd_v2/push_contested.json:beats.0.key
 #: data/sorties/line_cull/push_contested.json:beats.0.key
 msgid "FOLLOW TAKA-1 - NOE, PUNCH THROUGH, MINIMUM ENGAGEMENT"
-msgstr "タカ1に追従 - 超低空で突破、交戦は最小限に"
+msgstr "タカ1に追従 - 匍匐で突破、交戦は最小限に"
 
 #. mission
 #: data/sorties/laserjagd_horde/sortie.json:allies_extra.0.name
@@ -54579,7 +54579,7 @@ msgstr "発進・移動 - 飛行場より"
 #. mission
 #: data/sorties/laserjagd_horde/sortie.json:pack_briefing.start_pad.0.do.1.label
 msgid "NOE - 13 KM"
-msgstr "超低空 - 13km"
+msgstr "匍匐 - 13km"
 
 #. mission
 #: data/sorties/laserjagd_horde/sortie.json:pack_briefing.start_farp.0.line
@@ -55965,7 +55965,7 @@ msgstr "殺到"
 #. mission
 #: data/sorties/seawall/sortie.json:mission.params.2.1
 msgid "Rig trucks on the wall road behind the wall's east stretch: magazines, pintle rounds and propellant while the stock lasts. It won't last"
-msgstr "防潮堤東側区画の後方道路に補給トラックが待機中。弾倉、銃架弾、推進剤を在庫の限り補給可能――だが長くは持たない"
+msgstr "防潮堤東側区画の後方道路に補給トラックが待機中。弾倉、兵装担架弾、推進剤を在庫の限り補給可能――だが長くは持たない"
 
 #. mission
 #: data/sorties/seawall/sortie.json:mission.allies.0.name
@@ -56114,7 +56114,7 @@ msgstr "防潮壁へ"
 #: data/sorties/seawall/start_farp.json:beats.1.key
 #: data/sorties/seawall/start_hangar.json:beats.2.key
 msgid "FOLLOW TAKA-1 - NOE, FULL BOOST"
-msgstr "TAKA-1に追従 - 超低空・フルブースト"
+msgstr "TAKA-1に追従 - 匍匐・フルブースト"
 
 #. mission
 #. Japanese in the game: 出撃：東山の発進格納庫
@@ -56283,7 +56283,7 @@ msgstr "先導せよ"
 #. mission
 #: scripts/story_core.gd
 msgid "SPACE: CLIMB (NOE) - YOU LEAD"
-msgstr "SPACE：上昇（超低空） - 先導せよ"
+msgstr "SPACE：上昇（匍匐） - 先導せよ"
 
 #. mission
 #: scripts/story_core.gd
@@ -56308,7 +56308,7 @@ msgstr "先導せよ - BACKSPACE：戦果報告へスキップ"
 #. mission
 #: scripts/story_core.gd
 msgid "YOU LEAD - NOE, HOME"
-msgstr "先導せよ - 超低空で帰投"
+msgstr "先導せよ - 匍匐で帰投"
 
 #. mission
 #: scripts/story_core.gd
@@ -56323,7 +56323,7 @@ msgstr "先導せよ - 機体格納ベイに立て"
 #. mission
 #: scripts/story_core.gd
 msgid "YOU LEAD - NOE - DON'T CLIMB"
-msgstr "先導せよ - 超低空 - 上昇するな"
+msgstr "先導せよ - 匍匐 - 上昇するな"
 
 #. mission
 #: scripts/story_core.gd
@@ -56383,7 +56383,7 @@ msgstr "爆撃機遅延 - 先導せよ"
 #. mission
 #: scripts/story_core.gd
 msgid "YOU LEAD - NOE"
-msgstr "先導せよ - 超低空"
+msgstr "先導せよ - 匍匐"
 
 #. mission
 #: scripts/story_core.gd
@@ -56438,7 +56438,7 @@ msgstr "先導せよ - 高度30mで上空を通過、交戦は最小限に"
 #. mission
 #: scripts/story_core.gd
 msgid "YOU LEAD - NOE, HOME - BACKSPACE: SKIP TO THE DEBRIEF"
-msgstr "先導せよ - 超低空で帰投 - BACKSPACE：戦果報告へスキップ"
+msgstr "先導せよ - 匍匐で帰投 - BACKSPACE：戦果報告へスキップ"
 
 #. mission
 #: scripts/story_core.gd
@@ -56448,7 +56448,7 @@ msgstr "先導せよ - 稜線の下を進め"
 #. mission
 #: scripts/story_core.gd
 msgid "YOU LEAD - NOE, PUNCH THROUGH, MINIMUM ENGAGEMENT"
-msgstr "先導せよ - 超低空で突破、交戦は最小限に"
+msgstr "先導せよ - 匍匐で突破、交戦は最小限に"
 
 #. mission
 #: scripts/story_core.gd
@@ -56473,7 +56473,7 @@ msgstr "先導せよ - 高速道路を進め"
 #. mission
 #: scripts/story_core.gd
 msgid "YOU LEAD - NOE, FULL BOOST"
-msgstr "先導せよ - 超低空・フルブースト"
+msgstr "先導せよ - 匍匐・フルブースト"
 
 #. mission
 #: scripts/story_core.gd
@@ -73356,7 +73356,7 @@ msgstr "ヘビー・スイーパーは、兵装担架に57ミリ機関砲を積�
 #. Japanese in the game: ストーム・バンガードは前衛用。左腕に九二式の盾、右手に銃、肩に剣。今日は剣から始めて、最後に盾を付け替えるわ。
 #: data/radio_lines_sim.json:lines.ku_cq_loadouts3.en
 msgid "STORM VANGUARD is for the one up front: the Type-92 shield on the left arm, a gun in the right, a sword on the pylon. We'll start with the sword today and bolt the shield on at the end."
-msgstr "ストーム・バンガードは前衛用。左腕に92式装甲盾、右手に銃、兵装担架に長刀を積むわ。今日は長刀から始めて、最後に盾を装着するわよ。"
+msgstr "ストーム・バンガードは前衛用。左腕に92式多目的追加装甲、右手に銃、兵装担架に剣を積むわ。今日は剣から始めて、最後に盾を装着するわよ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 剣を抜くには両手が空いてないとダメ。Hを押しながら左右クリックで、両方の銃を腰に収めて。
@@ -73368,7 +73368,7 @@ msgstr "長刀を抜くには両手が空いてないとダメ。Hを押しな�
 #. Japanese in the game: 五番キー。右肩の懸架腕が、七九式長刀を手に渡してくれるわ。
 #: data/radio_lines_sim.json:lines.ku_cq_draw.en
 msgid "Now press five. The right pylon arm hands you the Type-79."
-msgstr "5番キーを押して。右の兵装担架アームが、79式長刀を手に渡してくれるわ。"
+msgstr "5番キーを押して。右の兵装担架アームが、79式近接戦闘長刀を手に渡してくれるわ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 左クリックを少し押さえて、斬りたい方向にマウスを引いて、離す。それで斬れるわ。すぐ離すと構えに戻るだけよ。
@@ -73416,7 +73416,7 @@ msgstr "5番で長刀を兵装担架に戻して。それからHと左右クリ�
 #. Japanese in the game: 装備を替えるわ。ストーム・バンガード、九二式の盾を左腕に。
 #: data/radio_lines_sim.json:lines.ku_cq_shield.en
 msgid "I'm changing your fit. STORM VANGUARD: the Type-92 shield on your left arm."
-msgstr "装備を替えるわ。ストーム・バンガード、左腕に92式装甲盾よ。"
+msgstr "装備を替えるわ。ストーム・バンガード、左腕に92式多目的追加装甲よ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 左クリックを押し続けて、盾を構える。防げるのは正面だけ。打撃が当たる直前に構えれば、完全に防げるわ。動きを覚えるのよ。三回構えなさい。
@@ -80596,7 +80596,7 @@ msgstr "ノックの音。つきかげが戸口にもたれかかっている。
 #. Japanese in the game: 一三五〇。授業まで十分。屋代中尉は遅刻を自分への侮辱だと思うタイプよ。私服の作業着に着替えて。講義にハードスーツで来る人はいないから。
 #: data/intro/tour_room_end.json:lines.1.en
 msgid "Thirteen fifty. Class is in ten minutes and Yashiro takes it personally if you're late. Put the casual kit on; nobody wears a hardsuit to a lecture."
-msgstr "一三五〇。授業まで十分。八代中尉は遅刻を自分への侮辱だと思うタイプよ。私服の作業着に着替えて。講義にハードスーツで来る人はいないから。"
+msgstr "一三五〇。授業まで十分。八代中尉は遅刻を自分への侮辱だと思うタイプよ。私服の作業着に着替えて。講義に強化装備で来る人はいないから。"
 
 #. intro. Speaker: tsukikage
 #. Japanese in the game: それと。はやぶさは言わないだろうから、私が言う。あなたが来てくれてよかった。八人なら二個小隊になる。七人って、半端な数だったの。
@@ -81819,7 +81819,7 @@ msgstr "[shy] 昨夜またアーカイブを読んじゃったんだ。戦車級
 #. The [word] at the start picks the face: leave it in English.
 #: data/pilot_moods.json:lines.generic.nervous.1
 msgid "[surprised] Is it true the laser ceiling drops when they move up? How fast? Like, exactly?"
-msgstr "[surprised] 奴らが前進すると対レーザー制限高度が下がるって本当？どのくらいの速さで？具体的に言うと？"
+msgstr "[surprised] 奴らが前進すると対光線高度制限が下がるって本当？どのくらいの速さで？具体的に言うと？"
 
 #. chat
 #. The [word] at the start picks the face: leave it in English.
@@ -82095,7 +82095,7 @@ msgstr "[neutral] 平気、平気だから。ちょっと時間が必要なだ�
 #. The [word] at the start picks the face: leave it in English.
 #: data/pilot_moods.json:lines.mood.shaken.4
 msgid "[serious] Next time I'm flying lower. Lower than low."
-msgstr "[serious] 次はもっと低く飛ぶ。超低空の、そのさらに下だ。"
+msgstr "[serious] 次はもっと低く飛ぶ。匍匐の、そのさらに下だ。"
 
 #. chat
 #. The [word] at the start picks the face: leave it in English.
@@ -84376,7 +84376,7 @@ msgstr "訓練・情報担当士官"
 #. character
 #: data/characters.json:characters.yashiro.sheet.bio
 msgid "The base's training and intelligence officer, a former TSF pilot who hasn't flown since she came home as the last of her company. She teaches BETA behaviour, laser avoidance and NOE flying in the classrooms, knows every student by name, and keeps the kettle on for anyone who needs to talk."
-msgstr "基地の訓練・情報担当士官。元戦術機衛士であり、中隊でただ一人生き残って帰還して以来、機体には乗っていない。教室でBETAの行動特性や対レーザー機動、超低空飛行（NOE）を教えており、訓練生全員の名前を覚えている。話したい者がいればいつでも迎えられるよう、いつもやかんに湯を沸かしている。"
+msgstr "基地の訓練・情報担当士官。元戦術機衛士であり、中隊でただ一人生き残って帰還して以来、機体には乗っていない。教室でBETAの行動特性や対レーザー機動、匍匐飛行（NOE）を教えており、訓練生全員の名前を覚えている。話したい者がいればいつでも迎えられるよう、いつもやかんに湯を沸かしている。"
 
 #. character
 #: data/characters.json:characters.yashiro.sheet.stats.SERVICE
@@ -90820,7 +90820,7 @@ msgstr "{lead}：{fl}小隊、{crew}機発進完了。私に続け。"
 #. character
 #: data/two_flight_wing.json:log.transit.0
 msgid "{lead}: {fl} Flight, on course for {zone}. Nap-of-the-earth from here."
-msgstr "{lead}：{fl}小隊、{zone}へ向かう。ここからは超低空飛行だ。"
+msgstr "{lead}：{fl}小隊、{zone}へ向かう。ここからは匍匐飛行だ。"
 
 #. character
 #: data/two_flight_wing.json:log.transit.1
@@ -91197,7 +91197,7 @@ msgstr "アクティブ制御実証機"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Heavy NOE fighter"
-msgstr "重量級超低空戦術機"
+msgstr "重量級匍匐戦術機"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -93606,7 +93606,7 @@ msgstr "長刀外観    ·    すべて無料"
 #. TSF research
 #: scripts/xinba/research/Board.gd
 msgid "Equip the Type 79 in the hangar to use this skin on both hands and racks across all TSFs."
-msgstr "格納庫で79式長刀を装備すると、全機体の手持ち・兵装担架に選択した外観が適用されます。"
+msgstr "格納庫で79式近接戦闘長刀を装備すると、全機体の手持ち・兵装担架に選択した外観が適用されます。"
 
 #. TSF research
 #: scripts/xinba/research/Board.gd
@@ -94194,7 +94194,7 @@ msgstr "第1.5世代改修"
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.g15.desc_en
 msgid "NOE boost acceleration +10%, ground and NOE turn +10%, frontal resistance +2 pts, boost heat −5%."
-msgstr "超低空ブースト加速+10%、地上・超低空旋回+10%、正面装甲軽減+2pt、ブースト発熱−5%。"
+msgstr "匍匐ブースト加速+10%、地上・匍匐旋回+10%、正面装甲軽減+2pt、ブースト発熱−5%。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.g25.en
@@ -94204,7 +94204,7 @@ msgstr "第2.5世代改修"
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.g25.desc_en
 msgid "NOE cruise and boost speed +3%, acceleration +6%, ground and NOE turn +5%, frontal resistance +2 pts, safe landing speed +8%."
-msgstr "超低空巡航・ブースト速度+3%、加速度+6%、地上・超低空旋回+5%、正面装甲軽減+2pt、安全着陸速度+8%。"
+msgstr "匍匐巡航・ブースト速度+3%、加速度+6%、地上・匍匐旋回+5%、正面装甲軽減+2pt、安全着陸速度+8%。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.all.en
@@ -94214,7 +94214,7 @@ msgstr "全方向推力偏向"
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.all.desc_en
 msgid "Acceleration +10%, lateral maneuvering and NOE turn +15%, fuel burn −2%, vertical acceleration +8%. Top speed unchanged."
-msgstr "加速度+10%、横移動・超低空旋回+15%、燃費−2%、垂直加速+8%。最高速度は不変。"
+msgstr "加速度+10%、横移動・匍匐旋回+15%、燃費−2%、垂直加速+8%。最高速度は不変。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.local.en
@@ -94224,7 +94224,7 @@ msgstr "局地戦特化機"
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.local.desc_en
 msgid "Fuel capacity +15%, ground turn +10%, flight speed +5%, NOE turn +2%, frontal resistance +10 pts, safe landing speed +10%, melee damage +15%."
-msgstr "燃料容量+15%、地上旋回+10%、飛行速度+5%、超低空旋回+2%、正面装甲軽減+10pt、安全着陸速度+10%、近接攻撃+15%。"
+msgstr "燃料容量+15%、地上旋回+10%、飛行速度+5%、匍匐旋回+2%、正面装甲軽減+10pt、安全着陸速度+10%、近接攻撃+15%。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.naval.en
@@ -94254,7 +94254,7 @@ msgstr "重量機"
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.heavy.desc_en
 msgid "Top speed and hull HP +20%, ground and NOE turn −5%, burn +10%, fuel capacity +30%, leg HP +25%, frontal resistance +3 pts. Heavy load penalty −2 pts."
-msgstr "最高速度・機体耐久+20%、地上・超低空旋回−5%、燃費+10%、燃料容量+30%、脚部耐久+25%、正面装甲軽減+3pt。重装備ペナルティ−2pt。"
+msgstr "最高速度・機体耐久+20%、地上・匍匐旋回−5%、燃費+10%、燃料容量+30%、脚部耐久+25%、正面装甲軽減+3pt。重装備ペナルティ−2pt。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.advanced_fcs.en
@@ -94294,7 +94294,7 @@ msgstr "ACTV 背面ブースター"
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.burst.desc_en
 msgid "Acceleration +20%, top speed +2%, NOE turn +15%. Back mounts unavailable."
-msgstr "加速度+20%、最高速度+2%、超低空旋回+15%。背面マウント使用不可。"
+msgstr "加速度+20%、最高速度+2%、匍匐旋回+15%。背面マウント使用不可。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.cocoon.desc_en
@@ -94304,7 +94304,7 @@ msgstr "Su-47E / Su-37UB それぞれ個別に解放。個人撃破100→200→�
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.tsa.desc_en
 msgid "Acceleration and top speed −5%, NOE turn −2%, fuel burn +5%. Heavy load penalty −3 pts."
-msgstr "加速度・最高速度−5%、超低空旋回−2%、燃費+5%。重装備ペナルティ−3pt。"
+msgstr "加速度・最高速度−5%、匍匐旋回−2%、燃費+5%。重装備ペナルティ−3pt。"
 
 #. TSF research
 #: xinba/NDIV_Research/fleet.json:balance.traits.contact.desc_en
@@ -95326,7 +95326,7 @@ msgstr "74式、77式、標準の79式、BWS、96式、BWS-3、R-60、Forcate、
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
 msgid "All nine skins are free, with no research required. Equip a Type 79 in the hangar. The skin applies to either hand and the racks. Reach, damage, hit detection and attack speed stay the same."
-msgstr "9 種すべて無料で開発不要です。格納庫で 79式長刀を装備すると、左右の手および兵装担架すべてに選択した外観が反映されます。リーチ・威力・命中判定・攻撃速度は変化しません。"
+msgstr "9 種すべて無料で開発不要です。格納庫で 79式近接戦闘長刀を装備すると、左右の手および兵装担架すべてに選択した外観が反映されます。リーチ・威力・命中判定・攻撃速度は変化しません。"
 
 #. TSF research guide
 #: xinba/NDIV_Research/NOTICE_EN.txt
@@ -96418,7 +96418,7 @@ msgstr "ノーイーガル"
 #. card game
 #: data/beta_bash.json:cards.5.attacks.0.0
 msgid "Nap of the Earth"
-msgstr "超低空飛行"
+msgstr "匍匐飛行"
 
 #. card game
 #: data/beta_bash.json:cards.5.attacks.0.2
@@ -97948,7 +97948,7 @@ msgstr "ガン・スイーパー"
 #. loadout
 #: data/loadouts.json:gun_sweeper.guns
 msgid "AC Type 87 x2 (hands)  +  AC Type 87-P x2 (pylons)"
-msgstr "87式突撃砲 ×2（両手）  +  87式突撃砲-P ×2（兵装担架）"
+msgstr "87式突撃砲 ×2（両手）  +  87式突撃砲-担架 ×2（兵装担架）"
 
 #. loadout
 #: data/loadouts.json:gun_sweeper.about
@@ -97980,7 +97980,7 @@ msgstr "ストーム・バンガード"
 #. loadout
 #: data/loadouts.json:storm_vanguard.guns
 msgid "Type-92 shield (left arm)  +  AC Type 87 (right hand)  +  AC Type 87-P (left pylon)  +  Type-79 sword (right pylon)"
-msgstr "92式多目的追加装甲（左腕）  +  87式突撃砲（右手）  +  87式突撃砲-P（左兵装担架）  +  79式近接戦闘長刀（右兵装担架）"
+msgstr "92式多目的追加装甲（左腕）  +  87式突撃砲（右手）  +  87式突撃砲-担架（左兵装担架）  +  79式近接戦闘長刀（右兵装担架）"
 
 #. loadout
 #: data/loadouts.json:storm_vanguard.about
@@ -98034,7 +98034,7 @@ msgstr "指揮官機"
 #. loadout
 #: data/loadouts.json:kurenai_blade.guns
 msgid "AC Type 87 x2 (hands)  +  AC Type 87-P (left pylon)  +  Type-79 sword (right pylon)"
-msgstr "87式突撃砲 ×2（両手）  +  87式突撃砲-P（左兵装担架）  +  79式近接戦闘長刀（右兵装担架）"
+msgstr "87式突撃砲 ×2（両手）  +  87式突撃砲-担架（左兵装担架）  +  79式近接戦闘長刀（右兵装担架）"
 
 #. loadout
 #. Japanese in the game: 訓練：盾と銃
@@ -98063,7 +98063,7 @@ msgstr "僚機：盾と銃"
 #. loadout
 #: data/loadouts.json:wing_shield.guns
 msgid "Type-92 shield (left arm)  +  AC Type 87 (right hand)  +  AC Type 87-P x2 (pylons)"
-msgstr "92式多目的追加装甲（左腕）  +  87式突撃砲（右手）  +  87式突撃砲-P ×2（兵装担架）"
+msgstr "92式多目的追加装甲（左腕）  +  87式突撃砲（右手）  +  87式突撃砲-担架 ×2（兵装担架）"
 
 #. loadout
 #. Japanese in the game: 僚機：長刀と銃
@@ -98074,7 +98074,7 @@ msgstr "僚機：長刀と銃"
 #. loadout
 #: data/loadouts.json:wing_sword.guns
 msgid "Type-79 sword (right hand)  +  AC Type 87 (left hand)  +  AC Type 87-P x2 (pylons)"
-msgstr "79式近接戦闘長刀（右手）  +  87式突撃砲（左手）  +  87式突撃砲-P ×2（兵装担架）"
+msgstr "79式近接戦闘長刀（右手）  +  87式突撃砲（左手）  +  87式突撃砲-担架 ×2（兵装担架）"
 
 #. loadout
 #. Japanese in the game: 傭兵エース
@@ -98085,12 +98085,12 @@ msgstr "傭兵エース"
 #. loadout
 #: data/loadouts.json:merc_ace.guns
 msgid "Type-79 sword (right hand)  +  AC Type 87 (left hand)  +  57 mm autocannon x2 (pylons)"
-msgstr "79式長刀（右手） ＋ 87式突撃砲（左手） ＋ 57mm機関砲×2（兵装担架）"
+msgstr "79式近接戦闘長刀（右手） ＋ 87式突撃砲（左手） ＋ 57mm機関砲×2（兵装担架）"
 
 #. loadout
 #: data/loadouts.json:merc_ace.about
 msgid "A hired ace's fit (list item 39, PilotGen.MERC_LOADOUT: Main._slot_loadout): the Type-79 in the right hand from the launch, a Type 87 in the left, a 57 mm autocannon on each pylon for the big ones. Not in the hangar's order."
-msgstr "雇われのエース衛士の装備構成（リスト項目39、PilotGen.MERC_LOADOUT: Main._slot_loadout）：出撃時から右手に79式長刀、左手に87式突撃砲を携行し、大型個体に備えて両側の兵装担架に57mm機関砲を1門ずつ搭載する。格納庫の規定編成にはない組み合わせ。"
+msgstr "雇われのエース衛士の装備構成（リスト項目39、PilotGen.MERC_LOADOUT: Main._slot_loadout）：出撃時から右手に79式近接戦闘長刀、左手に87式突撃砲を携行し、大型個体に備えて両側の兵装担架に57mm機関砲を1門ずつ搭載する。格納庫の規定編成にはない組み合わせ。"
 
 #. archive
 #: data/lore.json:categories.0.pages.0.title
@@ -98186,7 +98186,7 @@ msgid ""
 msgstr ""
 "空は光線級のものだ。奴らは数十キロ先から空中のあらゆる目標を視認し、わずかな充填時間の後に焼き落とす。ただし、同胞を撃ち抜いて射撃することは決してない。\n"
 "\n"
-"ゆえに高空を飛ぶ者はいない。地球上のすべての航空戦力は超低空飛行（NOE）を習得した――地形が許す限り低く、丘陵の陰や谷間を縫い、視界（射線）の下を這うように飛ぶのだ。光線級の群れに近づくほど高度を下げなければならず、肉薄した極限では地面そのものしか安全な高度は残らない。"
+"ゆえに高空を飛ぶ者はいない。地球上のすべての航空戦力は匍匐飛行（NOE）を習得した――地形が許す限り低く、丘陵の陰や谷間を縫い、視界（射線）の下を這うように飛ぶのだ。光線級の群れに近づくほど高度を下げなければならず、肉薄した極限では地面そのものしか安全な高度は残らない。"
 
 #. archive
 #: data/lore.json:categories.0.pages.6.body
@@ -98197,7 +98197,7 @@ msgid ""
 msgstr ""
 "「レーザーヤークト（LASERJAGD）」とはドイツ語で「光線狩り」を意味し、あらゆる後続作戦の前提となる最重要攻撃である。光線級が1体でも残っていれば戦場上空を飛べるものは何もない。爆撃機も航空支援も、飛来する砲弾すら空中で撃ち落とされる。誰かが地を這って突入し、奴らを排除しなければならない。\n"
 "\n"
-"その手法はこうだ。戦術機小隊が地上数メートルの超低空飛行（NOE）で侵入し、BETAの群れを真っ直ぐ突破する。光線級は後衛に布陣しているため、BETAの群れそのものが遮蔽となる――奴らは同胞越しには撃たないからだ。小隊は足を止めて戦わない。群れを強行突破し、近距離から銃撃と格闘兵装で光線級を殲滅する。最後の1体が倒れた瞬間、空が開け、あとは重火力がすべてを片付ける。"
+"その手法はこうだ。戦術機小隊が地上数メートルの匍匐飛行（NOE）で侵入し、BETAの群れを真っ直ぐ突破する。光線級は後衛に布陣しているため、BETAの群れそのものが遮蔽となる――奴らは同胞越しには撃たないからだ。小隊は足を止めて戦わない。群れを強行突破し、近距離から銃撃と格闘兵装で光線級を殲滅する。最後の1体が倒れた瞬間、空が開け、あとは重火力がすべてを片付ける。"
 
 #. archive
 #: data/lore.json:categories.0.pages.7.title
@@ -98333,12 +98333,12 @@ msgstr ""
 "\n"
 "跳躍モード：跳躍ユニットで機体を直立させたままホバリングする形態。WASDで移動、Spaceで上昇、Cで降下（降下しきると着地して歩行に戻る）、キーを離すとその高度を維持する。ダッシュ、回避行動、短距離飛行――BETAを狩るのはこの形態だ。Xで地形アシストのオン／オフを切り替える。\n"
 "\n"
-"NOE飛行：歩行・跳躍モードのいずれからでもCtrlで移行し、再度Ctrlで戻る。機体を前傾させ、跳躍ユニットで超低空を高速飛行する（通常150 m/s、ブースト時220 m/s）移動用の形態だ。Spaceで上昇、Cで降下、Xで地形に沿った高度を維持する。Q / Eでロール。A / Dを軽く叩くと左右への横飛び、Sで逆噴射を行う。さらにLeft AltとA / D、S、またはWの同時押しで、飛行中に重ねて発動する「ハードダッシュ」が可能となる。約150 mを一気に横へ叩きつける機動、後方へ機体を押し戻して速度を一瞬で殺す「ハードバーン」、あるいは空気抵抗で余剰速度が抜けるまでの急加速を行う。強烈なGがかかり、推進剤を消費する。"
+"NOE飛行：歩行・跳躍モードのいずれからでもCtrlで移行し、再度Ctrlで戻る。機体を前傾させ、跳躍ユニットで匍匐を高速飛行する（通常150 m/s、ブースト時220 m/s）移動用の形態だ。Spaceで上昇、Cで降下、Xで地形に沿った高度を維持する。Q / Eでロール。A / Dを軽く叩くと左右への横飛び、Sで逆噴射を行う。さらにLeft AltとA / D、S、またはWの同時押しで、飛行中に重ねて発動する「ハードダッシュ」が可能となる。約150 mを一気に横へ叩きつける機動、後方へ機体を押し戻して速度を一瞬で殺す「ハードバーン」、あるいは空気抵抗で余剰速度が抜けるまでの急加速を行う。強烈なGがかかり、推進剤を消費する。"
 
 #. archive
 #: data/lore.json:categories.1.pages.1.title
 msgid "THE LASER CEILING"
-msgstr "レーザー・シーリング"
+msgstr "光線高度制限"
 
 #. archive
 #: data/lore.json:categories.1.pages.1.body
@@ -98470,10 +98470,10 @@ msgid ""
 "\n"
 "The SAFETIES are on keys 1 and 2: 1 arms the hand weapons, 2 arms the pintles. With the arms safe and the pintles out, only the pintles fire. Watch the HUD before you squeeze: a safe gun is a silent gun."
 msgstr ""
-"左クリック／右クリックで左右の銃を撃つ。両手に36 mm突撃砲を装備し、装弾数2000発のマガジンを持ち、腰部左右に予備を各1基携行する（手持ちが1挺のみの場合は腰の予備2基を両方使える）。空になった銃は自動で再装填される（約3秒）。Rで残弾の少ない方を任意に再装填できるが、そのマガジンに残っていた弾薬は破棄される。\n"
-"Tで背部の兵装担架に搭載した担架銃架（ピントル）――通常は一対の87式突撃砲P型――を展開・格納する。展開中は手持ちの銃と同時に射撃する。\n"
+"左クリック／右クリックで左右の銃を撃つ。両手に36 mm突撃銃を装備し、装弾数2000発のマガジンを持ち、腰部左右に予備を各1基携行する（手持ちが1挺のみの場合は腰の予備2基を両方使える）。空になった銃は自動で再装填される（約3秒）。Rで残弾の少ない方を任意に再装填できるが、そのマガジンに残っていた弾薬は破棄される。\n"
+"Tで背部の兵装担架に搭載した火砲――通常は一対の87式突撃砲-担架――を展開・格納する。展開中は腕部兵装と同時に射撃する。\n"
 "\n"
-"安全装置はキー1と2で切り替える。1で手持ち兵装の安全装置を解除、2でピントルの安全装置を解除する。腕部兵装を安全状態にし、ピントルを展開していれば、ピントルのみが射撃を行う。引き金を引く前にHUDを確認せよ――安全装置が掛かった銃は沈黙したままだ。"
+"安全装置はキー1と2で切り替える。1で手持ち兵装の安全装置を解除、2で兵装担架の安全装置を解除する。腕部兵装を安全状態にし、兵装担架を展開していれば、兵装担架のみが射撃を行う。引き金を引く前にHUDを確認せよ――安全装置が掛かった銃は沈黙したままだ。"
 
 #. archive
 #: data/lore.json:categories.1.pages.8.body
@@ -98543,9 +98543,9 @@ msgid ""
 "Clicks fire, R reload, G the 120 mm barrel, T pintles, 1 / 2 safeties, Y chaff, K K self-destruct (I while it counts: abort), J eject, I get out / back in. H + click: holster that hand's rifle. 5: the Type-79 sword. U: High Altitude Flight."
 msgstr ""
 "マウス：旋回および照準。V（またはマウス中ボタン）長押し：フリールック（機体はそのまま飛行）。F3：後方追従カメラ。F1：出撃中の操作一覧表示。Tab長押し：戦術マップ表示。\n"
-"W / S：推力および減速、A / D：水平移動（ストレイフ）。Ctrl：NOE（超低空）飛行の切り替え。Space・C：上昇・下降（Spaceで跳躍、Space連打で跳躍モード）。Left Alt + W / A / S / D：HAF以外の全モードでハードダッシュ（NOE中にA / D / S短押しで蹴り移動、脚部接地中にQ / Eでホップ）。X：跳躍モード時の地形追従アシスト、またはNOE時の地形追従。\n"
+"W / S：推力および減速、A / D：水平移動（ストレイフ）。Ctrl：NOE（匍匐）飛行の切り替え。Space・C：上昇・下降（Spaceで跳躍、Space連打で跳躍モード）。Left Alt + W / A / S / D：HAF以外の全モードでハードダッシュ（NOE中にA / D / S短押しで蹴り移動、脚部接地中にQ / Eでホップ）。X：跳躍モード時の地形追従アシスト、またはNOE時の地形追従。\n"
 "Q / E：ロール（NOE）、ホップおよび回避運動（跳躍）。Shift長押し：ブースト。F：編隊追従ロック。Z：ズーム。B：システム音声。\n"
-"クリック：射撃、R：リロード、G：120mm砲身切替、T：背面兵装担架（ピントル）、1 / 2：安全装置、Y：チャフ散布、K連打（K・K）：自爆（カウント中にIで中止）、J：緊急脱出、I：機体からの乗降。H + クリック：その手の突撃砲を格納。5：79式近接戦闘長刀。U：高高度飛行（HAF）。"
+"クリック：射撃、R：リロード、G：120mm砲身切替、T：背面兵装担架（兵装担架）、1 / 2：安全装置、Y：チャフ散布、K連打（K・K）：自爆（カウント中にIで中止）、J：緊急脱出、I：機体からの乗降。H + クリック：その手の突撃砲を格納。5：79式近接戦闘長刀。U：高高度飛行（HAF）。"
 
 #. base PA. Speaker: CP
 #. Japanese in the game: 全衛士に通達。作戦、準備完了。ブリーフィングルームに集合しなさい。
@@ -98919,7 +98919,7 @@ msgid ""
 "\n"
 "You fly in a fortified suit, which keeps you conscious in hard turns and puts the display in front of your eyes. You also fly in a wing of four, mostly so there's somebody to shoot the Tank-class off your back."
 msgstr ""
-"戦術機（TSF：戦術歩行戦闘機）は、全高約18メートルの歩行戦闘兵器である。脚部による走行と跳躍に加え、腰部に装備した一対の跳躍ユニットによって超低空の短距離飛行を行う。四肢は筋肉のように収縮するカーボン・アクチュエーターによって駆動し、装甲表面には対レーザー蒸着コーティングが施されているが、光線級の照射をほんの一瞬凌ぐ程度の効果しかない。\n"
+"戦術機（TSF：戦術歩行戦闘機）は、全高約18メートルの歩行戦闘兵器である。脚部による走行と跳躍に加え、腰部に装備した一対の跳躍ユニットによって匍匐の短距離飛行を行う。四肢は筋肉のように収縮するカーボン・アクチュエーターによって駆動し、装甲表面には対レーザー蒸着コーティングが施されているが、光線級の照射をほんの一瞬凌ぐ程度の効果しかない。\n"
 "\n"
 "その起源は月面での対BETA戦に遡る。当時投入されていた強化外骨格の開発企業の一つであるアメリカのマクダエル社が、その技術を転用して地上戦向けに大型化した機体が、後のF-4 ファントムとなった。光線級の出現によって通常航空機が前線上空での運用能力を失った後、1974年に実戦配備された。初期の衛士の多くは空軍出身者であり、当時の新人衛士の平均生存時間は約8分であった。\n"
 "\n"
@@ -99074,7 +99074,7 @@ msgstr "戦術機兵装"
 #. archive
 #: data/terminal_lore.json:entries.12.caption
 msgid "FIG. 1  Type 87, Type 87 Support, Type-92 shield and Type-79 sword."
-msgstr "図1  87式突撃砲、87式支援突撃砲、92式装甲盾、79式長刀"
+msgstr "図1  87式突撃砲、87式支援突撃砲、92式多目的追加装甲、79式近接戦闘長刀"
 
 #. archive
 #: data/terminal_lore.json:entries.12.body
