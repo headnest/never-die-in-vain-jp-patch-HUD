@@ -1,7 +1,10 @@
 # Never Die in Vain (NDIV) 日本語化ファイル（本体用 / MOD不要）
 
-戦術機アクションファンゲーム **『Never Die in Vain (NDIV)』**（© 2026 Cigar-Frog Games）の**ゲーム本体向け非公式日本語翻訳ファイル（`ja.po`）**です。  
+戦術機アクションファンゲーム **『Never Die in Vain (NDIV)』**（© 2026 Cigar-Frog Games）の**ゲーム本体向け非公式日本語翻訳ファイル（`ja.po`）** です。  
 公式 Modding Kit 同梱の翻訳テンプレート（`mods/MODDING_KIT/ndiv.pot`）に基づいて作成しており、ゲーム本体やスクリプトの改変・MOD導入は不要です。
+
+rakutuki氏のパッチファイルを元に構成されました。
+主に戦闘中のHUD周辺の単語を原作に忠実になるように寄せています。
 
 > Unofficial Japanese translation (`ja.po`) for **Never Die in Vain (NDIV)** (`0.7.11-alpha` – `0.8.0-alpha`), built from the official `ndiv.pot` template. No game files or code mods included.
 
